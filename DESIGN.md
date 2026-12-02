@@ -37,14 +37,20 @@ not records from those firms.
 
 ## Motion contract
 
-- A single perspective lens at 39 degrees; five authored camera poses.
-  Native scroll determines the camera stage. Intermediate shots arc above the
-  model without locking or changing the user's scroll.
+- One orthographic camera with equal X/Y/Z direction at rest. Native scroll
+  pans and zooms between five framings without turning the world. Framing is
+  interruptible and settles with exponential damping (14/s).
+- Horizontal dragging turns the model within 0.65 radians. Turn buttons offer
+  the same action without dragging. Vertical touch gestures scroll the page.
+- One console stays with the model. Send a record, observe extraction and context,
+  then approve or reject it. A missing-ID example stops until repaired or rejected.
+- The next fault example conflicts with a Closed source record. Approval produces
+  a visibly flagged output; rejection holds it. These are illustrative records.
 - The source record moves along the same closed-door rail. The wings fully
   open before an approved record crosses; rejecting leaves the record Pending.
 - No automatic application. The sample has no network write path.
-- A short entrance, meaningful station motion, and on-demand rendering.
-  No permanent rendering loop. Pause and reduced motion use discrete still
+- Meaningful station motion and on-demand rendering.
+  No permanent rendering loop. The motion control and reduced motion use discrete still
   views and instant simulated state changes.
 - WebGL failure, context loss and disabled scripts leave readable HTML and a
   still image. Links and chapter controls remain usable.
