@@ -276,7 +276,12 @@ try {
   await reader.reload({waitUntil:"domcontentloaded"});
   await wait(reader,([id,before])=>[...document.querySelectorAll(".repo__save")].some(e=>e.dataset.id===id&&e.getAttribute("aria-pressed")!==before),[saveId,before]);
   await capture(reader,"mobile-trending");
-  pass("Writing and Trending rendering, time ranges and save persistence on mobile");
+  await reader.setViewportSize({width:320,height:700});
+  for (const period of ["daily","monthly","weekly"]) {
+    await reader.locator('[data-since="'+period+'"]').click();
+    await width(reader);
+  }
+  pass("Writing and Trending rendering, 320px layout, time ranges and save persistence on mobile");
   await reader.close();
   console.log("ACCEPTANCE", passed+" checks passed",base);
 } finally {
