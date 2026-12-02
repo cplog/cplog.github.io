@@ -25,5 +25,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: npx playwright install --with-deps chromium
+      - run: google-chrome --version
       - run: npm test
+        env:
+          SITE_CHROME_CHANNEL: chrome
