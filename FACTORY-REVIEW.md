@@ -1,5 +1,28 @@
 # Factory interaction review
 
+## Rush Shift follow-up
+
+The user found the single-record demonstration insufficiently playful and chose
+"run the factory: route jobs, fix faults, build a score." Opus High challenged the
+initial idea of adding points to the same flow: a quiz with a score is still a
+quiz. The revised loop has concurrent jobs, imperfect hints, optional inspections
+that cost time, a bounded queue, repairable jams, a target, strikes and replay.
+
+| Before | After | Why |
+| --- | --- | --- |
+| Watch one sample record travel | Manage up to four records on the belt | Create competing demands |
+| The prompt reveals the answer | Optional one-second checks reveal imperfect scan hints | Make checking a decision |
+| Rejecting everything has no cost | Useful rejects lose points and break the streak | Remove the always-safe strategy |
+| Clicking machines only changes the view | Context checks or repairs; the gate ships the front job | Make the model an input surface |
+| Replay repeats one demonstration | A 12-job shift, shuffled tail, 1,800-point goal and device best | Give the next attempt a purpose |
+
+The pure shift rules serve the 3D view and no-WebGL queue. Native buttons and
+scoped C/G/X shortcuts use the same actions as model picking. Relaxed pace removes
+queue pressure; reduced motion changes only the rendering. Score announcements
+use one polite status region, not a live announcement on every frame.
+
+The earlier review below records the camera and layout work retained by the game.
+
 The current site is plain HTML/CSS with a self-hosted Three.js model. Its existing
 ease-out token is cubic-bezier(0.23, 1, 0.32, 1). The opportunity pass below was
 read-only; implementation uses the requested Emil and isometric guidance.
