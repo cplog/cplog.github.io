@@ -18,11 +18,11 @@ A personal site (cplog.github.io) for Eric Tai, forward-deployed engineer based 
 
 ## Positioning
 
-"I get AI out of the proof-of-concept graveyard and into production on the customer's own data." The differentiator is shipping production AI systems on a client's actual data, not demos — proven by real, working projects (e.g. Fortress) rather than case-study prose.
+"I get AI out of the proof-of-concept graveyard and into production on the customer's own data." The differentiator is shipping production AI systems on a client's actual data, not demos. The portfolio shows the published work descriptions and links to public writing and tools.
 
 ## Operating Context
 
-Static site (plain HTML/CSS/JS: `index.html`, `engine.js`, `motion.js`, `scenes.js`), deployed via GitHub Pages from `cplog/cplog.github.io`. Sub-sections: `writing/` (published essays, e.g. reviving-a-dead-chrome-extension, oil-motion-without-api-key), `trending/` (a data-driven page with its own scraper — `scripts/scrape-trending.mjs` — and privacy page), `cardbuild/` and `gardenbuild/` (separate Node build tools with their own package.json, generating assets/pages for the site).
+Static site published via GitHub Pages from `cplog/cplog.github.io`. The homepage uses HTML, shared CSS and one original Three.js model in `assets/world/`. Sub-sections: `writing/` (published essays), `trending/` (a data-driven page with its own scraper — `scripts/scrape-trending.mjs` — and privacy page), and independent travel/experiment pages. The card and garden build tools remain separate.
 
 ## Capabilities and Constraints
 
@@ -38,7 +38,7 @@ Name: Eric Tai. Existing tagline ("Forward-deployed engineer, Hong Kong" / "I ge
 
 - Real: shipped writing posts under `writing/` (the primary proof — sharp technical thinking, worth reading), the live `trending/` data tool (a real working scraper/dashboard, self-built).
 - Fortress/tilion.dev is a fork Eric explores/uses, not his own shipped product — do not present it as authored work.
-- Not on hand: no client names, logos, testimonials, or case studies. Do not fabricate any.
+- Use only the already-public employer and project descriptions. Do not invent client results, metrics, testimonials or private records.
 
 ## Product Principles
 

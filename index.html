@@ -3,912 +3,221 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Eric Tai — Forward-deployed engineer, Hong Kong</title>
-<meta name="description" content="Forward-deployed engineer in Hong Kong. I get AI out of the proof-of-concept graveyard and into production on the customer's own data.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23fff'/><rect x='6' y='15' width='20' height='2' fill='%23000'/></svg>">
+<title>Eric Tai — AI that makes it into production.</title>
+<meta name="description" content="Forward-deployed engineer in Hong Kong. I build AI systems on customers' own data, from the first prototype to a working production workflow.">
+<meta name="theme-color" content="#f2efe6">
+<link rel="canonical" href="https://cplog.github.io/">
+<link rel="icon" type="image/svg+xml" href="/assets/atlas-mark.svg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cplog.github.io/">
-<meta property="og:title" content="Eric Tai — Forward-deployed engineer, Hong Kong">
-<meta property="og:description" content="I get AI out of the proof-of-concept graveyard and into production on the customer's own data. Hong Kong.">
+<meta property="og:title" content="Eric Tai — AI that makes it into production.">
+<meta property="og:description" content="Explore a forward-deployed engineer's work, from source data to production. Hong Kong.">
 <meta property="og:image" content="https://cplog.github.io/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Eric Tai, engineering lead in Hong Kong, beside a character field rendered in text.">
+<meta property="og:image:alt" content="An original miniature engineering atlas with four connected stations, beside Eric Tai's portfolio title.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Eric Tai — Forward-deployed engineer, Hong Kong">
-<meta name="twitter:description" content="I get AI out of the proof-of-concept graveyard and into production on the customer's own data.">
+<meta name="twitter:title" content="Eric Tai — AI that makes it into production.">
+<meta name="twitter:description" content="Explore the work of a forward-deployed engineer in Hong Kong.">
 <meta name="twitter:image" content="https://cplog.github.io/assets/og.png">
-<link rel="canonical" href="https://cplog.github.io/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
-<style>
-  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-  :root{
-    --canvas:#efe3c9;
-    --canvas-2:#e8dabb;
-    --ink-rgb:27 25 23;
-    --ink:rgb(var(--ink-rgb));
-    --ink-2:rgb(var(--ink-rgb) / 66%);
-    --ink-3:rgb(var(--ink-rgb) / 56%);  /* lifted: real reading sits here */
-    --ink-4:rgb(var(--ink-rgb) / 49%);  /* glyphs and non-text marks only; 3.08:1, never body copy */
-    --border:rgb(var(--ink-rgb) / 16%);
-    --border-strong:rgb(var(--ink-rgb) / 30%);
-    --hover:rgb(var(--ink-rgb) / 7%);
-    --pressed:rgb(var(--ink-rgb) / 12%);
-    --tint:rgb(var(--ink-rgb) / 6%);
-    --stamp:#c22a1e;
-    --font:"Source Serif 4",Georgia,serif;
-    --font-display:"Spectral",Georgia,serif;
-    --font-mono:"Courier Prime",ui-monospace,SFMono-Regular,Menlo,monospace;
-    --pad:clamp(24px,5vw,64px);
-    --maxw:1200px;
-    --chapter:clamp(64px,10vw,128px);
-    /* fine interlaced guilloché line-work, the security-paper ground; one ink
-       only, tiled at low opacity so it reads as paper stock, never a graphic */
-    --security-paper:
-      repeating-linear-gradient(115deg, rgb(var(--ink-rgb) / 3.5%) 0 1px, transparent 1px 7px),
-      repeating-linear-gradient(25deg, rgb(var(--ink-rgb) / 3%) 0 1px, transparent 1px 9px);
-  }
-  html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  body{background:var(--canvas) var(--security-paper);color:var(--ink);font-family:var(--font);
-    font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-  .wrap{width:min(var(--maxw),100% - var(--pad)*2);margin-inline:auto}
-  a{color:inherit}
-  ::selection{background:var(--stamp);color:var(--canvas)}
-  :focus-visible{outline:2px solid var(--stamp);outline-offset:3px;border-radius:2px}
-  h1,h2,h3,.nav__name,.hero__role,.role__org{font-family:var(--font-display)}
-
-  /* nav ------------------------------------------------------------------ */
-  .nav{position:sticky;top:0;z-index:50;background:rgb(239 227 201 / 90%);
-    backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
-  .nav__in{display:flex;align-items:center;gap:12px;height:64px;
-    width:min(var(--maxw),100% - var(--pad)*2);margin-inline:auto}
-  .nav__crest{flex:none;color:var(--stamp)}
-  .nav__name{font-weight:600;font-size:15px;letter-spacing:.03em;white-space:nowrap;
-    text-transform:uppercase}
-  .nav__links{margin-left:auto;display:flex;gap:8px;font-family:var(--font-mono)}
-  .nav__links a{font-size:13px;color:var(--ink-3);text-decoration:none;
-    padding:6px 10px;border-radius:4px;letter-spacing:.02em;
-    transition:color .18s ease,background .18s ease}
-  @media (hover:hover) and (pointer:fine){.nav__links a:hover{color:var(--ink);background:var(--hover)}}
-  .nav__links a[aria-current="true"]{color:var(--ink);background:var(--hover);font-weight:500}
-  @media(max-width:660px){.nav__links a{padding:6px 7px;font-size:13px}}
-  /* nowrap on the name means the row must give the links room back */
-  @media(max-width:440px){
-    .nav__in{gap:10px}
-    .nav__links{gap:0}
-    .nav__links a{padding:6px 5px;font-size:12.5px;letter-spacing:-.01em}
-  }
-
-  /* hero ----------------------------------------------------------------- */
-  .hero{padding-block:clamp(48px,7vw,88px) clamp(48px,7vw,88px)}
-  .hero__grid{display:grid;gap:clamp(32px,5vw,56px);align-items:end}
-  @media(min-width:920px){.hero__grid{grid-template-columns:minmax(0,1.28fr) minmax(0,1fr)}}
-  h1{font-size:clamp(34px,5.2vw,60px);font-weight:600;line-height:1.06;
-    letter-spacing:-.032em;max-width:15ch;text-wrap:balance}
-  h1 span{color:var(--ink-2)}
-  .hero__role{font-size:12px;font-weight:600;color:var(--stamp);margin-bottom:18px;
-    padding-bottom:14px;border-bottom:1px solid var(--border);display:inline-block;
-    text-transform:uppercase;letter-spacing:.14em}
-  .hero__lede{margin-top:24px;font-size:18px;color:var(--ink-2);max-width:56ch;text-wrap:pretty}
-  .hero__meta{margin-top:32px;display:flex;flex-wrap:wrap;gap:8px}
-
-  /* Original siege-drama interruption. The page remains a portfolio, so this
-     is a single contained world in the first viewport rather than borrowed
-     franchise art or a site-wide costume. */
-  .siege-hero{padding:0;background:#111012;isolation:isolate;overflow:hidden;position:relative}
-  .siege-hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.72;
-    background:radial-gradient(ellipse at 78% 16%,rgb(202 61 27 / 34%),transparent 38%),
-      linear-gradient(120deg,rgb(10 12 17 / 95%),rgb(30 18 18 / 88%) 58%,rgb(51 21 17 / 82%));}
-  .siege-hero .hero{position:relative;z-index:1;padding-block:clamp(48px,7vw,88px)}
-  .siege-hero .hero__role{color:#f2794c;border-color:rgb(255 255 255 / 21%)}
-  .siege-hero h1{color:#fff7eb;text-wrap:balance}
-  .siege-hero h1 span,.siege-hero .hero__lede{color:rgb(255 241 224 / 76%)}
-  .siege-hero .btn{color:#fff7eb;background:rgb(255 255 255 / 8%);border-color:rgb(255 255 255 / 32%)}
-  .siege-hero .btn--primary{background:#a92d1d;border-color:#d54d31}
-  @media (hover:hover) and (pointer:fine){.siege-hero .btn:hover{background:rgb(255 255 255 / 15%);border-color:#f2794c}.siege-hero .btn--primary:hover{background:#cf3d25}}
-
-  /* The nav is sticky and lives outside the hero section, so it cannot inherit
-     the dark world by descent. The class is toggled while the hero is on
-     screen; without the scope the nav stays dark over the cream chapters. */
-  .nav.is-over-hero{background:rgb(16 14 16 / 92%);border-bottom-color:rgb(255 234 217 / 18%)}
-  .nav.is-over-hero .nav__name{color:#fff4e5}
-  .nav.is-over-hero .nav__crest{color:#f2794c}
-  .nav.is-over-hero .nav__links a{color:rgb(255 236 219 / 68%)}
-  .nav.is-over-hero .nav__links a[aria-current="true"]{color:#fff4e5;background:rgb(255 255 255 / 9%)}
-  @media (hover:hover) and (pointer:fine){.nav.is-over-hero .nav__links a:hover{color:#fff4e5;background:rgb(255 255 255 / 9%)}}
-
-  .siege-panel{width:100%;max-width:428px;margin-inline:auto 0}
-  @media(max-width:919px){.siege-panel{margin-inline:auto}}
-  .siege-panel__label{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;
-    color:rgb(255 241 224 / 64%);text-transform:uppercase;margin-bottom:8px;padding-left:2px}
-  .siege-scene{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:2 / 3;
-    border:1px solid rgb(255 229 207 / 40%);outline:1px solid rgb(255 255 255 / 14%);outline-offset:4px;
-    background:#171316;box-shadow:0 24px 64px rgb(0 0 0 / 38%)}
-  .siege-scene::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;
-    background:linear-gradient(180deg,rgb(0 0 0 / 3%) 45%,rgb(0 0 0 / 35%)),repeating-linear-gradient(90deg,rgb(255 255 255 / 2%) 0 1px,transparent 1px 5px)}
-  .siege-scene canvas,.siege-scene img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
-  .siege-scene canvas{z-index:2;cursor:crosshair}
-  .siege-scene img{z-index:1}
-  .siege-scene img[hidden]{display:none}
-  .siege-scene__tag{position:absolute;z-index:4;left:14px;bottom:14px;max-width:22ch;
-    color:rgb(255 244 230 / 85%);font-family:var(--font-mono);font-size:10px;line-height:1.5;
-    letter-spacing:.09em;text-transform:uppercase;text-shadow:0 1px 10px #000}
-
-  /* Engraved plate buttons: a passport's stamped metal plates, not app chrome. */
-  .btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);
-    font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
-    text-decoration:none;padding:11px 18px;border-radius:3px;border:1.5px solid var(--border-strong);
-    color:var(--ink);background:var(--canvas-2);
-    transition:background .18s ease,border-color .18s ease}
-  @media (hover:hover) and (pointer:fine){.btn:hover{background:var(--hover);border-color:var(--stamp)}}
-  .btn:active{background:var(--pressed)}
-  .btn--primary{background:var(--stamp);color:var(--canvas);border-color:var(--stamp)}
-  @media (hover:hover) and (pointer:fine){.btn--primary:hover{background:#712029}}
-
-  /* the one expressive interruption, in ink */
-  /* Square, because the QR's four-module quiet zone has to fit inside the
-     frame at every width. A code clipped by its own border does not scan. */
-  /* Capped, and pushed to the outer edge. A square panel given a whole hero
-     column runs to ~560px and takes the page over; the claim is the headline
-     and this is the thing beside it. */
-  /* the photo panel: a passport photo sits inside a double-ruled frame with a
-     specimen label and a corner seal, not a floating card */
-  .photo{width:100%;max-width:412px;margin-inline:auto 0}
-  @media(max-width:919px){.photo{margin-inline:auto}}
-  .photo__label{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;
-    color:var(--ink-3);text-transform:uppercase;margin-bottom:8px;padding-left:2px}
-  .field{position:relative;border:1px solid var(--border-strong);outline:1px solid var(--border);
-    outline-offset:4px;border-radius:2px;overflow:hidden;
-    background:#0C1310;aspect-ratio:1;width:100%;
-    min-width:0;cursor:pointer;
-    -webkit-tap-highlight-color:transparent}
-  /* Two stacked canvases: the WebGL garden, and the crisp code drawn in 2D on
-     top of it. Additive soft sprites are the opposite of what a camera needs,
-     so the pretty half and the scannable half stay separate. */
-  .field canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-  /* the hint is a real button: this is the page's one control, and it has to be
-     reachable without a pointer */
-  .field__hint{position:absolute;left:50%;transform:translateX(-50%);bottom:12px;
-    font-family:var(--font);font-size:12.5px;color:rgb(255 255 255 / 82%);white-space:nowrap;
-    background:rgb(0 0 0 / 34%);border:1px solid rgb(255 255 255 / 18%);border-radius:100px;
-    padding:5px 12px;cursor:pointer;transition:opacity .25s ease}
-  .field.is-qr .field__hint{opacity:0;pointer-events:none}
-
-  /* chapters -------------------------------------------------------------- */
-  section{padding-block:var(--chapter)}
-  section + section{border-top:1px solid var(--border)}
-  .chapter__head{max-width:60ch}
-  h2{font-size:clamp(22px,2.6vw,30px);font-weight:600;letter-spacing:-.02em;line-height:1.15}
-  .chapter__sub{margin-top:12px;font-size:17px;color:var(--ink-2);text-wrap:pretty}
-
-  .exp{margin-top:48px;display:grid;gap:0}
-  @media(min-width:860px){.exp{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(40px,6vw,80px)}}
-  .exp__item{padding-block:28px;border-top:1px solid var(--border)}
-  .exp__item h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
-  .exp__item p{margin-top:8px;color:var(--ink-2);max-width:48ch;font-size:16px}
-  .exp__tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px;list-style:none;
-    font-family:var(--font-mono)}
-  .exp__tags li{font-size:12px;color:var(--ink-3);background:var(--tint);
-    border:1px solid var(--border);border-radius:3px;padding:4px 9px;letter-spacing:.01em}
-
-  .how{margin-top:40px;background:var(--canvas-2);border:1px solid var(--border);
-    border-radius:6px;padding:clamp(16px,2.5vw,28px)}
-  .how .dia{background:transparent}
-  /* A step is a claim with the work that proves it directly underneath. The
-     rule sits above the claim, so the eye reads claim-then-evidence rather
-     than finding a project and hunting upward for what it demonstrates. */
-  .step{padding-top:clamp(40px,5vw,64px);margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--border);
-    /* clears the sticky nav plus the route bar, so a node jump does not
-       land the step heading underneath them */
-    scroll-margin-top:124px}
-  .step__claim{display:grid;grid-template-columns:minmax(0,46px) minmax(0,1fr);gap:0 18px;align-items:start}
-  /* entry stamps: a rubber-stamped ordinal, canted like an inked date stamp */
-  .step__n{display:flex;align-items:center;justify-content:center;width:40px;height:40px;
-    margin-top:2px;border:1.5px solid var(--stamp);border-radius:50%;
-    transform:rotate(-9deg);font-family:var(--font-mono);font-size:12px;font-weight:700;
-    color:var(--stamp);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-  .step__claim h3{font-size:clamp(21px,2.4vw,27px);font-weight:600;letter-spacing:-.018em}
-  .step__claim p{margin-top:10px;color:var(--ink-2);font-size:17px;max-width:56ch;text-wrap:pretty}
-  .step__proof{margin-top:28px;margin-left:48px}
-
-  /* Campaign route: a HUD over the four steps. It navigates and records
-     progress; it never gates anything. Every case study stays in the document,
-     because hiding one from somebody deciding whether to hire you is worse
-     than a page that reads flat. */
-  .route{position:sticky;top:64px;z-index:20;display:flex;align-items:center;gap:14px;
-    flex-wrap:wrap;margin:4px 0 clamp(36px,5vw,60px);padding:9px 14px;
-    background:rgb(239 227 201 / 93%);backdrop-filter:blur(8px);
-    border:1px solid var(--border-strong);border-radius:3px;font-family:var(--font-mono)}
-  .route__label,.route__count,.route__hint{font-size:10.5px;letter-spacing:.14em;
-    text-transform:uppercase;color:var(--ink-2)}
-  .route__hint{margin-left:auto}
-  @media(max-width:620px){.route__hint{display:none}}
-  .route__nodes{list-style:none;display:flex;align-items:center;gap:0}
-  .route__nodes li{display:flex;align-items:center}
-  /* the dashed run between plates is the route line */
-  .route__nodes li + li::before{content:"";width:clamp(14px,4vw,40px);height:0;
-    border-top:1px dashed var(--border-strong)}
-  .route__node{display:flex;align-items:center;justify-content:center;
-    width:46px;height:26px;border:1px solid var(--border-strong);border-radius:2px;
-    background:var(--canvas-2);text-decoration:none;color:var(--ink-2);
-    font-size:11px;font-weight:700;letter-spacing:.04em;
-    transition:background .16s ease,color .16s ease,border-color .16s ease}
-  @media (hover:hover) and (pointer:fine){.route__node:hover{border-color:var(--stamp);color:var(--ink)}}
-  .route__node.is-cleared{color:var(--ink);border-color:var(--ink-3)}
-  .route__node.is-cleared::after{content:"✓";margin-left:3px;font-size:9px;color:var(--stamp)}
-  .route__node[aria-current="step"]{background:var(--stamp);border-color:var(--stamp);color:var(--canvas)}
-  .route__node[aria-current="step"]::after{color:var(--canvas)}
-  .route.is-complete .route__count{color:var(--stamp);font-weight:700}
-  /* the step's own stamp echoes the map: inked once the step has been read */
-  .step.is-cleared .step__n{background:var(--stamp);color:var(--canvas);border-color:var(--stamp)}
-  @media(max-width:700px){.step__proof{margin-left:0}}
-  .step__lab{font-size:13px;color:var(--ink-2);text-transform:uppercase;letter-spacing:.07em;
-    margin-bottom:16px}
-  /* inside a step the project is evidence, not a headline act */
-  .step__proof .project h3{font-size:18px}
-  .step__proof .project p{font-size:15.5px}
-  .roles{margin-top:48px}
-  .role{display:grid;gap:6px;padding-block:32px;border-top:1px solid var(--border)}
-  @media(min-width:860px){.role{grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:0 clamp(32px,5vw,72px)}}
-  /* Entry/exit stamp: the dates that give a passport its shape. */
-  .role__when{font-family:var(--font-mono);font-size:13px;color:var(--ink-2);
-    font-variant-numeric:tabular-nums;letter-spacing:.01em}
-  /* A drawn mark, not a scraped logo: real marks exist for two of seven
-     employers, and a mixed set would be the loudest thing on the page. One
-     family, one weight, one optical size. Held inside a seal ring so it reads
-     as an office's stamp, not a sponsor badge. */
-  .role__mark{display:flex;align-items:center;justify-content:center;width:34px;height:34px;
-    margin-bottom:12px;border:1px solid var(--border-strong);border-radius:50%;
-    background:rgb(169 129 47 / 6%)}
-  /* Optical sizing, not box sizing. Measured ink coverage inside a square box:
-     crewio 85%, hkt 90% (solid tiles) against lifung 51%, shkp 55% (open marks).
-     Each mark is scaled by sqrt(target/actual) so they carry equal weight. */
-  .role__mark img{height:26px;width:auto;max-width:34px;object-fit:contain;display:block}
-  .role__mark img[src$="crewio.svg"]{height:23px}
-  .role__mark img[src$="hkt.png"]{height:22px}
-  .role__mark img[src$="hkdc.png"]{height:25px}
-  .role__mark img[src$="lifung-mark.svg"]{height:29px}
-  .role__mark img[src$="shkp.png"]{height:28px}
-  .role__stack{display:flex;align-items:center;height:34px;margin-bottom:12px}
-  .role__stack .role__mono{margin-right:-8px;position:relative;transition:margin-right .18s ease}
-  .role__stack > :last-child{margin-right:0}
-  @media (hover:hover) and (pointer:fine){
-    .role:hover .role__stack .role__mono{margin-right:3px}
-  }
-  /* drawn tile, for the employers with no square mark to obtain */
-  .role__mono{display:grid;place-items:center;width:26px;height:26px;
-    border:1px solid var(--border-strong);border-radius:6px;background:var(--canvas);
-    font-size:9px;font-weight:600;letter-spacing:.01em;color:var(--ink);
-    font-variant-numeric:normal}
-  .role h3{font-size:19px;font-weight:600;letter-spacing:-.012em}
-  .role__org{font-size:16px;color:var(--ink-2);margin-top:2px}
-  .role p{margin-top:12px;color:var(--ink-2);max-width:66ch;font-size:16px;text-wrap:pretty}
-
-  .projects{margin-top:48px;display:grid;gap:clamp(32px,4vw,56px)}
-  .project{display:grid;gap:24px;align-items:center}
-  @media(min-width:900px){
-    .project{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,64px)}
-  }
-  .project__media{border-radius:10px;overflow:hidden;background:var(--tint)}
-  .project__media img{width:100%;height:100%;object-fit:cover;display:block;
-    filter:grayscale(1) contrast(1.04)}
-  .project__where{margin-top:4px;font-size:12.5px;color:var(--ink-2);font-family:var(--font-mono);
-    letter-spacing:.02em}
-  .project h3{font-size:20px;font-weight:600;letter-spacing:-.014em}
-  .project p{margin-top:10px;color:var(--ink-2);max-width:52ch;font-size:16px;text-wrap:pretty}
-
-  /* project diagrams: the work explained, not illustrated. Same ink ladder as
-     the page, so they read as part of the document rather than as pictures. */
-  .dia{width:100%;height:auto;display:block;background:var(--tint);border-radius:6px;
-    border:1px solid var(--border)}
-  .dia .box{fill:var(--canvas);stroke:rgb(var(--ink-rgb) / 26%);stroke-width:1}
-  .dia .box--key{stroke:var(--stamp);stroke-width:1.5}
-  .dia .edge{fill:none;stroke:rgb(var(--ink-rgb) / 38%);stroke-width:1.25}
-  .dia .edge--stop{stroke-dasharray:4 4}
-  .dia .lbl{font-family:var(--font-mono);font-size:11.5px;font-weight:400;fill:var(--ink)}
-  .dia .lbl--q{font-family:var(--font-mono);font-size:10.5px;font-weight:400;fill:rgb(var(--ink-rgb) / 58%)}
-  .dia .gate{fill:none;stroke:var(--stamp);stroke-width:1.5}
-  /* Edge labels sit clear of the arrow band rather than on it, so none of them
-     needs a mask painted over the tinted ground -- a mask that then has to be
-     kept in sync with the ground colour is how these drawings break. */
-  .dia .edge-lbl{font-family:var(--font-mono);font-size:10.5px;font-weight:400;
-    fill:rgb(var(--ink-rgb) / 54%);letter-spacing:.005em}
-  .project__constraint{margin-top:16px;font-size:13.5px;color:var(--ink-3);font-family:var(--font-mono);
-    padding-left:14px;border-left:2px solid var(--stamp)}
-
-  .contact h2{font-size:clamp(26px,3.6vw,40px);max-width:24ch;letter-spacing:-.026em;line-height:1.12}
-  .contact__actions{margin-top:32px;display:flex;flex-wrap:wrap;gap:8px}
-  .foot{margin-top:var(--chapter);padding-top:24px;border-top:1px solid var(--border);
-    display:grid;gap:8px;font-size:12.5px;color:var(--ink-3);font-family:var(--font-mono)}
-  @media(min-width:720px){.foot{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}}
-  .foot a{color:var(--ink-3);text-decoration:underline;text-underline-offset:3px;
-    text-decoration-color:var(--border-strong)}
-  @media (hover:hover) and (pointer:fine){.foot a:hover{color:var(--ink)}}
-
-
-  /* Motion. Press feedback is driven by a spring in JS so it starts from the
-     current value and can be interrupted; CSS transitions here would fight it. */
-  .btn,.nav__links a{will-change:transform}
-  .btn:active{background:var(--pressed)}
-
-  /* Scroll edge, not a hard rule: the divider only exists once content is
-     actually underneath the floating chrome. */
-  .nav{border-bottom:1px solid transparent;
-    transition:border-color .3s ease,background .3s ease}
-  .nav[data-scrolled="true"]{border-bottom-color:var(--border)}
-
-  /* Diagram edges draw themselves once, in the direction the flow runs. This is
-     the diagram explaining itself, which is the one motion here that carries
-     information rather than feedback. */
-  .dia .edge{stroke-dasharray:var(--len,0);stroke-dashoffset:var(--len,0)}
-  .dia.is-drawn .edge{stroke-dashoffset:0;
-    transition:stroke-dashoffset .85s cubic-bezier(.22,1,.36,1)}
-  .dia .box,.dia .gate,.dia text{opacity:0}
-  .dia.is-drawn .box,.dia.is-drawn .gate,.dia.is-drawn text{opacity:1;
-    transition:opacity .5s ease-out}
-  .dia.is-drawn .box{transition-delay:.05s}
-  .dia.is-drawn text{transition-delay:.28s}
-
-  @media (prefers-reduced-motion:reduce){
-    .dia .edge{stroke-dasharray:none;stroke-dashoffset:0}
-    .dia .box,.dia .gate,.dia text{opacity:1;transition:none}
-    .nav{transition:none}
-  }
-  [data-in]{opacity:0;transform:translateY(8px)}
-  .is-in[data-in]{opacity:1;transform:none;transition:opacity .5s ease-out,transform .5s ease-out}
-  @media (prefers-reduced-motion:reduce){[data-in]{opacity:1;transform:none}}
-</style>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/home.css">
 </head>
-<body>
-<!--
-THESIS: the site as a passport — a record, not a pitch. Refuses the generic
-AI-founder gradient page and the plain-CV opposite.
-OWN-WORLD: burgundy/gold on security-paper cream, engraved-capital Spectral
-display, Source Serif 4 body, Courier Prime data lines; stamps, seals,
-double-ruled page frames; depth by paper overlap, never shadow.
-STORY: a visitor reads the data page (who, claim), then the stamp field
-(real posts and roles as dated entries), then applies at the back cover.
-FIRST VIEWPORT: data page — crest/name bar, headline and lede left, the
-garden/QR "photo" panel right in a ruled photo frame, primary action as an
-engraved plate button.
-FORM: The Well-Traveled Passport, direction 7 of 7, seed key 395b8dcc.
-FINISH: unreviewed and undocumented is unfinished; this build ends with the
-finish review, the verdict, DESIGN.md, and every shipping raster carrying
-its provenance.
--->
-
-<svg width="0" height="0" aria-hidden="true" style="position:absolute">
-  <defs>
-    <marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="M0 1 L7 4 L0 7" fill="none" stroke="rgb(27 25 23 / 42%)" stroke-width="1.2"/>
-    </marker>
-  </defs>
-</svg>
+<body class="home-page">
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="nav">
   <div class="nav__in">
-    <svg class="nav__crest" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <path d="M12 2 4 5v6c0 5.2 3.4 9 8 11 4.6-2 8-5.8 8-11V5l-8-3Z" stroke="currentColor" stroke-width="1.4"/>
-      <path d="M12 8v8M8.5 10.5 12 8l3.5 2.5" stroke="currentColor" stroke-width="1.2"/>
-    </svg>
-    <span class="nav__name">Eric Tai</span>
-    <nav class="nav__links" aria-label="Sections">
+    <a class="nav__name" href="/" aria-label="Eric Tai, home">Eric Tai</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#how">Work</a>
       <a href="/writing/">Writing</a>
-      <a href="/trending/">Trending</a>
-      <a href="#experience">Background</a>
-      <a href="#contact">Contact</a>
+      <a href="#lab">Lab</a>
+      <a href="#experience">About</a>
     </nav>
   </div>
 </header>
-
-<main>
-  <section class="siege-hero" aria-labelledby="home-heading">
-  <div class="wrap hero">
-    <div class="hero__grid">
-      <div data-in>
-        <p class="hero__role">Forward-deployed engineer</p>
-        <h1 id="home-heading">Most enterprise AI never <span>leaves the pilot.</span></h1>
-        <p class="hero__lede">I get it out. Embedded with the customer, on their own data, one
-          workflow live in weeks rather than a deck that impresses and dies. Currently leading
-          engineering on an agent and knowledge platform in Hong Kong.</p>
-        <div class="hero__meta">
-          <a class="btn btn--primary" href="#contact">Get in touch</a>
-          <a class="btn" href="https://www.linkedin.com/in/eric-cp-tai/" rel="me">LinkedIn</a>
-        </div>
+<main id="main">
+  <div class="wide atlas-layout" id="atlas">
+    <section class="chapter intro" id="home" data-scene="0" aria-labelledby="home-heading">
+      <p class="eyebrow">Forward-deployed engineer · Hong Kong</p>
+      <h1 id="home-heading">AI that<br class="wide-break"> makes it into<br class="wide-break"> <em>production.</em></h1>
+      <p class="lede">I work alongside the people with the problem, on their own data. One workflow live in weeks, rather than another impressive pilot.</p>
+      <div class="chapter-actions">
+        <a class="button button--ink" href="#step-01">Explore the work <span aria-hidden="true">↘</span></a>
+        <a class="text-link" href="#contact">Get in touch</a>
       </div>
-      <div class="siege-panel" data-in>
-        <p class="siege-panel__label">Field portrait — sector zero</p>
-        <div class="siege-scene" role="img" aria-label="A cute 3D child character on a dramatic fictional citadel rampart at dusk">
-          <img id="siegeFallback" src="./assets/hero/siege-baby.webp" alt="Cute 3D child character on an original fictional citadel rampart at dusk">
-          <canvas id="siegeGL" aria-hidden="true"></canvas>
-          <p class="siege-scene__tag">A small light<br>against a long night</p>
-        </div>
+      <p class="intro-note">Scroll or select a station to explore how I work.</p>
+    </section>
+    <figure class="atlas-stage" id="atlasStage" data-mode="still" data-workflow="idle" aria-labelledby="atlasTitle">
+      <div class="atlas-top">
+        <span class="mono" id="atlasTitle">The engineering atlas</span>
+        <span class="atlas-mode mono" id="atlasMode">Still view</span>
+        <button class="motion-toggle" type="button" id="motionToggle" hidden>Pause motion</button>
+      </div>
+      <div class="atlas-viewport" id="atlasViewport">
+        <img id="atlasStill" width="805" height="657" src="/assets/world/atlas-still.webp" alt="A miniature engineering world with document archives, connected data, an approval gate and production systems linked by one route.">
+        <canvas id="atlasCanvas" aria-hidden="true" hidden></canvas>
+      </div>
+      <figcaption class="atlas-caption">
+        <span><strong id="sceneName">Overview</strong> <span id="sceneDetail">· four connected stations</span></span>
+        <span>Concept model · not client data</span>
+      </figcaption>
+      <nav class="atlas-route" aria-label="Explore the engineering atlas">
+        <a href="#home" data-shot="0" aria-current="location"><small>00</small>Atlas</a>
+        <a href="#step-01" data-shot="1"><small>01</small>Documents</a>
+        <a href="#step-02" data-shot="2"><small>02</small>Context</a>
+        <a href="#step-04" data-shot="3"><small>03</small>Approval</a>
+        <a href="#step-03" data-shot="4"><small>04</small>Production</a>
+      </nav>
+    </figure>
+    <div class="chapters">
+      <div id="how">
+        <section class="chapter" id="step-01" data-scene="1" aria-labelledby="documents-heading">
+          <p class="eyebrow">01 / Document intelligence</p>
+          <h2 id="documents-heading">Show the decision, not a deck.</h2>
+          <p class="method">A clickable path through a real business decision is more useful than a presentation. Prove the workflow before building the full backend.</p>
+          <article class="project-proof">
+            <div class="project-origin">Li &amp; Fung · Strategic Data Unit</div>
+            <h3>One extraction service for the group.</h3>
+            <p>Product owner of the document intelligence service and lead for AI development across the group. One extraction contract serving several business units, rather than a separate parser per team.</p>
+            <p class="principle">One service for the group, or every unit builds its own.</p>
+            <p class="related-notes">Related public experiments: <a href="/writing/pdf-inspector-claims/">PDF extraction</a> and <a href="/writing/docling-table-claims/">table structure</a>.</p>
+          </article>
+        </section>
+        <section class="chapter" id="step-02" data-scene="2" aria-labelledby="context-heading">
+          <p class="eyebrow">02 / Context</p>
+          <h2 id="context-heading">Then real data. No exceptions.</h2>
+          <p class="method">Sample data hides the fields that do not match the documentation and the answers that disagree. The customer's own data proves whether the idea works.</p>
+          <article class="project-proof">
+            <div class="project-origin">Sun Hung Kai Properties · Chairman's Office</div>
+            <h3>Five sources, one customer view.</h3>
+            <p>Telco, customer profile, transaction, image and text data fused into one view. Hundreds of segments by lifestage, interests, behaviour and demographics, delivered to campaign teams as target lists.</p>
+            <p class="principle">A segment is only real if a campaign team can act on it.</p>
+            <p class="related-notes">Related public research: <a href="/writing/knowledge-base-when-you-pay/">when a knowledge base does its thinking</a>.</p>
+          </article>
+        </section>
+        <section class="chapter" id="step-04" data-scene="3" aria-labelledby="approval-heading">
+          <p class="eyebrow">03 / Agent systems</p>
+          <h2 id="approval-heading">An agent may propose. A human applies.</h2>
+          <p class="method">Start with a narrow operational workflow, deep enough to deliver value. An agent works inside the systems of record under a recorded approval step.</p>
+          <article class="project-proof">
+            <div class="project-origin">Crewio · current</div>
+            <h3>An agent platform under approval.</h3>
+            <p>A scattered messaging estate consolidated behind one agent platform, with operational agents for procurement chasing, usage analysis and an approval step recorded before anything applies.</p>
+          </article>
+          <div class="workflow" id="workflow">
+            <p class="demo-title">Try the approval boundary.</p>
+            <p class="demo-copy">Sample record R-021. Proposed change: Pending → Reviewed. This simulation does not connect to a real system.</p>
+            <p class="demo-status" id="demoStatus" role="status">Run the example to send the record to the gate.</p>
+            <div class="demo-actions">
+              <button type="button" id="runDemo" hidden>Run example</button>
+              <div id="demoChoices" class="demo-choices" hidden>
+                <button type="button" id="approveDemo">Approve</button>
+                <button type="button" class="secondary" id="rejectDemo">Reject</button>
+              </div>
+            </div>
+            <noscript><p class="demo-copy">Approval leaves the record Reviewed. Rejection leaves it Pending.</p></noscript>
+          </div>
+        </section>
+        <section class="chapter" id="step-03" data-scene="4" aria-labelledby="production-heading">
+          <p class="eyebrow">04 / Production</p>
+          <h2 id="production-heading">End to end, or it was not delivered.</h2>
+          <p class="method">Own the pipeline as well as the model: sourcing, cleansing, features, ranking and the serving path that still runs on a Tuesday morning.</p>
+          <article class="project-proof">
+            <div class="project-origin">HKT · Group CTO Office</div>
+            <h3>A recommendation engine, end to end.</h3>
+            <p>Delivered as team lead: sourcing and cleansing, feature engineering, the model, and serving over Hadoop, Hive, Spark and MongoDB. Alongside credit analytics and spatial work with geohash.</p>
+            <p class="principle">Own the pipeline, not just the model.</p>
+          </article>
+        </section>
       </div>
     </div>
   </div>
+
+  <section class="section-band" id="expertise" aria-labelledby="expertise-heading">
+    <div class="wide">
+      <div class="section-head">
+        <div><p class="eyebrow">The practice</p><h2 id="expertise-heading">How I build.</h2></div>
+        <p>Four things I keep close when I take a system from an idea to a real workflow.</p>
+      </div>
+      <div class="expertise-grid">
+        <article class="expertise-item"><h3>Forward deployment</h3><p>Embedded with the customer: find the problem worth solving, prove it on their own data, get one workflow live, then widen the scope.</p><small>Product ownership · team leadership · delivery</small></article>
+        <article class="expertise-item"><h3>LLM and agent systems</h3><p>Orchestrate language models for performance and scale. Build agents that act inside systems of record under clear approval boundaries.</p><small>Orchestration · inference · tool use · evaluation</small></article>
+        <article class="expertise-item"><h3>Knowledge and platform</h3><p>Ontologies, entity resolution, hybrid retrieval and provenance. Decide what can share an engine and what must stay separate.</p><small>Hybrid recall · multi-tenancy · row-level security</small></article>
+        <article class="expertise-item"><h3>Data engineering foundation</h3><p>Recommendation engines, credit analytics, segmentation, OCR and NLP over real operational data at group scale.</p><small>Python · PySpark · Hadoop · Hive · NLP · OCR</small></article>
+      </div>
+    </div>
   </section>
 
-  <section id="how"><div class="wrap">
-    <div class="chapter__head" data-in>
-      <h2>Most enterprise AI dies in the proof-of-concept graveyard</h2>
-      <p class="chapter__sub">A pilot proves the technology works, everyone agrees it is impressive,
-        and nothing reaches production. The way past it is the same shape every time, whether it is a
-        tender comparison, an ad compliance gate, or an agent platform.</p>
-    </div>
-    <div class="how" data-in><svg class="dia" viewBox="0 0 900 200" role="img" aria-labelledby="hwt hwd">
-        <title id="hwt">How the work goes from a business problem to production</title>
-        <desc id="hwd">A business problem becomes a demo that decides it, then budget and real data, then a narrow deployment shipped in weeks. One constraint identified at the start governs every stage.</desc>
-        <rect class="box" x="16" y="46" width="180" height="62" rx="9"/>
-        <text class="lbl" x="106" y="72" text-anchor="middle">A business problem</text>
-        <text class="lbl--q" x="106" y="90" text-anchor="middle">named by the people who have it</text>
-        <path class="edge" d="M196 77 H 252" marker-end="url(#ar)"/>
-        <text class="edge-lbl" x="224" y="36" text-anchor="middle">scoped in weeks</text>
-        <rect class="box box--key" x="256" y="46" width="180" height="62" rx="9"/>
-        <text class="lbl" x="346" y="72" text-anchor="middle">A demo that decides it</text>
-        <text class="lbl--q" x="346" y="90" text-anchor="middle">clickable, real path, no backend</text>
-        <path class="edge" d="M436 77 H 492" marker-end="url(#ar)"/>
-        <text class="edge-lbl" x="464" y="36" text-anchor="middle">shown, not pitched</text>
-        <rect class="box box--key" x="496" y="46" width="180" height="62" rx="9"/>
-        <text class="lbl" x="586" y="72" text-anchor="middle">A decision</text>
-        <text class="lbl--q" x="586" y="90" text-anchor="middle">budget, and real data</text>
-        <path class="edge" d="M676 77 H 732" marker-end="url(#ar)"/>
-        <text class="edge-lbl" x="704" y="36" text-anchor="middle">on their own data</text>
-        <rect class="box box--key" x="736" y="46" width="152" height="62" rx="9"/>
-        <text class="lbl" x="812" y="72" text-anchor="middle">Deployment</text>
-        <text class="lbl--q" x="812" y="90" text-anchor="middle">narrow, deep, in weeks</text>
-        <path class="edge edge--stop" d="M106 118 V 152 H 336"/>
-        <path class="edge edge--stop" d="M564 152 H 812 V 122" marker-end="url(#ar)"/>
-        <text class="lbl" x="450" y="157" text-anchor="middle">one constraint, held the whole way</text>
-      </svg></div>
-    <nav class="route" id="route" aria-label="The four steps">
-      <p class="route__label">Route</p>
-      <ol class="route__nodes">
-        <li><a class="route__node" href="#step-01" data-step="1" tabindex="0"><span class="route__num">01</span></a></li>
-        <li><a class="route__node" href="#step-02" data-step="2" tabindex="-1"><span class="route__num">02</span></a></li>
-        <li><a class="route__node" href="#step-03" data-step="3" tabindex="-1"><span class="route__num">03</span></a></li>
-        <li><a class="route__node" href="#step-04" data-step="4" tabindex="-1"><span class="route__num">04</span></a></li>
-      </ol>
-      <p class="route__count"><span id="routeDone">0</span>&#8202;/&#8202;4</p>
-      <p class="route__hint">Arrow keys move, Enter jumps</p>
-    </nav>
-    <div class="step" id="step-01" data-step="1" data-in>
-      <div class="step__claim">
-        <span class="step__n">01</span>
-        <div>
-          <h3>A demo settles what a deck cannot</h3>
-          <p>A clickable path through the real decision, seeded and backendless, is cheaper than the meeting it replaces. The output is not a report. It is software an executive clicks.</p>
+  <section class="editorial" aria-labelledby="writing-heading">
+    <div class="wide field-grid">
+      <div id="writing">
+        <div class="section-head">
+          <div><p class="eyebrow">Published research</p><h2 id="writing-heading">Field notes.</h2></div>
+          <a class="text-link" href="/writing/">All writing ↗</a>
         </div>
+        <ul class="notes-list" id="homeNotes">
+          <li><a href="/writing/knowledge-base-when-you-pay/"><time datetime="2026-09-08">08 SEP 26</time><span><strong>A knowledge base is a bet on when you pay for the thinking</strong><span class="note-desc">Query time, build time, or before you start.</span></span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="/writing/reviving-a-dead-chrome-extension/"><time datetime="2026-08-30">30 AUG 26</time><span><strong>Reviving a Chrome extension Manifest V2 killed</strong><span class="note-desc">Making a working extension out of an abandoned one.</span></span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="/writing/oil-motion-without-api-key/"><time datetime="2026-08-26">26 AUG 26</time><span><strong>Running oil-motion without an API key</strong><span class="note-desc">An investigation into interactive motion.</span></span><span aria-hidden="true">↗</span></a></li>
+        </ul>
       </div>
-      <div class="step__proof">
-        <p class="step__lab">Where I did this</p>
-      <article class="project" data-in>
-        <div class="project__media"><svg class="dia" viewBox="0 0 620 290" role="img" aria-labelledby="pdt pdd">
-          <title id="pdt">A group-level document intelligence service</title>
-          <desc id="pdd">Unstructured documents from several business units pass through one extraction service and come out as structured records those units can query.</desc>
-          <rect class="box" x="24" y="46" width="120" height="36" rx="8"/><text class="lbl" x="84" y="69" text-anchor="middle">Contracts</text>
-          <rect class="box" x="24" y="128" width="120" height="36" rx="8"/><text class="lbl" x="84" y="151" text-anchor="middle">Invoices</text>
-          <rect class="box" x="24" y="210" width="120" height="36" rx="8"/><text class="lbl" x="84" y="233" text-anchor="middle">Specifications</text>
-          <path class="edge" d="M144 64 C 196 64 196 138 238 138" marker-end="url(#ar)"/>
-          <path class="edge" d="M144 146 H 238" marker-end="url(#ar)"/>
-          <path class="edge" d="M144 228 C 196 228 196 154 238 154" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="191" y="28" text-anchor="middle">unstructured</text>
-          <rect class="box box--key" x="242" y="110" width="146" height="72" rx="9"/>
-          <text class="lbl" x="315" y="136" text-anchor="middle">Extraction service</text>
-          <text class="lbl--q" x="315" y="154" text-anchor="middle">one contract,</text>
-          <text class="lbl--q" x="315" y="169" text-anchor="middle">every business unit</text>
-          <path class="edge" d="M388 146 H 458" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="425" y="136" text-anchor="middle">structured</text>
-          <rect class="box box--key" x="462" y="82" width="134" height="42" rx="9"/>
-          <text class="lbl" x="529" y="108" text-anchor="middle">Structured records</text>
-          <rect class="box" x="462" y="140" width="134" height="38" rx="9"/><text class="lbl" x="529" y="164" text-anchor="middle">Analytics</text>
-          <rect class="box" x="462" y="194" width="134" height="38" rx="9"/><text class="lbl" x="529" y="218" text-anchor="middle">Operations</text>
-          <path class="edge" d="M529 124 V 136" marker-end="url(#ar)"/>
-          <path class="edge" d="M529 178 V 190" marker-end="url(#ar)"/>
-        </svg></div>
-        <div>
-          <h3>Document intelligence, at group level</h3>
-          <p class="project__where">Li &amp; Fung, Strategic Data Unit</p>
-          <p>Product owner of the document intelligence service and lead for AI development across
-            the group. One extraction contract serving several business units, rather than a separate
-            parser per team.</p>
-          <p class="project__constraint">One service for the group, or every unit builds its own.</p>
+      <div id="lab">
+        <div class="section-head"><div><p class="eyebrow">Open experiments</p><h2>Lab.</h2></div></div>
+        <div class="lab-list">
+          <a class="lab-item" href="/trending/"><h3>GitHub Trending ↗</h3><p>A working public discovery tool for repositories and Hacker News, refreshed automatically.</p><span class="lab-meta">Open live tool</span></a>
+          <a class="lab-item" href="/writing/oil-motion-without-api-key/demo/explainer.html"><h3>Oil Motion ↗</h3><p>Interactive motion on the web, explored through a working experiment.</p><span class="lab-meta">Open experiment</span></a>
+          <a class="lab-item" href="https://github.com/cplog"><h3>GitHub ↗</h3><p>Code, open-source experiments and public projects.</p><span class="lab-meta">Explore repositories</span></a>
         </div>
-      </article>
       </div>
     </div>
-    <div class="step" id="step-02" data-step="2" data-in>
-      <div class="step__claim">
-        <span class="step__n">02</span>
-        <div>
-          <h3>Then real data, no exceptions</h3>
-          <p>A demo wins the decision; only the customer's own data proves the value. Sample data hides the fields that do not match the documentation, the third of rows that are null, and the two contradictory answers that are each locally correct.</p>
-        </div>
-      </div>
-      <div class="step__proof">
-        <p class="step__lab">Where I did this</p>
-      <article class="project" data-in>
-        <div class="project__media"><svg class="dia" viewBox="0 0 620 290" role="img" aria-labelledby="pst psd">
-          <title id="pst">Fusing five data sources into usable customer segments</title>
-          <desc id="psd">Telco, profile, transaction, image and text data are fused into one customer view, from which hundreds of segments are cut and handed to campaign teams as target lists.</desc>
-          <rect class="box" x="20" y="26" width="112" height="30" rx="7"/><text class="lbl" x="76" y="46" text-anchor="middle">Telco</text>
-          <rect class="box" x="20" y="72" width="112" height="30" rx="7"/><text class="lbl" x="76" y="92" text-anchor="middle">Profile</text>
-          <rect class="box" x="20" y="118" width="112" height="30" rx="7"/><text class="lbl" x="76" y="138" text-anchor="middle">Transactions</text>
-          <rect class="box" x="20" y="164" width="112" height="30" rx="7"/><text class="lbl" x="76" y="184" text-anchor="middle">Image</text>
-          <rect class="box" x="20" y="210" width="112" height="30" rx="7"/><text class="lbl" x="76" y="230" text-anchor="middle">Text</text>
-          <path class="edge" d="M132 41 C 178 41 178 126 216 126" marker-end="url(#ar)"/>
-          <path class="edge" d="M132 87 C 178 87 178 130 216 130" marker-end="url(#ar)"/>
-          <path class="edge" d="M132 133 H 216" marker-end="url(#ar)"/>
-          <path class="edge" d="M132 179 C 178 179 178 136 216 136" marker-end="url(#ar)"/>
-          <path class="edge" d="M132 225 C 178 225 178 140 216 140" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="178" y="24" text-anchor="middle">entity-resolved</text>
-          <rect class="box box--key" x="220" y="106" width="128" height="56" rx="9"/>
-          <text class="lbl" x="284" y="130" text-anchor="middle">One customer</text>
-          <text class="lbl" x="284" y="148" text-anchor="middle">view</text>
-          <path class="edge" d="M348 134 H 402" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="375" y="124" text-anchor="middle">cut into</text>
-          <rect class="box box--key" x="406" y="98" width="122" height="72" rx="9"/>
-          <text class="lbl" x="467" y="124" text-anchor="middle">Segments</text>
-          <text class="lbl--q" x="467" y="142" text-anchor="middle">lifestage, interest,</text>
-          <text class="lbl--q" x="467" y="157" text-anchor="middle">behaviour</text>
-          <path class="edge" d="M467 170 V 206" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="452" y="192" text-anchor="end">handed to campaign teams</text>
-          <rect class="box" x="396" y="210" width="142" height="40" rx="9"/>
-          <text class="lbl" x="467" y="235" text-anchor="middle">Campaign target list</text>
-        </svg></div>
-        <div>
-          <h3>Customer segmentation from five fused sources</h3>
-          <p class="project__where">Sun Hung Kai Properties, Chairman's Office</p>
-          <p>Telco, customer profile, transaction, image and text data fused into one view, cut into
-            hundreds of segments by lifestage, interest, behaviour and demographics, and handed to
-            campaign teams as target lists.</p>
-          <p class="project__constraint">A segment is only real if a campaign team can act on it.</p>
-        </div>
-      </article>
-      </div>
-    </div>
-    <div class="step" id="step-03" data-step="3" data-in>
-      <div class="step__claim">
-        <span class="step__n">03</span>
-        <div>
-          <h3>End to end, or it was not delivered</h3>
-          <p>Owning the pipeline and not just the model is the difference between a notebook and a system: sourcing, cleansing, features, the model, and the serving path that still runs on a Tuesday morning when nobody is watching it.</p>
-        </div>
-      </div>
-      <div class="step__proof">
-        <p class="step__lab">Where I did this</p>
-      <article class="project" data-in>
-        <div class="project__media"><svg class="dia" viewBox="0 0 620 290" role="img" aria-labelledby="prt prd">
-          <title id="prt">A recommendation engine delivered end to end</title>
-          <desc id="prd">Behavioural signals run through a distributed pipeline into a ranked recommendation, and the outcome feeds back into the next round of training.</desc>
-          <rect class="box" x="24" y="118" width="112" height="52" rx="9"/>
-          <text class="lbl" x="80" y="140" text-anchor="middle">Signals</text>
-          <text class="lbl--q" x="80" y="157" text-anchor="middle">behaviour, usage</text>
-          <path class="edge" d="M136 144 H 186" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="161" y="108" text-anchor="middle">nightly batch</text>
-          <rect class="box" x="190" y="118" width="118" height="52" rx="9"/>
-          <text class="lbl" x="249" y="140" text-anchor="middle">Pipeline</text>
-          <text class="lbl--q" x="249" y="157" text-anchor="middle">Spark, Hive</text>
-          <path class="edge" d="M308 144 H 358" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="333" y="108" text-anchor="middle">features</text>
-          <rect class="box box--key" x="362" y="118" width="118" height="52" rx="9"/>
-          <text class="lbl" x="421" y="140" text-anchor="middle">Ranking</text>
-          <text class="lbl--q" x="421" y="157" text-anchor="middle">tuned, served</text>
-          <path class="edge" d="M480 144 H 528" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="504" y="108" text-anchor="middle">served</text>
-          <rect class="box box--key" x="532" y="118" width="66" height="52" rx="9"/>
-          <text class="lbl" x="565" y="148" text-anchor="middle">Customer</text>
-          <path class="edge" d="M565 170 C 565 232 300 236 249 214" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="410" y="252" text-anchor="middle">what happened next trains the next round</text>
-          <path class="edge" d="M249 214 V 176" marker-end="url(#ar)"/>
-        </svg></div>
-        <div>
-          <h3>A recommendation engine, end to end</h3>
-          <p class="project__where">HKT, Group CTO Office</p>
-          <p>Delivered end to end as team lead: sourcing and cleansing, feature engineering, the
-            model, and the serving path over Hadoop, Hive, Spark and MongoDB. Alongside credit
-            analytics and spatial work with geohash.</p>
-          <p class="project__constraint">End to end meant owning the pipeline, not just the model.</p>
-        </div>
-      </article>
-      </div>
-    </div>
-    <div class="step" id="step-04" data-step="4" data-in>
-      <div class="step__claim">
-        <span class="step__n">04</span>
-        <div>
-          <h3>Narrow the scope, never the depth</h3>
-          <p>Not a smart assistant for the whole company, but one workflow end to end with nobody in the middle. A slice small enough to finish in weeks, deep enough that the business sees it. Whatever cannot show value in that window was not the core value.</p>
-        </div>
-      </div>
-      <div class="step__proof">
-        <p class="step__lab">Where I did this</p>
-      <article class="project" data-in>
-        <div class="project__media"><svg class="dia" viewBox="0 0 620 290" role="img" aria-labelledby="d1t d1d">
-          <title id="d1t">Consolidating a messaging estate behind one agent platform</title>
-          <desc id="d1d">Four scattered channels converge into one agent platform, which reaches the systems of record only through a human approval gate.</desc>
-          <rect class="box" x="24" y="34" width="112" height="34" rx="8"/><text class="lbl" x="80" y="56" text-anchor="middle">Channel</text>
-          <rect class="box" x="24" y="90" width="112" height="34" rx="8"/><text class="lbl" x="80" y="112" text-anchor="middle">Channel</text>
-          <rect class="box" x="24" y="146" width="112" height="34" rx="8"/><text class="lbl" x="80" y="168" text-anchor="middle">Channel</text>
-          <rect class="box" x="24" y="202" width="112" height="34" rx="8"/><text class="lbl" x="80" y="224" text-anchor="middle">Channel</text>
-          <path class="edge" d="M136 51 C 190 51 190 128 232 128" marker-end="url(#ar)"/>
-          <path class="edge" d="M136 107 C 190 107 190 132 232 132" marker-end="url(#ar)"/>
-          <path class="edge" d="M136 163 C 190 163 190 138 232 138" marker-end="url(#ar)"/>
-          <path class="edge" d="M136 219 C 190 219 190 142 232 142" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="184" y="24" text-anchor="middle">consolidated</text>
-          <rect class="box box--key" x="236" y="105" width="134" height="60" rx="9"/>
-          <text class="lbl" x="303" y="130" text-anchor="middle">Agent platform</text>
-          <text class="lbl--q" x="303" y="148" text-anchor="middle">one estate</text>
-          <path class="edge" d="M370 135 H 424" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="403" y="127" text-anchor="middle">proposes</text>
-          <path class="gate" d="M436 104 V 166"/><path class="gate" d="M436 135 h 12"/>
-          <text class="edge-lbl" x="436" y="94" text-anchor="middle">human approves</text>
-          <path class="edge" d="M450 135 H 486" marker-end="url(#ar)"/>
-          <text class="edge-lbl" x="468" y="182" text-anchor="middle">applies</text>
-          <rect class="box box--key" x="490" y="105" width="106" height="60" rx="9"/>
-          <text class="lbl" x="543" y="130" text-anchor="middle">Systems</text>
-          <text class="lbl" x="543" y="148" text-anchor="middle">of record</text>
-        </svg></div>
-        <div>
-          <h3>An agent platform that acts under approval</h3>
-          <p class="project__where">Crewio, current</p>
-          <p>A scattered messaging estate consolidated behind one agent platform, with operational
-            agents that act inside the systems of record rather than reporting on them: procurement
-            chasing, usage analysis, and an approval step recorded before anything applies.</p>
-          <p class="project__constraint">An agent may propose. A human applies.</p>
-        </div>
-      </article>
-      </div>
-    </div>
-  </div></section>
+  </section>
 
-  <section id="expertise"><div class="wrap">
-    <div class="chapter__head" data-in>
-      <h2>Also useful in</h2>
-      <p class="chapter__sub">Four areas, rather than everything I have touched.</p>
-    </div>
-    <div class="exp">
-      <div class="exp__item" data-in>
-        <h3>Forward deployment</h3>
-        <p>Embedded with the customer rather than shipping product from a distance: finding the
-          problem worth solving, proving it on their own data, and getting one workflow live before
-          widening it. Product ownership and cross-functional leadership up to group level.</p>
-        <ul class="exp__tags"><li>Product ownership</li><li>Team lead</li><li>Strategy</li><li>Delivery</li></ul>
-      </div>
-      <div class="exp__item" data-in>
-        <h3>LLM and agent systems</h3>
-        <p>Orchestrating language models for performance and scale, and agents that act inside the
-          systems of record rather than reporting on them, under a recorded approval step.</p>
-        <ul class="exp__tags"><li>Orchestration</li><li>Inference</li><li>Tool use</li><li>Evaluation</li></ul>
-      </div>
-      <div class="exp__item" data-in>
-        <h3>Knowledge systems and platform</h3>
-        <p>Ontologies, entity resolution, hybrid retrieval and provenance. Shared engines against
-          per-customer deployments, and deciding what shares a database and what must not.</p>
-        <ul class="exp__tags"><li>pgvector</li><li>Hybrid recall</li><li>Multi-tenancy</li><li>Row-level security</li></ul>
-      </div>
-      <div class="exp__item" data-in>
-        <h3>Ten years of the foundation</h3>
-        <p>Recommendation engines, credit analytics, segmentation, OCR and NLP, over real operational
-          data at group scale. Knowing what a messy production table actually looks like is why the
-          real-data rule above is a habit rather than a slogan.</p>
-        <ul class="exp__tags"><li>Python</li><li>PySpark</li><li>Hadoop and Hive</li><li>NLP</li><li>OCR</li></ul>
+  <section class="experience" id="experience" aria-labelledby="experience-heading">
+    <div class="wide">
+      <div class="section-head"><div><p class="eyebrow">Background</p><h2 id="experience-heading">Experience.</h2></div><p>From banking operations and data science to forward deployment and AI systems.</p></div>
+      <div class="roles">
+        <article class="role">
+          <div class="role__when"><span class="role__mark"><img src="/assets/marks/crewio.svg" alt="" loading="lazy" width="48" height="38"></span>Jul 2026 — now</div>
+          <div><h3>Lead Engineer</h3><div class="role__org">Crewio, Hong Kong</div><p>Leading engineering on an agent and knowledge platform for enterprise and SME customers: shared engines in a monorepo, per-customer deployments across three tenancy tiers, and the architecture underneath them.</p></div>
+        </article>
+        <article class="role">
+          <div class="role__when"><span class="role__mark"><img src="/assets/marks/lifung-mark.svg" alt="" loading="lazy" width="48" height="38"></span>Mar 2022 — Jul 2026</div>
+          <div><h3>Principal Data Scientist, rising from Senior Data Scientist</h3><div class="role__org">Li &amp; Fung and LFX Digital, Strategic Data Unit</div><p>Led AI-driven product development from conception to deployment, focusing on orchestrating large language models for performance and scale. Product owner of the document intelligence service and group AI development lead. Rebuilt the business analytics pipeline with each business unit.</p></div>
+        </article>
+        <article class="role">
+          <div class="role__when"><span class="role__mark"><img src="/assets/marks/hkdc.png" alt="" loading="lazy" width="48" height="38"></span>Sep 2022 — now</div>
+          <div><h3>Founding Committee</h3><div class="role__org">Hong Kong Data Club</div><p>Founding committee member of Hong Kong's data practitioner community.</p></div>
+        </article>
+        <article class="role">
+          <div class="role__when"><span class="role__mark"><img src="/assets/marks/shkp.png" alt="" loading="lazy" width="48" height="38"></span>Aug 2020 — Mar 2022</div>
+          <div><h3>Senior Data Scientist, rising from Data Scientist</h3><div class="role__org">Sun Hung Kai Properties, Chairman's Office</div><p>Group-level strategy and analysis across mall management, SmarTone, YATA, KMB and The Point. Five data sources fused into hundreds of customer segments, plus bus maintenance optimisation and OCR over vehicles and receipts.</p></div>
+        </article>
+        <article class="role">
+          <div class="role__when"><span class="role__mark"><img src="/assets/marks/hkt.png" alt="" loading="lazy" width="48" height="38"></span>Dec 2016 — Aug 2020</div>
+          <div><h3>Data Scientist, rising from Analyst</h3><div class="role__org">HKT, Group CTO Office</div><p>Team lead. A recommendation engine delivered end to end, credit analytics, and machine learning pipelines over Hadoop, Hive, Spark and MongoDB.</p></div>
+        </article>
+        <article class="role">
+          <div class="role__when"><span class="role__stack" aria-hidden="true">SAP<br>HSB<br>MP</span>2013 — 2016</div>
+          <div><h3>Earlier</h3><div class="role__org">SAP, Hang Seng Bank, Mecom Power</div><p>Big data platform internship at SAP, and before that commercial and retail banking at Hang Seng Bank in Macau. The arc from banking operations to engineering took ten years.</p></div>
+        </article>
       </div>
     </div>
-  </div></section>
-
-
-  <section id="experience"><div class="wrap">
-    <div class="chapter__head" data-in>
-      <h2>Experience</h2>
-    </div>
-    <div class="roles">
-      <article class="role" data-in>
-        <div class="role__when"><span class="role__mark"><img src="assets/marks/crewio.svg" alt="Crewio" loading="lazy" decoding="async"></span>Jul 2026 — now</div>
-        <div>
-          <h3>Lead Engineer</h3>
-          <div class="role__org">Crewio, Hong Kong</div>
-          <p>Leading engineering on an agent and knowledge platform for enterprise and SME customers:
-            shared engines in a monorepo, per-customer deployments across three tenancy tiers, and the
-            architecture underneath them. Where customisation is allowed to live, what a brain may
-            assume, and what activation actually costs per customer.</p>
-        </div>
-      </article>
-      <article class="role" data-in>
-        <div class="role__when"><span class="role__mark"><img src="assets/marks/lifung-mark.svg" alt="Li and Fung" loading="lazy" decoding="async"></span>Mar 2022 — Jul 2026</div>
-        <div>
-          <h3>Principal Data Scientist, rising from Senior Data Scientist</h3>
-          <div class="role__org">Li &amp; Fung and LFX Digital, Strategic Data Unit</div>
-          <p>Led development of AI-driven products from conception to deployment, with a focus on
-            orchestrating large language models for performance and scale. Product owner of the
-            document intelligence service and lead for AI development at group level; product manager
-            across several data products. Rebuilt the business analytics pipeline with management in
-            each business unit.</p>
-        </div>
-      </article>
-      <article class="role" data-in>
-        <div class="role__when"><span class="role__mark"><img src="assets/marks/hkdc.png" alt="Hong Kong Data Club" loading="lazy" decoding="async"></span>Sep 2022 — now</div>
-        <div>
-          <h3>Founding Committee</h3>
-          <div class="role__org">Hong Kong Data Club</div>
-          <p>Founding committee member of Hong Kong's data practitioner community.</p>
-        </div>
-      </article>
-      <article class="role" data-in>
-        <div class="role__when"><span class="role__mark"><img src="assets/marks/shkp.png" alt="Sun Hung Kai Properties" loading="lazy" decoding="async"></span>Aug 2020 — Mar 2022</div>
-        <div>
-          <h3>Senior Data Scientist, rising from Data Scientist</h3>
-          <div class="role__org">Sun Hung Kai Properties, Chairman's Office</div>
-          <p>Group-level strategy and analysis across mall management, SmarTone, YATA, KMB and
-            The Point. Five data sources fused into hundreds of customer segments, plus bus
-            maintenance optimisation and OCR over vehicles and receipts.</p>
-        </div>
-      </article>
-      <article class="role" data-in>
-        <div class="role__when"><span class="role__mark"><img src="assets/marks/hkt.png" alt="HKT" loading="lazy" decoding="async"></span>Dec 2016 — Aug 2020</div>
-        <div>
-          <h3>Data Scientist, rising from Analyst</h3>
-          <div class="role__org">HKT, Group CTO Office</div>
-          <p>Team lead. A recommendation engine delivered end to end, credit analytics, and machine
-            learning pipelines over Hadoop, Hive, Spark and MongoDB.</p>
-        </div>
-      </article>
-      <article class="role" data-in>
-        <div class="role__when"><span class="role__stack"><span class="role__mono" role="img" aria-label="SAP">SAP</span><span class="role__mono" role="img" aria-label="Hang Seng Bank">HSB</span><span class="role__mono" role="img" aria-label="Mecom Power">MP</span></span>2013 — 2016</div>
-        <div>
-          <h3>Earlier</h3>
-          <div class="role__org">SAP, Hang Seng Bank, Mecom Power</div>
-          <p>Big data platform internship at SAP, and before that commercial and retail banking at
-            Hang Seng Bank in Macau. The arc from banking operations to engineering took ten years.</p>
-        </div>
-      </article>
-    </div>
-  </div></section>
-
-  <section id="contact"><div class="wrap contact">
-    <h2 data-in>If you are building something where being wrong is expensive, ask me something specific.</h2>
-    <div class="contact__actions" data-in>
-      <a class="btn btn--primary" href="mailto:eric@crewio.ai?subject=A%20specific%20question">eric@crewio.ai</a>
-      <a class="btn" href="https://www.linkedin.com/in/eric-cp-tai/" rel="me">linkedin.com/in/eric-cp-tai</a>
-    </div>
-    <div class="foot">
-      <p>Eric Tai. Forward-deployed engineer, Hong Kong.</p>
-      <p>Set in Inter. The garden is 1,433 points, and so is the code it becomes.</p>
-      </div>
-  </div></section>
+  </section>
 </main>
-
-<script type="module">
-  import { Spring, pressable, reducedMotion } from "./motion.js";
-
-  // 1. Response: every control acknowledges on pointer-down.
-  document.querySelectorAll(".btn, .nav__links a")
-    .forEach((el) => pressable(el, { scale: el.classList.contains("btn") ? 0.975 : 0.94 }));
-
-  // 2. Scroll edge on the translucent chrome, rather than a permanent rule.
-  const nav = document.querySelector(".nav");
-  const onScroll = () => nav.setAttribute("data-scrolled", String(scrollY > 8));
-  addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
-
-  // 3. Diagrams draw their own flow, once, when first seen.
-  document.querySelectorAll(".dia").forEach((svg) => {
-    svg.querySelectorAll(".edge").forEach((e) => {
-      const len = e.getTotalLength();
-      e.style.setProperty("--len", len.toFixed(1));
-    });
-  });
-  const drawIo = new IntersectionObserver((es) => es.forEach((e) => {
-    if (!e.isIntersecting) return;
-    e.target.classList.add("is-drawn");
-    drawIo.unobserve(e.target);
-  }), { rootMargin: "0px 0px -15% 0px" });
-  document.querySelectorAll(".dia").forEach((d) => drawIo.observe(d));
-
-  // The hero scene is deferred: the title and contact controls are useful
-  // without WebGL, and the matching image underneath is a genuine fallback.
-  {
-    const fallback = document.getElementById("siegeFallback");
-    try {
-      const { SiegeScene } = await import("./assets/hero/siege-scene.js");
-      const scene = new SiegeScene(document.getElementById("siegeGL"), {
-        onReady: () => { fallback.hidden = true; },
-      });
-      if (scene.failed) throw new Error("WebGL unavailable");
-      addEventListener("pagehide", () => scene.destroy(), { once: true });
-    } catch (error) {
-      console.warn("Hero scene unavailable; serving static fallback.", error);
-    }
-  }
-
-  // The route HUD. Arrow keys are scoped to the widget rather than the
-  // document, because arrows are how people scroll and hijacking them globally
-  // costs more than the game feel is worth.
-  {
-    const route = document.getElementById("route");
-    const steps = [...document.querySelectorAll(".step[data-step]")];
-    const nodes = route ? [...route.querySelectorAll(".route__node")] : [];
-    const count = document.getElementById("routeDone");
-    const KEY = "cplog.route.cleared";
-    if (route && steps.length === nodes.length) {
-      let cleared = new Set();
-      try { cleared = new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch { /* private mode */ }
-
-      const paint = () => {
-        nodes.forEach((n) => n.classList.toggle("is-cleared", cleared.has(n.dataset.step)));
-        steps.forEach((el) => el.classList.toggle("is-cleared", cleared.has(el.dataset.step)));
-        count.textContent = cleared.size;
-        route.classList.toggle("is-complete", cleared.size === steps.length);
-      };
-      const clear = (id) => {
-        if (cleared.has(id)) return;
-        cleared.add(id);
-        try { localStorage.setItem(KEY, JSON.stringify([...cleared])); } catch { /* private mode */ }
-        paint();
-      };
-      paint();
-
-      // A step counts as cleared once it has actually been on screen.
-      const seen = new IntersectionObserver((es) => es.forEach((e) => {
-        if (!e.isIntersecting) return;
-        clear(e.target.dataset.step);
-        nodes.forEach((n) => n.removeAttribute("aria-current"));
-        nodes.find((n) => n.dataset.step === e.target.dataset.step)
-             ?.setAttribute("aria-current", "step");
-      }), { rootMargin: "-45% 0px -45% 0px" });
-      steps.forEach((el) => seen.observe(el));
-
-      // Roving tabindex: the route is one tab stop, arrows move within it.
-      route.addEventListener("keydown", (event) => {
-        const d = event.key === "ArrowRight" ? 1 : event.key === "ArrowLeft" ? -1 : 0;
-        if (!d) return;
-        event.preventDefault();
-        const i = nodes.indexOf(document.activeElement);
-        const next = nodes[Math.min(nodes.length - 1, Math.max(0, (i < 0 ? 0 : i) + d))];
-        nodes.forEach((n) => n.setAttribute("tabindex", n === next ? "0" : "-1"));
-        next.focus();
-      });
-      nodes.forEach((n) => n.addEventListener("focus", () => {
-        nodes.forEach((m) => m.setAttribute("tabindex", m === n ? "0" : "-1"));
-      }));
-    }
-  }
-
-  // Carry the hero's dark world onto the sticky nav, and only there.
-  {
-    const hero = document.querySelector(".siege-hero");
-    const nav = document.querySelector(".nav");
-    if (hero && nav) {
-      new IntersectionObserver(([entry]) => {
-        nav.classList.toggle("is-over-hero", entry.isIntersecting);
-      }, { rootMargin: "-64px 0px 0px 0px" }).observe(hero);
-    }
-  }
-
-  const io = new IntersectionObserver((es) => es.forEach((e) => {
-    if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
-  }), { rootMargin: "0px 0px -10% 0px" });
-  document.querySelectorAll("[data-in]").forEach((el) => io.observe(el));
-
-  // scroll-spy: the nav answers "where am I", which is wayfinding, not polish
-  const links = [...document.querySelectorAll(".nav__links a")];
-  const spy = new IntersectionObserver((es) => {
-    // above the first section nothing is current: marking Expertise while the
-    // reader is still in the hero is a wrong answer, not a default one
-    if (scrollY < innerHeight * 0.5) {
-      links.forEach((l) => l.removeAttribute("aria-current"));
-      return;
-    }
-    es.forEach((e) => {
-      if (!e.isIntersecting) return;
-      links.forEach((l) => l.setAttribute("aria-current", String(l.getAttribute("href") === "#" + e.target.id)));
-    });
-  }, { rootMargin: "-64px 0px -60% 0px" });
-  addEventListener("scroll", () => {
-    if (scrollY < innerHeight * 0.5) links.forEach((l) => l.removeAttribute("aria-current"));
-  }, { passive: true });
-  document.querySelectorAll("main section[id]").forEach((s) => spy.observe(s));
-</script>
+<footer class="contact" id="contact">
+  <div class="wide">
+    <div class="contact-inner">
+      <div><p class="eyebrow">Get in touch</p><h2>If you are building something where being wrong is expensive, ask me something specific.</h2></div>
+      <div class="contact-links">
+        <a href="mailto:eric@crewio.ai?subject=A%20specific%20question">eric@crewio.ai ↗</a>
+        <a href="https://www.linkedin.com/in/eric-cp-tai/" rel="me">LinkedIn ↗</a>
+        <a href="https://github.com/cplog">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="foot"><p>Eric Tai · Hong Kong</p><p>Original, real-time miniature world. Built with Three.js.</p></div>
+  </div>
+</footer>
+<script type="module" src="/assets/world/home.js"></script>
 </body>
 </html>
