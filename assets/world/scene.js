@@ -16,6 +16,7 @@ const mats = Object.fromEntries(Object.entries(C).map(([name, color]) => [
 ]));
 const signal = new THREE.MeshStandardMaterial({ color: 0xd45b39, emissive: 0xbd4329, emissiveIntensity: .75, roughness: .35 });
 const deliveredSignal = new THREE.MeshStandardMaterial({ color: 0x8aa680, emissive: 0x4a7950, emissiveIntensity: .6, roughness: .48 });
+const uncertainSignal = new THREE.MeshStandardMaterial({ color: 0xe7b655, emissive: 0xae7625, emissiveIntensity: .35, roughness: .5 });
 const geom = new Map();
 const v = (x, y, z) => new THREE.Vector3(x, y, z);
 const clamp = (n, lo, hi) => Math.max(lo, Math.min(hi, n));
@@ -311,6 +312,17 @@ function buildWorld(scene) {
   box(token, .22, .040, .17, 0, .068, 0, "pale", .012, false);
   plaque(token, "R-021", .20, .082, 0,.09,0,{ horizontal:true });
   const tokenBody = token.children[0];
+  const records = Array.from({ length:12 }, (_, i) => {
+    const parcel = group(world);
+    box(parcel, .55, .20, .40, 0, 0, 0, "white", .045);
+    plaque(parcel, String(i + 1).padStart(2, "0"), .37, .24, 0, .106, 0, { horizontal:true });
+    parcel.visible = false;
+    return parcel;
+  });
+  const holdPad = box(world, 1.05, .10, .75, 4.65, .43, 3.83, "ink", .04);
+  holdPad.userData.shot = 5;
+  pickables.push(holdPad);
+  plaque(world, "HOLD", .66, .20, 4.65, .49, 3.83, { horizontal:true, dark:true });
   const fractionNear = (x,z) => {
     let best = 0, distance = Infinity;
     for (let i = 0; i <= 1500; i++) {
@@ -330,7 +342,7 @@ function buildWorld(scene) {
   }
   const held = path.getPointAt(positions.waiting);
   if (held.x < 4.5 || Math.abs(held.z-2.65)>.02) throw new Error("Record is not clear of the gate's swing.");
-  return { world, path, token, tokenBody, positions, gate, archive, context, delivery, stations:[a,b,c,d], pickables };
+  return { world, path, token, tokenBody, records, holdPad, positions, gate, archive, context, delivery, stations:[a,b,c,d], pickables };
 }
 
 function batchStatic(model) {
@@ -339,7 +351,7 @@ function batchStatic(model) {
     ...model.context.pulses.map(p => p.pulse), ...model.delivery.statusLights,
     ...model.delivery.bars.map(b => b.bar), ...model.stations.map(s => s.userData.highlight),
   ]);
-  for (const root of [model.token, ...model.gate.wings]) root.traverse(o => dynamic.add(o));
+  for (const root of [model.token, ...model.records, ...model.gate.wings]) root.traverse(o => dynamic.add(o));
   model.world.updateMatrixWorld(true);
   const buckets = new Map();
   model.world.traverse(o => {
@@ -427,7 +439,7 @@ export function createAtlas(canvas) {
   const lookAt = new THREE.Vector3(), target = new THREE.Vector3();
   const direction = v(1,1,1).normalize(), up = v(0,1,0);
   let aspect = 1, width = 0, height = 0, lastRecord, lastGate, lastActivity;
-  let viewHeight = 13.1, viewYaw = 0, firstFrame = true, lastMachine = 0, renderedDelivered = false, renderedFlagged = false;
+  let viewHeight = 13.1, viewYaw = 0, firstFrame = true, lastMachine = 0, renderedDelivered = false, renderedFlagged = false, recordCount = 0, frontProgress = 0;
   function resize() {
     const rect = canvas.parentElement.getBoundingClientRect();
     if (rect.width < 1 || rect.height < 1) return false;
@@ -439,7 +451,8 @@ export function createAtlas(canvas) {
     return true;
   }
   function draw({ progress = 0, record = model.positions.start, gate = 0, delivered = false,
-    immediate = false, hover = 0, yaw = 0, dragging = false, dt = 1/60, activity = 0, activityProgress = 0, blocked = false, flagged = false } = {}) {
+    immediate = false, hover = 0, yaw = 0, dragging = false, dt = 1/60, activity = 0, activityProgress = 0, blocked = false, flagged = false,
+    shift = null, reduced = false } = {}) {
     const resized = resize();
     if (!width || !height) return false;
     progress = clamp(immediate ? Math.round(progress) : progress, 0, 4);
@@ -447,7 +460,8 @@ export function createAtlas(canvas) {
     target.fromArray(SHOTS[lo].look).lerp(v(...SHOTS[hi].look), t);
     const fromHeight = Math.max(SHOTS[lo].height, SHOTS[lo].width/aspect);
     const toHeight = Math.max(SHOTS[hi].height, SHOTS[hi].width/aspect);
-    const targetHeight = fromHeight + (toHeight-fromHeight)*t;
+    let targetHeight = fromHeight + (toHeight-fromHeight)*t;
+    if (shift) { target.set(3.15,.65,0); targetHeight = Math.max(9.2,11.2/aspect); }
     const alpha = immediate || resized || firstFrame ? 1 : 1-Math.exp(-14*dt);
     lookAt.lerp(target, alpha);
     viewHeight += (targetHeight-viewHeight)*alpha;
@@ -460,6 +474,37 @@ export function createAtlas(canvas) {
     camera.position.copy(direction).applyAxisAngle(up,viewYaw).multiplyScalar(30).add(lookAt);
     camera.lookAt(lookAt);
     firstFrame = false;
+    model.token.visible = !shift;
+    model.records.forEach(parcel => { parcel.visible = false; });
+    recordCount = 0;
+    frontProgress = shift?.jobs[0]?.p || 0;
+    if (shift) {
+      const displayRecord = (job, fraction, outgoing = null) => {
+        const parcel = model.records[job.id - 1];
+        parcel.visible = true; recordCount++;
+        parcel.position.copy(model.path.getPointAt(clamp(fraction,0,1)));
+        parcel.position.y += .15;
+        parcel.rotation.y = Math.atan2(model.path.getTangentAt(clamp(fraction,0,1)).x, model.path.getTangentAt(clamp(fraction,0,1)).z) - Math.PI/2;
+        parcel.children[0].material = job.checked ? job.type === "conflict" ? signal : deliveredSignal : job.hint ? uncertainSignal : mats.white;
+        if (outgoing?.action === "hold") parcel.position.z += (reduced ? 1 : outgoing.t) * 1.18;
+        if (outgoing?.action === "ship") parcel.children[0].material = job.type === "conflict" ? signal : deliveredSignal;
+      };
+      for (const job of shift.jobs) {
+        const p = reduced ? Math.floor(job.p * 4) / 4 : job.p;
+        displayRecord(job, model.positions.start + (model.positions.waiting-model.positions.start) * p);
+      }
+      if (shift.out) {
+        const out = shift.out;
+        const travel = reduced ? 1 : clamp((out.t-.2)/.8,0,1);
+        displayRecord(out, model.positions.waiting + (out.action === "ship" ? (model.positions.end-model.positions.waiting)*travel : 0), out);
+      }
+      gate = shift.out?.action === "ship" ? reduced ? 1 : clamp(shift.out.t/.2,0,1) : 0;
+      delivered = shift.lastOutcome === "good" || shift.lastOutcome === "bad";
+      flagged = shift.lastOutcome === "bad";
+      blocked = shift.jam;
+      activity = shift.checking ? 2 : shift.out?.action === "ship" ? 4 : 0;
+      activityProgress = reduced ? 1 : shift.checking ? 1-shift.checking : shift.out?.t || 0;
+    }
     const pos = model.path.getPointAt(clamp(record,0,1));
     const tangent = model.path.getTangentAt(clamp(record,0,1));
     model.token.position.copy(pos); model.token.position.y += .111;
@@ -469,7 +514,8 @@ export function createAtlas(canvas) {
     model.gate.wings[1].rotation.y = -gate * Math.PI / 2;
     model.gate.indicator.material = delivered && !flagged ? deliveredSignal : signal;
     model.delivery.statusLights.forEach(m => { m.material = delivered ? flagged ? signal : deliveredSignal : mats.sand; });
-    const scanning = activity === 1 ? Math.sin(Math.PI*activityProgress) : Math.max(0,1-Math.abs(record-model.positions.archive)*70)*.2;
+    const scanning = shift ? reduced ? 0 : Math.max(0,...shift.jobs.map(job=>1-Math.abs(job.p-.14)*12))
+      : activity === 1 ? Math.sin(Math.PI*activityProgress) : Math.max(0,1-Math.abs(record-model.positions.archive)*70)*.2;
     model.archive.scanner.material = scanning > .15 ? signal : mats.rust;
     model.archive.scanner.position.y = .879 - scanning*.14;
     model.archive.scannerLight.intensity = scanning * .85;
@@ -487,8 +533,12 @@ export function createAtlas(canvas) {
       bar.scale.y = activation;
       bar.position.y = .50 + height*activation/2;
     }
-    model.stations.forEach((s,i) => { s.userData.highlight.material = (hover === i+1 || Math.round(progress) === i+1) ? mats.rust : mats.sage; });
-    if (record !== lastRecord || gate !== lastGate || activityProgress !== lastActivity) {
+    model.stations.forEach((s,i) => {
+      s.userData.highlight.material = shift && ((i === 1 && (shift.jam || shift.checking)) || (i === 2 && shift.jobs[0]?.p === 1))
+        ? uncertainSignal : (hover === i+1 || (!shift && Math.round(progress) === i+1)) ? mats.rust : mats.sage;
+    });
+    model.holdPad.material = hover === 5 ? uncertainSignal : mats.ink;
+    if (shift || record !== lastRecord || gate !== lastGate || activityProgress !== lastActivity) {
       renderer.shadowMap.needsUpdate = true;
       lastRecord = record; lastGate = gate; lastActivity = activityProgress;
     }
@@ -515,6 +565,14 @@ export function createAtlas(canvas) {
       tokenScreenX:model.token.position.clone().project(camera).x.toFixed(3),
       tokenScreenY:model.token.position.clone().project(camera).y.toFixed(3),
       delivered:renderedDelivered, flagged:renderedFlagged,
+      recordCount,
+      frontProgress:frontProgress.toFixed(3),
+      contextScreenX:model.stations[1].position.clone().add(v(0,.6,0)).project(camera).x.toFixed(3),
+      contextScreenY:model.stations[1].position.clone().add(v(0,.6,0)).project(camera).y.toFixed(3),
+      gateScreenX:model.stations[2].position.clone().add(v(0,.6,0)).project(camera).x.toFixed(3),
+      gateScreenY:model.stations[2].position.clone().add(v(0,.6,0)).project(camera).y.toFixed(3),
+      holdScreenX:model.holdPad.position.clone().project(camera).x.toFixed(3),
+      holdScreenY:model.holdPad.position.clone().project(camera).y.toFixed(3),
     }),
     dispose: () => { environment.dispose(); renderer.dispose(); },
   };

@@ -21,7 +21,7 @@
 <meta name="twitter:description" content="Explore the work of a forward-deployed engineer in Hong Kong.">
 <meta name="twitter:image" content="https://cplog.github.io/assets/og.png">
 <link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/home.css?v=rush-1">
 </head>
 <body class="home-page">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -46,7 +46,7 @@
         <a class="button button--ink" href="#step-01">Explore the work <span aria-hidden="true">↘</span></a>
         <a class="text-link" href="#contact">Get in touch</a>
       </div>
-      <p class="intro-note">Read the story, or run the little factory.</p>
+      <p class="intro-note">Read the story, or take a shift at the factory.</p>
     </section>
     <figure class="atlas-stage" id="atlasStage" data-mode="still" data-workflow="idle" aria-labelledby="atlasTitle">
       <div class="atlas-top">
@@ -69,20 +69,31 @@
         <span>Illustrative factory</span>
       </figcaption>
       <div class="factory-console" id="workflow">
+        <div class="shift-hud" id="shiftHud" hidden>
+          <span>Score <b id="shiftScore">0</b><small id="scoreDelta"></small></span>
+          <span>Done <b id="shiftProgress">0/12</b></span>
+          <span>Next <b id="shiftCombo">×1</b></span>
+          <span>Strikes <b id="shiftStrikes">0/3</b></span>
+        </div>
+        <ol class="shift-queue" id="shiftQueue" role="list" hidden>
+          <li><b>—</b><span>Empty</span></li><li><b>—</b><span>Empty</span></li>
+          <li><b>—</b><span>Empty</span></li><li><b>—</b><span>Empty</span></li>
+        </ol>
         <div class="factory-readout">
-          <p class="demo-status" id="demoStatus" role="status">Send R-021 through the factory. You control the approval gate.</p>
-          <span class="factory-phase" id="factoryPhase" aria-hidden="true">READY</span>
+          <p class="demo-status" id="demoStatus" role="status" aria-atomic="true">12 jobs. Goal: 1,800 points. Three strikes stop the line. Ship clean jobs unchecked for +50.</p>
+          <span class="factory-phase" id="factoryPhase" aria-hidden="true">RUSH SHIFT</span>
         </div>
-        <div class="demo-actions">
-          <button type="button" id="runDemo" hidden>Send a record <span aria-hidden="true">→</span></button>
-          <button type="button" id="messyDemo" class="secondary" hidden>Try missing ID</button>
-          <div id="demoChoices" class="demo-choices" hidden>
-            <button type="button" id="approveDemo">Approve</button>
-            <button type="button" id="fixDemo" hidden>Add ID</button>
-            <button type="button" class="secondary" id="rejectDemo">Reject</button>
-          </div>
+        <div class="demo-actions shift-actions" id="shiftActions" hidden>
+          <button type="button" class="secondary" id="checkRecord" aria-keyshortcuts="c">Check [C]</button>
+          <button type="button" class="secondary" id="shipRecord" aria-keyshortcuts="g">Ship [G]</button>
+          <button type="button" class="secondary" id="holdRecord" aria-keyshortcuts="x">Hold [X]</button>
         </div>
-        <noscript><p class="demo-copy">A record travels through extraction, context and a human decision. Approval sends it to production. Rejection leaves it Pending.</p></noscript>
+        <div class="demo-actions shift-utility">
+          <button type="button" id="runShift" hidden>Start shift</button>
+          <label class="pace-field" id="paceField" hidden><input type="checkbox" id="relaxedPace"> Relaxed pace</label>
+          <button type="button" class="secondary" id="exitShift" hidden>Back to story</button>
+        </div>
+        <noscript><p class="demo-copy">Enable JavaScript to play Rush Shift. Ship clear records, hold conflicts, and repair missing IDs. The portfolio below remains readable without it.</p></noscript>
       </div>
       <nav class="atlas-route" aria-label="Explore the engineering atlas">
         <a href="#home" data-shot="0" aria-current="location"><small>00</small>Atlas</a>
@@ -127,7 +138,7 @@
             <h3>An agent platform under approval.</h3>
             <p>A scattered messaging estate consolidated behind one agent platform, with operational agents for procurement chasing, usage analysis and an approval step recorded before anything applies.</p>
           </article>
-          <p class="method">Try it in the factory: send the sample record, then approve or reject it at the gate. The simulation does not connect to a real system.</p>
+          <p class="method">Try a factory shift: check uncertain records, repair missing IDs and keep conflicts out of production. The game does not connect to a real system.</p>
         </section>
         <section class="chapter" id="step-03" data-scene="4" aria-labelledby="production-heading">
           <p class="eyebrow">04 / Production</p>
@@ -228,6 +239,6 @@
     <div class="foot"><p>Eric Tai · Hong Kong</p><p>Original, real-time miniature world. Built with Three.js.</p></div>
   </div>
 </footer>
-<script type="module" src="/assets/world/home.js"></script>
+<script type="module" src="/assets/world/home.js?v=rush-1"></script>
 </body>
 </html>

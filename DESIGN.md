@@ -5,7 +5,7 @@
 The portfolio is an editorial fieldbook with one original real-time miniature.
 It shows an engineer's approach to moving work from source data into production.
 The four stations represent the publicly described work at Li & Fung, Sun Hung
-Kai Properties, Crewio and HKT. The miniature and R-021 are illustrations,
+Kai Properties, Crewio and HKT. The miniature and its numbered jobs are illustrations,
 not records from those firms.
 
 - One physical world. Scroll moves a camera through it; a red rail joins the
@@ -42,18 +42,31 @@ not records from those firms.
   interruptible and settles with exponential damping (14/s).
 - Horizontal dragging turns the model within 0.65 radians. Turn buttons offer
   the same action without dragging. Vertical touch gestures scroll the page.
-- One console stays with the model. Send a record, observe extraction and context,
-  then approve or reject it. A missing-ID example stops until repaired or rejected.
-- The next fault example conflicts with a Closed source record. Approval produces
-  a visibly flagged output; rejection holds it. These are illustrative records.
-- The source record moves along the same closed-door rail. The wings fully
-  open before an approved record crosses; rejecting leaves the record Pending.
-- No automatic application. The sample has no network write path.
-- Meaningful station motion and on-demand rendering.
-  No permanent rendering loop. The motion control and reduced motion use discrete still
-  views and instant simulated state changes.
+- Rush Shift gives the model a playable loop. Twelve jobs arrive, with up to four
+  on the belt. The first two teach the controls without queue pressure. Later jobs
+  arrive every 3.2 to 1.8 seconds; their order and imperfect scan hints vary.
+- Tap Context or press C to check the front job. The check holds the belt for one
+  second, reveals a conflict or repairs a missing ID. Tap the gate / G to ship,
+  or X to hold. Native buttons offer the same actions. Letter shortcuts only run
+  while focus is in the factory.
+- Clean deliveries score 100 times the streak, capped at four, plus 50 if shipped
+  without a check. That bonus gives faster, riskier decisions a higher score ceiling.
+  Holding a conflict
+  preserves the streak. Discarding useful work costs up to 50 points and resets
+  it. A missed ID jams the gate; Context repairs it. Shipping a conflict or
+  overflowing the four-job queue costs a strike. Three strikes halt the line.
+- Clear all twelve jobs with at least 1,800 points to win. Best scores stay on
+  this device, separately for rush and relaxed pace. Storage failure does not
+  prevent play. No real system is connected.
+- Active play uses a stable view of Context and Approval and expands the stage
+  on phones. Back to story restores the editorial layout. The gate opens before
+  shipped jobs cross; held jobs move into the tray beside the gate.
+- Render on demand outside play. Pause, hidden tabs and an off-screen stage stop
+  the game clock. Reduced motion uses discrete record positions. Relaxed pace
+  waits for each decision and has no queue pressure; it is separate from motion.
 - WebGL failure, context loss and disabled scripts leave readable HTML and a
-  still image. Links and chapter controls remain usable.
+  still image. Without WebGL the queue and controls play the same game. Without
+  JavaScript the portfolio and all chapter links remain readable.
 
 ## Design and implementation references
 
