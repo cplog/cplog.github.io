@@ -72,7 +72,7 @@
         <div class="shift-hud" id="shiftHud" hidden>
           <span>Score <b id="shiftScore">0</b><small id="scoreDelta"></small></span>
           <span>Done <b id="shiftProgress">0/12</b></span>
-          <span>Streak <b id="shiftCombo">×1</b></span>
+          <span>Next <b id="shiftCombo">×1</b></span>
           <span>Strikes <b id="shiftStrikes">0/3</b></span>
         </div>
         <ol class="shift-queue" id="shiftQueue" role="list" hidden>
@@ -80,12 +80,12 @@
           <li><b>—</b><span>Empty</span></li><li><b>—</b><span>Empty</span></li>
         </ol>
         <div class="factory-readout">
-          <p class="demo-status" id="demoStatus" role="status" aria-atomic="true">12 records. Reach 1,800 points before three strikes. Check uncertain jobs; keep the belt moving.</p>
+          <p class="demo-status" id="demoStatus" role="status" aria-atomic="true">12 jobs. Goal: 1,800 points. Three strikes stop the line. Ship clean jobs unchecked for +50.</p>
           <span class="factory-phase" id="factoryPhase" aria-hidden="true">RUSH SHIFT</span>
         </div>
         <div class="demo-actions shift-actions" id="shiftActions" hidden>
           <button type="button" class="secondary" id="checkRecord" aria-keyshortcuts="c">Check [C]</button>
-          <button type="button" id="shipRecord" aria-keyshortcuts="g">Ship [G]</button>
+          <button type="button" class="secondary" id="shipRecord" aria-keyshortcuts="g">Ship [G]</button>
           <button type="button" class="secondary" id="holdRecord" aria-keyshortcuts="x">Hold [X]</button>
         </div>
         <div class="demo-actions shift-utility">

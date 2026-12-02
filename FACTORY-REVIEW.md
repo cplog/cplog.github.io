@@ -21,6 +21,13 @@ scoped C/G/X shortcuts use the same actions as model picking. Relaxed pace remov
 queue pressure; reduced motion changes only the rendering. Score announcements
 use one polite status region, not a live announcement on every frame.
 
+The implementation review found that checking every job had too little cost.
+Unchecked clean shipments now earn a visible +50 bonus. Seeded strategy checks
+compare safe inspection, following hints and blind shipping, with reaction time.
+The safe route can clear the shift; taking risks can beat its score and can also
+cause strikes. Ship and Hold have equal weight. The Hold tray is clickable, model
+clicks retain keyboard control, and still mode names its actual console controls.
+
 The earlier review below records the camera and layout work retained by the game.
 
 The current site is plain HTML/CSS with a self-hosted Three.js model. Its existing

@@ -96,8 +96,9 @@
 .demo-actions button:disabled { background: transparent; color: var(--ink-3); border-color: var(--border-strong); cursor: not-allowed; }
 .shift-hud { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: .6rem; font: 600 .63rem/1.4 var(--mono); color: #c2ccbf; }
 .shift-hud b { display: block; font: 800 1.3rem/1.25 var(--font); font-variant-numeric: tabular-nums; color: #f2efe6; }
-.shift-hud > span:first-child { position: relative; }
-.shift-hud small { position: absolute; right: .4rem; bottom: .2rem; font-size: .6rem; color: #f0a78e; }
+.shift-hud > span:first-child { display: grid; grid-template-columns: auto 1fr; }
+.shift-hud small { grid-area: 2 / 2; align-self: end; margin-left: .4rem; font-size: .6rem; color: #f0a78e; }
+.shift-hud > span:first-child b { grid-area: 2 / 1; }
 .shift-queue { list-style: none; margin: .2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .35rem; }
 .shift-queue li { min-width: 0; border: 1px solid #657363; padding: .3rem .45rem; display: flex; align-items: center; gap: .5rem; color: #c2ccbf; }
 .shift-queue li:first-child { border-color: #f0a78e; background: #f0a78e10; }

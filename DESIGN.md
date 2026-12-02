@@ -49,7 +49,9 @@ not records from those firms.
   second, reveals a conflict or repairs a missing ID. Tap the gate / G to ship,
   or X to hold. Native buttons offer the same actions. Letter shortcuts only run
   while focus is in the factory.
-- Clean deliveries score 100 times the streak, capped at four. Holding a conflict
+- Clean deliveries score 100 times the streak, capped at four, plus 50 if shipped
+  without a check. That bonus gives faster, riskier decisions a higher score ceiling.
+  Holding a conflict
   preserves the streak. Discarding useful work costs up to 50 points and resets
   it. A missed ID jams the gate; Context repairs it. Shipping a conflict or
   overflowing the four-job queue costs a strike. Three strikes halt the line.

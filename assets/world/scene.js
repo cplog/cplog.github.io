@@ -319,7 +319,9 @@ function buildWorld(scene) {
     parcel.visible = false;
     return parcel;
   });
-  box(world, 1.05, .10, .75, 4.65, .43, 3.83, "ink", .04);
+  const holdPad = box(world, 1.05, .10, .75, 4.65, .43, 3.83, "ink", .04);
+  holdPad.userData.shot = 5;
+  pickables.push(holdPad);
   plaque(world, "HOLD", .66, .20, 4.65, .49, 3.83, { horizontal:true, dark:true });
   const fractionNear = (x,z) => {
     let best = 0, distance = Infinity;
@@ -340,7 +342,7 @@ function buildWorld(scene) {
   }
   const held = path.getPointAt(positions.waiting);
   if (held.x < 4.5 || Math.abs(held.z-2.65)>.02) throw new Error("Record is not clear of the gate's swing.");
-  return { world, path, token, tokenBody, records, positions, gate, archive, context, delivery, stations:[a,b,c,d], pickables };
+  return { world, path, token, tokenBody, records, holdPad, positions, gate, archive, context, delivery, stations:[a,b,c,d], pickables };
 }
 
 function batchStatic(model) {
@@ -535,6 +537,7 @@ export function createAtlas(canvas) {
       s.userData.highlight.material = shift && ((i === 1 && (shift.jam || shift.checking)) || (i === 2 && shift.jobs[0]?.p === 1))
         ? uncertainSignal : (hover === i+1 || (!shift && Math.round(progress) === i+1)) ? mats.rust : mats.sage;
     });
+    model.holdPad.material = hover === 5 ? uncertainSignal : mats.ink;
     if (shift || record !== lastRecord || gate !== lastGate || activityProgress !== lastActivity) {
       renderer.shadowMap.needsUpdate = true;
       lastRecord = record; lastGate = gate; lastActivity = activityProgress;
@@ -568,6 +571,8 @@ export function createAtlas(canvas) {
       contextScreenY:model.stations[1].position.clone().add(v(0,.6,0)).project(camera).y.toFixed(3),
       gateScreenX:model.stations[2].position.clone().add(v(0,.6,0)).project(camera).x.toFixed(3),
       gateScreenY:model.stations[2].position.clone().add(v(0,.6,0)).project(camera).y.toFixed(3),
+      holdScreenX:model.holdPad.position.clone().project(camera).x.toFixed(3),
+      holdScreenY:model.holdPad.position.clone().project(camera).y.toFixed(3),
     }),
     dispose: () => { environment.dispose(); renderer.dispose(); },
   };

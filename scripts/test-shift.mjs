@@ -36,6 +36,7 @@ assert.equal(perfect.strikes, 0);
 
 const jam = createShift(true, () => .42);
 atGate(jam);actOnShift(jam, "ship");
+assert.equal(jam.score, 150, "Unchecked clean work earns the visible +50 bonus");
 atGate(jam);actOnShift(jam, "hold");
 atGate(jam);actOnShift(jam, "ship");
 assert(jam.jam);
@@ -88,4 +89,28 @@ for (const dt of [.0167, .05, .25]) {
   assert.equal(rush.status, "won", `Rush must be winnable at a ${dt}s update interval`);
   assert(rush.elapsed < 40, "The introductory shift should stay short");
 }
+const outcomes = { check:[], hints:[], rush:[] };
+for (let seed = 1; seed <= 40; seed++) {
+  for (const strategy of Object.keys(outcomes)) {
+    let randomState = seed;
+    const random = () => ((randomState = (Math.imul(randomState,1664525)+1013904223)>>>0) / 4294967296);
+    const shift = createShift(false, random);
+    let nextAction = .25;
+    for (let n = 0; n < 2400 && shift.status === "playing"; n++) {
+      stepShift(shift, .05);
+      const job = shift.jobs[0];
+      if (!job || shift.checking || shift.out || shift.elapsed < nextAction) continue;
+      const check = shift.jam || (!job.checked && (strategy === "check" || strategy === "hints" && job.hint));
+      const action = check ? "check" : job.checked && job.type === "conflict" ? "hold" : "ship";
+      if (actOnShift(shift,action)) nextAction = shift.elapsed + .25;
+    }
+    assert.notEqual(shift.status,"playing","Every strategy must reach an end state");
+    outcomes[strategy].push(shift);
+  }
+}
+assert(outcomes.check.every(s=>s.status==="won"&&s.score===3000));
+assert(outcomes.hints.some(s=>s.score>3000),"Taking a calculated risk can beat the safe score");
+assert(outcomes.hints.some(s=>s.strikes>0),"Hints must not guarantee correctness");
+assert(outcomes.rush.some(s=>s.status==="lost"),"Blind shipping can halt the line");
+console.log("BALANCE",Object.fromEntries(Object.entries(outcomes).map(([name,runs])=>[name,{wins:runs.filter(s=>s.status==="won").length,best:Math.max(...runs.map(s=>s.score)),mean:Math.round(runs.reduce((n,s)=>n+s.score,0)/runs.length)}])));
 console.log("PASS Shift rules: full win, jam repair, double-action guard, risky hints, strikes, overflow and no reject-all win");

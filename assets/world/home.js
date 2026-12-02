@@ -57,7 +57,7 @@ function updateChapter() {
 function updateCaption() {
   if (active < 0) return;
   $("sceneName").textContent = shift ? "Rush Shift" : captions[active][0];
-  $("sceneDetail").textContent = shift ? "· tap Context to check, Gate to ship" : "· " + captions[active][1];
+  $("sceneDetail").textContent = shift ? atlas ? "· tap Context, Gate or Hold tray" : "· use Check / Ship / Hold below" : "· " + captions[active][1];
 }
 function focusView(shot, immediate = false) {
   view = shot; viewAnchor = Math.round(getProgress()); manualReading = false;
@@ -84,7 +84,7 @@ function renderShift(force = false) {
   stage.dataset.ready = String(!!front && front.p === 1 && !busy);
   $("shiftScore").textContent = shift.score.toLocaleString("en");
   $("shiftProgress").textContent = `${shift.resolved}/${SHIFT_SIZE}`;
-  $("shiftCombo").textContent = `×${Math.max(1, Math.min(4, shift.streak))}`;
+  $("shiftCombo").textContent = `×${Math.min(4, shift.streak + 1)}`;
   $("shiftStrikes").textContent = `${shift.strikes}/3`;
   $("scoreDelta").textContent = shift.delta;
   $("factoryPhase").textContent = shiftPaused ? "PAUSED" : !running ? shift.status === "won" ? "CLEARED" : "TRY AGAIN"
@@ -137,13 +137,17 @@ $("exitShift").addEventListener("click", () => {
   for (const id of ["shiftHud","shiftQueue","shiftActions","exitShift"]) $(id).hidden = true;
   $("paceField").hidden = false;
   run.textContent = "Start shift";
-  status.textContent = "12 records. Reach 1,800 points before three strikes. Check uncertain jobs; keep the belt moving.";
+  status.textContent = "12 jobs. Goal: 1,800 points. Three strikes stop the line. Ship clean jobs unchecked for +50.";
   $("factoryPhase").textContent = "RUSH SHIFT";
   focusView(0, true); updateCaption(); updateStill(); run.focus({ preventScroll:true });
 });
 for (const [action, button] of Object.entries(actions)) button.addEventListener("click", () => act(action));
 stage.addEventListener("keydown", e => {
-  if (!shift || e.ctrlKey || e.altKey || e.metaKey || e.repeat || e.target.closest("input,select,textarea")) return;
+  if (!shift || shift.status !== "playing" || e.ctrlKey || e.altKey || e.metaKey || e.target.closest("input,select,textarea")) return;
+  if (e.repeat) {
+    if (e.key === "Enter" && e.target.closest("#shiftActions")) e.preventDefault();
+    return;
+  }
   const action = {c:"check", g:"ship", x:"hold"}[e.key.toLowerCase()];
   if (action) { e.preventDefault(); act(action); }
 });
@@ -192,7 +196,7 @@ function visibilityChanged() { lastTime = 0; if (visible && !document.hidden) re
 document.addEventListener("visibilitychange", visibilityChanged);
 new ResizeObserver(() => { snap = true; readingChanged(); }).observe($("atlasViewport"));
 new IntersectionObserver(entries => {
-  visible = entries[0].isIntersecting; visibilityChanged();
+  visible = entries[0].isIntersecting; stage.dataset.inView = String(visible); visibilityChanged();
 }, { threshold:0 }).observe(stage);
 
 function setMotion(off) {
@@ -201,7 +205,7 @@ function setMotion(off) {
   document.body.dataset.motion = off || !atlas ? "off" : "on";
   $("motionToggle").textContent = off ? "Enable motion" : "Reduce motion";
   $("atlasMode").textContent = atlas ? (off ? "Still poses" : "Play the factory") : "Still view";
-  readingChanged();
+  updateCaption(); readingChanged();
 }
 $("motionToggle").addEventListener("click", () => setMotion(!paused));
 reduce.addEventListener("change", e => setMotion(e.matches));
@@ -213,7 +217,7 @@ function useStill() {
   $("motionToggle").hidden = true; $("viewControls").hidden = true;
   $("atlasMode").textContent = "Still view";
   document.documentElement.dataset.motion = "off"; document.body.dataset.motion = "off";
-  updateStill(); schedule();
+  updateCaption(); updateStill(); schedule();
 }
 canvas.addEventListener("webglcontextlost", e => { e.preventDefault(); useStill(); });
 
@@ -231,9 +235,10 @@ function inspect(shot, immediate = false) {
   if (shift) {
     if (shot === 2) act("check");
     if (shot === 3) act("ship");
+    if (shot === 5) act("hold");
     return;
   }
-  focusView(shot, immediate);
+  focusView(shot === 5 ? 3 : shot, immediate);
 }
 canvas.addEventListener("pointerdown", e => {
   if (!atlas || !e.isPrimary || e.button !== 0 || drag) return;
@@ -267,6 +272,7 @@ function endDrag(e) {
   suppressClick = drag.moved;
   drag = null; canvas.classList.remove("dragging");
   if (canvas.hasPointerCapture(e.pointerId)) canvas.releasePointerCapture(e.pointerId);
+  if (shift) run.focus({ preventScroll:true });
 }
 canvas.addEventListener("pointerup", endDrag);
 canvas.addEventListener("pointercancel", endDrag);
@@ -274,6 +280,8 @@ canvas.addEventListener("lostpointercapture", endDrag);
 canvas.addEventListener("pointerleave", () => { if (!drag) { hovered = 0; canvas.dataset.hoverShot = "0"; schedule(); } });
 canvas.addEventListener("click", e => {
   if (suppressClick) { suppressClick = false; return; }
+  // Pointer play keeps letter shortcuts inside the factory, not the whole page.
+  if (shift) run.focus({ preventScroll:true });
   const shot = atlas?.pick(e.clientX, e.clientY);
   if (shot) inspect(shot);
 });

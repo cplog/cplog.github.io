@@ -100,10 +100,11 @@ export function actOnShift(shift, action) {
   shift.out = { ...job, action, t: 0 };
   if (action === "ship" && job.type !== "conflict") {
     shift.streak++;
-    const points = 100 * Math.min(4, shift.streak);
+    const bonus = job.checked ? 0 : 50;
+    const points = 100 * Math.min(4, shift.streak) + bonus;
     shift.score += points; shift.delivered++; shift.delta = `+${points}`;
     shift.lastOutcome = "good";
-    announce(shift, `Clean delivery. +${points} points.${shift.streak >= 2 ? ` ${Math.min(4, shift.streak)} times streak.` : ""}`);
+    announce(shift, `Clean delivery. +${points} points.${bonus ? " Includes +50 for shipping unchecked." : ""}${shift.streak >= 2 ? ` ${Math.min(4, shift.streak)} times streak.` : ""}`);
   } else if (action === "ship") {
     shift.strikes++; shift.streak = 0; shift.delta = "STRIKE"; shift.lastOutcome = "bad";
     announce(shift, "Conflict shipped. Strike added; streak lost. The output stays red.");

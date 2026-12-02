@@ -134,7 +134,9 @@ try {
     for(const [dx,dy] of [[0,0],[0,12],[12,12],[-12,12],[0,24]]){
       await page.mouse.move(target.x+dx,target.y+dy);
       if(await page.locator("#atlasCanvas").getAttribute("data-hover-shot")===String(number)){
-        await page.mouse.click(target.x+dx,target.y+dy);return;
+        await page.mouse.click(target.x+dx,target.y+dy);
+        assert(await page.evaluate(()=>!!document.activeElement.closest("#atlasStage")),"Pointer play must preserve scoped keyboard controls");
+        return;
       }
     }
     assert.fail(machine+" must be directly operable on the 3D model");
@@ -150,6 +152,7 @@ try {
     if(i===2) await capture(page,"desktop-conflict",true);
     if(i===3) assert.equal(label,"ID fixed");
     if(i===1) await pickMachine(page,"gate",3);
+    else if(i===2) await pickMachine(page,"hold",5);
     else await page.locator(label==="Conflict"?"#holdRecord":"#shipRecord").click();
   }
   await state(page,"won");
@@ -168,7 +171,7 @@ try {
   assert.equal(await page.locator("#atlasCanvas").getAttribute("data-front-progress"),frozen);
   await page.locator("#runShift").click();await state(page,"playing");
   await page.evaluate(()=>document.querySelector("#contact").scrollIntoView({behavior:"instant"}));
-  await page.waitForTimeout(250);
+  await wait(page,()=>document.querySelector("#atlasStage").dataset.inView==="false");
   const away=await page.locator("#atlasCanvas").getAttribute("data-frames");
   await page.waitForTimeout(400);
   assert.equal(await page.locator("#atlasCanvas").getAttribute("data-frames"),away,"Off-screen factory must stop its clock and rendering");
@@ -260,6 +263,7 @@ try {
   await navigate(fallback);await wait(fallback,()=>!document.querySelector("#runShift").hidden);
   assert.equal(await fallback.locator("#atlasStage").getAttribute("data-mode"),"still");
   await fallback.locator("#relaxedPace").check();await fallback.locator("#runShift").click();
+  assert.match(await fallback.locator("#sceneDetail").innerText(),/use Check/);
   await gateReady(fallback,1);await fallback.locator("#shipRecord").click();
   await gateReady(fallback,2);await fallback.locator("#checkRecord").click();await checked(fallback);await fallback.locator("#holdRecord").click();
   await wait(fallback,()=>document.querySelector("#shiftProgress").textContent==="2/12");
