@@ -57,6 +57,7 @@ try {
   page.setDefaultTimeout(timeout);
   const errors = [];
   page.on("pageerror",e=>errors.push(e.message));
+  page.on("response",r=>{if(r.url().startsWith(base+"/")&&r.status()>=400)errors.push(r.status()+" "+r.url());});
   await navigate(page);
   await ready(page);
   assert.match(await page.locator("h1").innerText(), /production/);
@@ -72,17 +73,26 @@ try {
   await capture(page,"desktop-overview",true);
   pass("Live Three.js overview, render budget and desktop layout");
 
-  // Actual native link navigation, then deterministic anchors for the remaining
-  // shots. A single scene must move the same token instead of swapping pictures.
-  await page.locator('[data-shot="1"]').click();
+  // Hit the document station through the real canvas raycaster, not just tabs.
+  const sceneRect=await page.locator("#atlasCanvas").boundingBox();
+  let hit=null;
+  for (const [x,y] of [[.43,.36],[.43,.34],[.47,.36],[.39,.40],[.48,.43],[.36,.37]]) {
+    const point={x:sceneRect.x+x*sceneRect.width,y:sceneRect.y+y*sceneRect.height};
+    await page.mouse.move(point.x,point.y);
+    if(await page.locator("#atlasCanvas").getAttribute("data-hover-shot")==="1"){hit=point;break;}
+  }
+  assert(hit,"Document station must be pickable in the real 3D overview");
+  await page.mouse.click(hit.x,hit.y);
   await wait(page,()=>document.querySelector("#sceneName").textContent==="Documents");
+  assert.equal(new URL(page.url()).hash,"#step-01");
   await shot(page,"step-01",1);
   await wait(page,()=>Math.abs(Number(document.querySelector("#atlasCanvas").dataset.tokenX)+3.75)<.2);
   await capture(page,"desktop-documents",true);
+  await page.locator('[data-shot="2"]').click();
   await shot(page,"step-02",2);
   await wait(page,()=>Math.abs(Number(document.querySelector("#atlasCanvas").dataset.tokenX)-3.75)<.2);
   await capture(page,"desktop-context",true);
-  pass("Scroll changes camera and the source record through both stations");
+  pass("Real 3D picking, accessible route links, camera and record movement");
 
   await shot(page,"step-04",3);
   await state(page,"waiting");
@@ -98,6 +108,7 @@ try {
   await canvasState(page,"gateAngle","0.000");
   await canvasState(page,"delivered","false");
   assert.match(await page.locator("#demoStatus").innerText(),/Pending.*Nothing was applied/);
+  assert.match(await page.locator("#sceneDetail").innerText(),/R-021 Pending/);
   await capture(page,"desktop-rejected");
   pass("Human rejection keeps gate closed and record Pending");
 
@@ -120,6 +131,7 @@ try {
     return r.top>=0&&r.top<innerHeight&&document.querySelector("#sceneName").textContent==="Production";
   });
   await wait(page,()=>Math.abs(Number(document.querySelector("#atlasCanvas").dataset.tokenX)+3.75)<.2 && document.querySelector("#atlasCanvas").dataset.delivered==="true");
+  assert.match(await page.locator("#sceneDetail").innerText(),/R-021 Reviewed/);
   const bounds = await page.locator("#atlasStage").evaluate(el=>({top:el.getBoundingClientRect().top,bottom:el.getBoundingClientRect().bottom,nav:document.querySelector(".nav").getBoundingClientRect().bottom,height:innerHeight}));
   assert(bounds.top >= bounds.nav-2 && bounds.bottom <= bounds.height+2,JSON.stringify(bounds));
   await capture(page,"desktop-production-reviewed",true);
@@ -161,6 +173,8 @@ try {
   await mobile.locator("#approveDemo").click();
   await state(mobile,"reviewed");
   await canvasState(mobile,"delivered","true");
+  const receiptBounds=await mobile.evaluate(()=>{const r=document.querySelector("#demoStatus").getBoundingClientRect();return {top:r.top,bottom:r.bottom,stage:document.querySelector("#atlasStage").getBoundingClientRect().bottom,height:innerHeight};});
+  assert(receiptBounds.top>=receiptBounds.stage-1&&receiptBounds.bottom<=receiptBounds.height+1,JSON.stringify(receiptBounds));
   await mobile.setViewportSize({width:320,height:700});
   await shot(mobile,"home",0);
   await width(mobile);

@@ -68,13 +68,20 @@ function updateChapter() {
   stage.dataset.progress = progress.toFixed(3);
   if (active === shot) return;
   active = shot;
-  $("sceneName").textContent = captions[active][0];
-  $("sceneDetail").textContent = "· " + captions[active][1];
+  updateCaption();
   route.forEach((a, i) => {
     if (i === active) a.setAttribute("aria-current", "location");
     else a.removeAttribute("aria-current");
   });
   updateStill();
+}
+function updateCaption() {
+  if (active < 0) return;
+  $("sceneName").textContent = captions[active][0];
+  const receipt = state==="reviewed" ? "R-021 Reviewed"
+    : state==="rejected" ? "R-021 Pending · rejected"
+    : state==="waiting" && active>=3 ? "R-021 awaiting approval" : null;
+  $("sceneDetail").textContent = "· " + (receipt || captions[active][1]);
 }
 
 function draw(time) {
@@ -94,7 +101,13 @@ function draw(time) {
   } else introStart = 0;
   stage.dataset.intro = introStart ? "playing" : "done";
   if (atlas && visible && !document.hidden) {
-    atlas.draw({ progress, record, gate, delivered, immediate: paused, intro, hover: hovered });
+    try {
+      atlas.draw({ progress, record, gate, delivered, immediate: paused, intro, hover: hovered });
+    } catch (error) {
+      console.warn("3D atlas rendering failed; showing the still view.",error);
+      useStill();
+      return;
+    }
     canvas.dataset.frames = String(++frameCount);
     const stats = atlas.stats();
     canvas.dataset.revision = stats.revision;
@@ -138,7 +151,16 @@ function setState(next, message) {
   run.textContent = next === "waiting" || next === "approaching" ? "Cancel example"
     : next === "reviewed" || next === "rejected" ? "Run again" : "Run example";
   schedule();
+  updateCaption();
   updateStill();
+}
+function keepReceiptVisible() {
+  if (!mobile.matches) return;
+  const card=$("workflow").getBoundingClientRect(), r=status.getBoundingClientRect();
+  const top=stage.getBoundingClientRect().bottom;
+  if (card.bottom > top && card.top < innerHeight && (r.top < top+8 || r.bottom > innerHeight-8)) {
+    status.scrollIntoView({ block:"start", behavior:"instant" });
+  }
 }
 function move(toRecord, toGate, duration, done) {
   if (paused || !atlas) {
@@ -171,6 +193,7 @@ approve.addEventListener("click", () => {
   move(positions.waiting, 1, 420, () => move(positions.end, 1, 1550, () => {
     delivered = true;
     setState("reviewed", "R-021 · Reviewed. The sample update has been applied.");
+    keepReceiptVisible();
     run.focus({ preventScroll: true });
   }));
 });
@@ -180,6 +203,7 @@ reject.addEventListener("click", () => {
   move(positions.context, 0, 1000, () => {
     delivered = false;
     setState("rejected", "R-021 · Pending. Nothing was applied.");
+    keepReceiptVisible();
     run.focus({ preventScroll: true });
   });
 });
@@ -218,9 +242,10 @@ canvas.addEventListener("pointermove", e => {
   if (!atlas || e.pointerType === "touch") return;
   const shot = atlas.pick(e.clientX, e.clientY) || 0;
   canvas.style.cursor = shot ? "pointer" : "default";
+  canvas.dataset.hoverShot=String(shot);
   if (shot !== hovered) { hovered = shot; schedule(); }
 }, { passive: true });
-canvas.addEventListener("pointerleave", () => { if (hovered) { hovered=0; schedule(); } });
+canvas.addEventListener("pointerleave", () => { canvas.dataset.hoverShot="0"; if (hovered) { hovered=0; schedule(); } });
 canvas.addEventListener("click", e => {
   const shot = atlas?.pick(e.clientX, e.clientY);
   if (shot && shot !== active) location.hash = route[shot].hash;

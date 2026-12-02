@@ -324,6 +324,12 @@ function buildWorld(scene) {
     start: fractionNear(-5.75,-2.65), archive: fractionNear(-3.75,-2.65), context: fractionNear(3.75,-2.65),
     waiting: fractionNear(4.65,2.65), end: fractionNear(-3.75,2.65),
   };
+  if (!(positions.start < positions.archive && positions.archive < positions.context
+      && positions.context < positions.waiting && positions.waiting < positions.end)) {
+    throw new Error("Record waypoints must follow the rail in order.");
+  }
+  const held = path.getPointAt(positions.waiting);
+  if (held.x < 4.5 || Math.abs(held.z-2.65)>.02) throw new Error("Record is not clear of the gate's swing.");
   return { world, path, token, tokenBody, positions, gate, archive, context, delivery, stations:[a,b,c,d], pickables };
 }
 
