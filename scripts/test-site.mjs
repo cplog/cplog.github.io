@@ -29,7 +29,14 @@ const shot = async (page, id, index) => {
 const state = (page, name) => wait(page, name => document.querySelector("#atlasStage").dataset.workflow === name, name);
 const canvasState = (page, key, value) => wait(page, ([key,value]) => document.querySelector("#atlasCanvas").dataset[key] === value, [key,value]);
 const width = async page => {
-  const size = await page.evaluate(() => ({ width:innerWidth, scroll:document.documentElement.scrollWidth }));
+  const size = await page.evaluate(() => {
+    const scroll=document.documentElement.scrollWidth;
+    const overflow=scroll>innerWidth+1?[...document.querySelectorAll("body *")].filter(el=>{
+      const r=el.getBoundingClientRect();
+      return r.right>innerWidth+1&&!el.closest(".table-wrap,pre");
+    }).slice(0,8).map(el=>({tag:el.tagName,class:typeof el.className==="string"?el.className:"",right:Math.round(el.getBoundingClientRect().right)})):[];
+    return {width:innerWidth,scroll,overflow};
+  });
   assert(size.scroll <= size.width + 1, JSON.stringify(size));
 };
 const ready = async page => {
@@ -245,6 +252,13 @@ try {
   await navigate(reader,"/writing/docling-table-claims/");
   assert(await reader.locator("article h1").isVisible());
   await width(reader);
+  await reader.evaluate(()=>{
+    const p=document.createElement("p"),code=document.createElement("code");
+    code.textContent="PdfPipelineOptions().do_table_structure".repeat(3);
+    p.id="wrap-test";p.append(code);document.querySelector("article").append(p);
+  });
+  await width(reader);
+  await reader.evaluate(()=>document.getElementById("wrap-test").remove());
   await capture(reader,"mobile-article");
   await navigate(reader,"/trending/");
   await wait(reader,()=>document.querySelectorAll(".repo__name").length>0);
