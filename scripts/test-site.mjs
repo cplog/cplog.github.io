@@ -29,6 +29,9 @@ const shot = async (page, id, index) => {
 const state = (page, name) => wait(page, name => document.querySelector("#atlasStage").dataset.workflow === name, name);
 const canvasState = (page, key, value) => wait(page, ([key,value]) => document.querySelector("#atlasCanvas").dataset[key] === value, [key,value]);
 const width = async page => {
+  // A remote stylesheet can arrive after DOMContentLoaded, before the first paint.
+  await page.waitForLoadState("load", { timeout });
+  await page.evaluate(()=>document.fonts.ready);
   const size = await page.evaluate(() => {
     const scroll=document.documentElement.scrollWidth;
     const overflow=scroll>innerWidth+1?[...document.querySelectorAll("body *")].filter(el=>{
@@ -245,6 +248,10 @@ try {
 
   const reader = await browser.newPage({ viewport:{width:390,height:844}, reducedMotion:"reduce",deviceScaleFactor:1 });
   reader.setDefaultTimeout(timeout);
+  await reader.route("**/assets/site.css", async route=>{
+    await new Promise(resolve=>setTimeout(resolve,500));
+    await route.continue();
+  },{times:1});
   await navigate(reader,"/writing/");
   assert(await reader.locator(".post-list li").count()>=writing.length-1);
   await width(reader);
