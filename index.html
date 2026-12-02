@@ -46,28 +46,50 @@
         <a class="button button--ink" href="#step-01">Explore the work <span aria-hidden="true">↘</span></a>
         <a class="text-link" href="#contact">Get in touch</a>
       </div>
-      <p class="intro-note">Scroll or select a station to explore how I work.</p>
+      <p class="intro-note">Read the story, or run the little factory.</p>
     </section>
     <figure class="atlas-stage" id="atlasStage" data-mode="still" data-workflow="idle" aria-labelledby="atlasTitle">
       <div class="atlas-top">
         <span class="mono" id="atlasTitle">The engineering atlas</span>
         <span class="atlas-mode mono" id="atlasMode">Still view</span>
-        <button class="motion-toggle" type="button" id="motionToggle" hidden>Pause motion</button>
+        <button class="motion-toggle" type="button" id="motionToggle" hidden>Reduce motion</button>
       </div>
       <div class="atlas-viewport" id="atlasViewport">
         <img id="atlasStill" width="805" height="657" src="/assets/world/atlas-still.webp" alt="A miniature engineering world with document archives, connected data, an approval gate and production systems linked by one route.">
         <canvas id="atlasCanvas" aria-hidden="true" hidden></canvas>
+        <div class="view-controls" id="viewControls" hidden>
+          <span>Drag to turn</span>
+          <button type="button" id="turnLeft" aria-label="Turn factory left">↶</button>
+          <button type="button" id="resetView" aria-label="Reset factory view">Reset view</button>
+          <button type="button" id="turnRight" aria-label="Turn factory right">↷</button>
+        </div>
       </div>
       <figcaption class="atlas-caption">
         <span><strong id="sceneName">Overview</strong> <span id="sceneDetail">· four connected stations</span></span>
-        <span>Concept model · not client data</span>
+        <span>Illustrative factory</span>
       </figcaption>
+      <div class="factory-console" id="workflow">
+        <div class="factory-readout">
+          <p class="demo-status" id="demoStatus" role="status">Send R-021 through the factory. You control the approval gate.</p>
+          <span class="factory-phase" id="factoryPhase" aria-hidden="true">READY</span>
+        </div>
+        <div class="demo-actions">
+          <button type="button" id="runDemo" hidden>Send a record <span aria-hidden="true">→</span></button>
+          <button type="button" id="messyDemo" class="secondary" hidden>Try missing ID</button>
+          <div id="demoChoices" class="demo-choices" hidden>
+            <button type="button" id="approveDemo">Approve</button>
+            <button type="button" id="fixDemo" hidden>Add ID</button>
+            <button type="button" class="secondary" id="rejectDemo">Reject</button>
+          </div>
+        </div>
+        <noscript><p class="demo-copy">A record travels through extraction, context and a human decision. Approval sends it to production. Rejection leaves it Pending.</p></noscript>
+      </div>
       <nav class="atlas-route" aria-label="Explore the engineering atlas">
         <a href="#home" data-shot="0" aria-current="location"><small>00</small>Atlas</a>
-        <a href="#step-01" data-shot="1"><small>01</small>Documents</a>
+        <a href="#step-01" data-shot="1"><small>01</small>Docs</a>
         <a href="#step-02" data-shot="2"><small>02</small>Context</a>
         <a href="#step-04" data-shot="3"><small>03</small>Approval</a>
-        <a href="#step-03" data-shot="4"><small>04</small>Production</a>
+        <a href="#step-03" data-shot="4"><small>04</small>Output</a>
       </nav>
     </figure>
     <div class="chapters">
@@ -105,19 +127,7 @@
             <h3>An agent platform under approval.</h3>
             <p>A scattered messaging estate consolidated behind one agent platform, with operational agents for procurement chasing, usage analysis and an approval step recorded before anything applies.</p>
           </article>
-          <div class="workflow" id="workflow">
-            <p class="demo-title">Try the approval boundary.</p>
-            <p class="demo-copy">Sample record R-021. Proposed change: Pending → Reviewed. This simulation does not connect to a real system.</p>
-            <p class="demo-status" id="demoStatus" role="status">Run the example to send the record to the gate.</p>
-            <div class="demo-actions">
-              <button type="button" id="runDemo" hidden>Run example</button>
-              <div id="demoChoices" class="demo-choices" hidden>
-                <button type="button" id="approveDemo">Approve</button>
-                <button type="button" class="secondary" id="rejectDemo">Reject</button>
-              </div>
-            </div>
-            <noscript><p class="demo-copy">Approval leaves the record Reviewed. Rejection leaves it Pending.</p></noscript>
-          </div>
+          <p class="method">Try it in the factory: send the sample record, then approve or reject it at the gate. The simulation does not connect to a real system.</p>
         </section>
         <section class="chapter" id="step-03" data-scene="4" aria-labelledby="production-heading">
           <p class="eyebrow">04 / Production</p>

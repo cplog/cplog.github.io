@@ -366,13 +366,13 @@ function batchStatic(model) {
   }
 }
 
-// Authored shots: one 39-degree lens; framing moves through the real model.
+// Parallel projection and one fixed orientation keep every station in the same world.
 const SHOTS = [
-  { look:[0,.06,.30], direction:[.84,1.0,1.24], distance:22.6 },
-  { look:[-3.75,.83,-2.65], direction:[-1.12,.92,.64], distance:9.5 },
-  { look:[3.75,.85,-2.65], direction:[1.3,.92,.60], distance:9.4 },
-  { look:[3.74,.96,2.65], direction:[1.15,.75,.9], distance:8.7 },
-  { look:[-3.75,.80,2.65], direction:[-1.0,.85,1.14], distance:9.2 },
+  { look:[0,.25,0], height:13.1, width:19.8 },
+  { look:[-3.75,.72,-2.65], height:5.8, width:8.0 },
+  { look:[3.75,.75,-2.65], height:5.8, width:8.0 },
+  { look:[3.74,.91,2.65], height:5.5, width:7.8 },
+  { look:[-3.75,.78,2.65], height:5.8, width:8.0 },
 ];
 
 export function createAtlas(canvas) {
@@ -386,7 +386,7 @@ export function createAtlas(canvas) {
   renderer.shadowMap.autoUpdate = false;
   renderer.shadowMap.needsUpdate = true;
   const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(39, 1, .15, 90);
+  const camera = new THREE.OrthographicCamera(-10, 10, 10, -10, .15, 90);
   // Baked studio environment: broad, restrained reflections on lacquer and brass.
   const envScene = new THREE.Scene();
   envScene.background = new THREE.Color(0x6d7869);
@@ -423,10 +423,11 @@ export function createAtlas(canvas) {
   scene.add(ground);
   const model = buildWorld(scene);
   batchStatic(model);
-  const poses = [];
   const ray = new THREE.Raycaster(), pointer = new THREE.Vector2();
-  const lookAt = new THREE.Vector3();
-  let aspect = 1, width = 0, height = 0, lastRecord, lastGate, lastProgress;
+  const lookAt = new THREE.Vector3(), target = new THREE.Vector3();
+  const direction = v(1,1,1).normalize(), up = v(0,1,0);
+  let aspect = 1, width = 0, height = 0, lastRecord, lastGate, lastActivity;
+  let viewHeight = 13.1, viewYaw = 0, firstFrame = true, lastMachine = 0, renderedDelivered = false, renderedFlagged = false;
   function resize() {
     const rect = canvas.parentElement.getBoundingClientRect();
     if (rect.width < 1 || rect.height < 1) return false;
@@ -435,62 +436,66 @@ export function createAtlas(canvas) {
     // Limit pixels instead of multiplying by every device pixel ratio.
     const scale = Math.min(devicePixelRatio || 1, 1.65, Math.sqrt(1_450_000/(width*height)));
     renderer.setSize(Math.round(width*scale), Math.round(height*scale), false);
-    camera.aspect = aspect; camera.updateProjectionMatrix();
-    poses.length = 0;
-    for (const shot of SHOTS) {
-      const look = v(...shot.look);
-      const pos = v(...shot.direction).normalize().multiplyScalar(shot.distance / Math.min(1,aspect)).add(look);
-      poses.push({ pos, look });
-    }
     return true;
   }
-  function draw({ progress = 0, record = model.positions.start, gate = 0, delivered = false, immediate = false, intro = 1, hover = 0 } = {}) {
-    resize();
-    if (!poses.length) return;
+  function draw({ progress = 0, record = model.positions.start, gate = 0, delivered = false,
+    immediate = false, hover = 0, yaw = 0, dragging = false, dt = 1/60, activity = 0, activityProgress = 0, blocked = false, flagged = false } = {}) {
+    const resized = resize();
+    if (!width || !height) return false;
     progress = clamp(immediate ? Math.round(progress) : progress, 0, 4);
     const lo = Math.floor(progress), hi = Math.min(4, lo+1), t = smooth(progress-lo);
-    camera.position.lerpVectors(poses[lo].pos, poses[hi].pos, t);
-    // Arc over the physical world between composed shots, with a stable up frame.
-    camera.position.y += Math.sin(Math.PI*t)*1.55;
-    lookAt.lerpVectors(poses[lo].look, poses[hi].look, t);
-    if (progress < .01 && intro < 1 && !immediate) {
-      camera.position.sub(lookAt).multiplyScalar(1+.15*(1-intro)).add(lookAt);
-      camera.position.y += (1-intro)*1.2;
-    }
+    target.fromArray(SHOTS[lo].look).lerp(v(...SHOTS[hi].look), t);
+    const fromHeight = Math.max(SHOTS[lo].height, SHOTS[lo].width/aspect);
+    const toHeight = Math.max(SHOTS[hi].height, SHOTS[hi].width/aspect);
+    const targetHeight = fromHeight + (toHeight-fromHeight)*t;
+    const alpha = immediate || resized || firstFrame ? 1 : 1-Math.exp(-14*dt);
+    lookAt.lerp(target, alpha);
+    viewHeight += (targetHeight-viewHeight)*alpha;
+    viewYaw += (yaw-viewYaw)*(dragging ? 1 : alpha);
+    const settling = lookAt.distanceTo(target)>.002 || Math.abs(targetHeight-viewHeight)>.002 || Math.abs(yaw-viewYaw)>.001;
+    if (!settling) { lookAt.copy(target); viewHeight=targetHeight; viewYaw=yaw; }
+    camera.left = -viewHeight*aspect/2; camera.right = viewHeight*aspect/2;
+    camera.top = viewHeight/2; camera.bottom = -viewHeight/2;
+    camera.updateProjectionMatrix();
+    camera.position.copy(direction).applyAxisAngle(up,viewYaw).multiplyScalar(30).add(lookAt);
     camera.lookAt(lookAt);
+    firstFrame = false;
     const pos = model.path.getPointAt(clamp(record,0,1));
     const tangent = model.path.getTangentAt(clamp(record,0,1));
     model.token.position.copy(pos); model.token.position.y += .111;
     model.token.rotation.y = Math.atan2(tangent.x, tangent.z) - Math.PI/2;
-    model.tokenBody.material = delivered ? deliveredSignal : signal;
+    model.tokenBody.material = delivered && !flagged ? deliveredSignal : signal;
     model.gate.wings[0].rotation.y = gate * Math.PI / 2;
     model.gate.wings[1].rotation.y = -gate * Math.PI / 2;
-    model.gate.indicator.material = delivered ? deliveredSignal : signal;
-    model.delivery.statusLights.forEach(m => { m.material = delivered ? deliveredSignal : mats.sand; });
-    const scanning = Math.max(0,1-Math.abs(record-model.positions.archive)*70);
+    model.gate.indicator.material = delivered && !flagged ? deliveredSignal : signal;
+    model.delivery.statusLights.forEach(m => { m.material = delivered ? flagged ? signal : deliveredSignal : mats.sand; });
+    const scanning = activity === 1 ? Math.sin(Math.PI*activityProgress) : Math.max(0,1-Math.abs(record-model.positions.archive)*70)*.2;
     model.archive.scanner.material = scanning > .15 ? signal : mats.rust;
-    model.archive.scannerLight.intensity = scanning * .55;
-    const contextProgress = smooth(clamp((progress-1.15)/.85,0,1));
+    model.archive.scanner.position.y = .879 - scanning*.14;
+    model.archive.scannerLight.intensity = scanning * .85;
+    const contextProgress = activity === 2 ? activityProgress : record >= model.positions.context ? 1 : 0;
     model.context.pulses.forEach(({pulse,curve},i) => {
       const p = clamp(contextProgress*1.33-i*.075,0,1);
       pulse.position.copy(curve.getPointAt(p)); pulse.position.y += .047;
-      pulse.visible = progress>.95 && progress<2.45;
+      pulse.visible = activity === 2 || (blocked && i === 2);
     });
     const angle = contextProgress*Math.PI*1.5;
     model.context.ringDot.position.set(Math.cos(angle)*.43,1.05,.97+Math.sin(angle)*.43);
+    model.context.ringDot.material = blocked ? signal : mats.rust;
     for (const [i,{bar,height}] of model.delivery.bars.entries()) {
-      const dip = smooth(clamp((progress-3)/.22,0,1));
-      const rise = smooth(clamp((progress-3.22-i*.045)/.55,0,1));
-      const activation = 1-.75*dip*(1-rise);
+      const activation = activity === 4 ? .2+.8*smooth(clamp((activityProgress-i*.08)/.68,0,1)) : delivered ? 1 : .2;
       bar.scale.y = activation;
       bar.position.y = .50 + height*activation/2;
     }
     model.stations.forEach((s,i) => { s.userData.highlight.material = (hover === i+1 || Math.round(progress) === i+1) ? mats.rust : mats.sage; });
-    if (record !== lastRecord || gate !== lastGate || progress !== lastProgress) {
+    if (record !== lastRecord || gate !== lastGate || activityProgress !== lastActivity) {
       renderer.shadowMap.needsUpdate = true;
-      lastRecord = record; lastGate = gate; lastProgress = progress;
+      lastRecord = record; lastGate = gate; lastActivity = activityProgress;
     }
     renderer.render(scene, camera);
+    lastMachine = activity;
+    renderedDelivered = delivered; renderedFlagged = delivered && flagged;
+    return settling;
   }
   function pick(clientX, clientY) {
     const rect = canvas.getBoundingClientRect();
@@ -501,11 +506,15 @@ export function createAtlas(canvas) {
   return {
     draw, pick, positions: model.positions,
     stats: () => ({
-      calls: renderer.info.render.calls, triangles: renderer.info.render.triangles,
+      drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles,
       geometries: renderer.info.memory.geometries, revision: THREE.REVISION,
-      gateAngle: model.gate.wings[0].rotation.y,
-      tokenX: model.token.position.x, tokenZ: model.token.position.z,
-      delivered: model.delivery.statusLights[0].material === deliveredSignal,
+      gateAngle: model.gate.wings[0].rotation.y.toFixed(3),
+      tokenX: model.token.position.x.toFixed(3), tokenZ: model.token.position.z.toFixed(3),
+      projection:"orthographic", yaw:viewYaw.toFixed(3), viewHeight:viewHeight.toFixed(3),
+      cameraX:lookAt.x.toFixed(3), activity:lastMachine,
+      tokenScreenX:model.token.position.clone().project(camera).x.toFixed(3),
+      tokenScreenY:model.token.position.clone().project(camera).y.toFixed(3),
+      delivered:renderedDelivered, flagged:renderedFlagged,
     }),
     dispose: () => { environment.dispose(); renderer.dispose(); },
   };
