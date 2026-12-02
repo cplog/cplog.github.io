@@ -102,18 +102,23 @@
   article a{text-decoration:underline;text-decoration-color:var(--border-strong);text-decoration-thickness:1px}
   article a:hover{text-decoration-color:var(--ink)}
 </style>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body class="article-page">
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="nav">
   <div class="nav__in">
-    <a href="https://cplog.github.io/" class="nav__name">Eric Tai</a>
-    <nav class="nav__links" aria-label="Sections">
-      <a href="https://cplog.github.io/writing/" aria-current="true">Writing</a>
-      <a href="https://cplog.github.io/#contact">Contact</a>
+    <a href="/" class="nav__name" aria-label="Eric Tai, home">Eric Tai</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="/#how">Work</a>
+      <a href="/writing/" aria-current="page">Writing</a>
+      <a href="/#lab">Lab</a>
+      <a href="/#experience">About</a>
+      <a href="/#contact">Contact</a>
     </nav>
   </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="main">
 <article>
 <a class="back" href="https://cplog.github.io/writing/">&larr; Writing</a>
 <p class="meta">August 2, 2026</p>

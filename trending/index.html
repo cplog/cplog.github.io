@@ -187,21 +187,25 @@
   }
   .nav,main{position:relative;z-index:1}
 </style>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body class="tools-page">
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="nav">
   <div class="nav__in">
-    <a href="https://cplog.github.io/" class="nav__name">Eric Tai</a>
-    <nav class="nav__links" aria-label="Sections">
-      <a href="https://cplog.github.io/writing/">Writing</a>
-      <a href="https://cplog.github.io/trending/" aria-current="true">Trending</a>
-      <a href="https://cplog.github.io/#contact">Contact</a>
+    <a href="/" class="nav__name" aria-label="Eric Tai, home">Eric Tai</a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="/#how">Work</a>
+      <a href="/writing/">Writing</a>
+      <a href="/#lab">Lab</a>
+      <a href="/#experience">About</a>
+      <a href="/#contact">Contact</a>
       <a href="https://github.com/sponsors/cplog" class="nav__sponsor" target="_blank" rel="noreferrer">♥ Sponsor</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
   <div class="head">
     <canvas id="shaderBg" aria-hidden="true"></canvas>
     <h1>Trending on GitHub</h1>

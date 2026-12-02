@@ -1,0 +1,12 @@
+{
+  "name": "cplog-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test-site.mjs",
+    "preview": "node scripts/serve-site.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.60.0"
+  }
+}

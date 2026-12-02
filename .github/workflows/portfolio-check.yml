@@ -1,0 +1,29 @@
+name: Portfolio acceptance
+on:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'assets/**'
+      - 'writing/**'
+      - 'trending/index.html'
+      - 'trending/privacy/**'
+      - 'scripts/test-site.mjs'
+      - 'scripts/serve-site.mjs'
+      - 'package*.json'
+      - '.github/workflows/portfolio-check.yml'
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
