@@ -113,6 +113,12 @@ try {
   await wait(page,()=>document.querySelector("#atlasCanvas").dataset.yaw==="0.000");
   pass("Orthographic model, real picking, captured drag, keyboard rotation and reset");
 
+  await page.mouse.move(sceneRect.x+sceneRect.width*.5,sceneRect.y+sceneRect.height*.4);
+  await page.mouse.wheel(0,1);
+  await wait(page,()=>scrollY>=1);
+  assert.equal(await page.locator("#sceneName").innerText(),"Overview","A tiny scroll must not steal the selected view");
+  await page.mouse.wheel(0,1200);
+  await wait(page,()=>scrollY>700&&Number(document.querySelector("#atlasStage").dataset.progress)>=1);
   await page.locator('[data-shot="2"]').click();
   await shot(page,"step-02",2);
   await state(page,"idle");
@@ -196,6 +202,7 @@ try {
   const mobile=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:1});
   mobile.setDefaultTimeout(timeout);
   await navigate(mobile);await ready(mobile);await width(mobile);
+  assert.equal(await mobile.locator("#viewControls span").isVisible(),false,"Hide the redundant drag hint before it overlaps touch controls");
   assert(await mobile.evaluate(()=>document.querySelector("h1").getBoundingClientRect().top<document.querySelector("#atlasStage").getBoundingClientRect().top));
   await mobile.locator("#runDemo").tap();await state(mobile,"waiting");
   const controls=await mobile.locator("#workflow").boundingBox();

@@ -211,6 +211,9 @@
   .home-page .nav__links a { font-size: .72rem; padding-inline: .22rem; }
   .atlas-caption { font-size: .62rem; }
 }
+@media (max-width: 400px) {
+  .view-controls span { display: none; }
+}
 @media (hover: hover) and (pointer: fine) {
   .motion-toggle:hover { background: #435448; }
   .view-controls button:hover { background: #435448; }

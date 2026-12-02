@@ -123,7 +123,7 @@ window.addEventListener("scroll", () => {
   readingChanged();
 }, { passive:true });
 function manualScroll(e) {
-  if (!canvas.contains(e.target) || (e.type === "touchmove" && !drag?.moved)) { followLine = false; manualReading = true; }
+  if (e.type !== "touchmove" || !drag?.moved) { followLine = false; manualReading = true; }
 }
 window.addEventListener("wheel", manualScroll, { passive:true });
 window.addEventListener("touchmove", manualScroll, { passive:true });

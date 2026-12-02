@@ -52,8 +52,15 @@ writing pages are sound. Factory mechanics are outside the Kubai catalog.
 
 The largest gain is keeping the factory, its controls and its feedback together.
 The portfolio needs a short causal interaction, not more decorative animation.
-The missing-ID path gives the replay a different outcome: context stops until
-the visitor adds the illustrative ID or returns the record. Repair never skips
-the human approval step.
+Two fault paths give the replay different outcomes: a missing ID stops the line
+until repaired or rejected; a source conflict can be held or shipped with a red
+flag. Repair never skips human approval.
 The read-only findings are handed to the Emil/isometric implementation in this
 change; no extra animation library or standalone game is needed.
+
+## Independent review
+
+Opus High reviewed the code and five rendered views. Its camera-follow, focus,
+off-screen timing, wheel-handoff and small-screen hint findings were corrected.
+Browser tests cover those interactions; still screenshots do not prove motion
+quality. Physical Safari/iOS and low-end Android hardware remain untested.
