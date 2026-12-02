@@ -1,4 +1,4 @@
-import { createShift, stepShift, actOnShift, recordLabel, SHIFT_SIZE, TARGET_SCORE } from "./shift.js";
+import { createShift, stepShift, actOnShift, recordLabel, SHIFT_SIZE } from "./shift.js?v=rush-1";
 
 const $ = id => document.getElementById(id);
 const stage = $("atlasStage"), canvas = $("atlasCanvas"), still = $("atlasStill");
@@ -15,7 +15,7 @@ const actions = { check:$("checkRecord"), ship:$("shipRecord"), hold:$("holdReco
 let atlas = null, visible = true, paused = reduce.matches;
 let raf = 0, progress = 0, active = -1, dirty = true, frameCount = 0;
 let hovered = 0, view = null, yaw = 0, snap = true, drag = null, suppressClick = false;
-let lastTime = 0, viewAnchor = 0, manualReading = false;
+let lastTime = 0, viewAnchor = 0, manualReading = false, viewportWidth = innerWidth;
 let shift = null, shiftPaused = false, displayedVersion = -1, saved = false;
 
 function updateStill() {
@@ -115,6 +115,10 @@ function act(action) {
   if (!shift || shiftPaused) return;
   if (actOnShift(shift, action)) { renderShift(); schedule(); }
 }
+function frameShift() {
+  // Article anchor padding would push the full-height game below the viewport.
+  window.scrollBy({ top:stage.getBoundingClientRect().top-document.querySelector(".nav").getBoundingClientRect().bottom, behavior:"instant" });
+}
 run.hidden = false;
 $("paceField").hidden = false;
 run.addEventListener("click", () => {
@@ -129,7 +133,7 @@ run.addEventListener("click", () => {
   $("exitShift").hidden = false;
   stepShift(shift, 0); renderShift(true); updateCaption();
   view = 0; snap = true;
-  stage.scrollIntoView({ block:"start", behavior:"instant" });
+  frameShift();
   readingChanged();
 });
 $("exitShift").addEventListener("click", () => {
@@ -191,7 +195,12 @@ window.addEventListener("keydown", e => {
   if (["PageDown","PageUp","Home","End","ArrowDown","ArrowUp"," "].includes(e.key)
       && !e.target.closest("button,input,select,textarea")) manualScroll(e);
 });
-window.addEventListener("resize", () => { snap = true; readingChanged(); }, { passive:true });
+window.addEventListener("resize", () => {
+  const widthChanged = viewportWidth !== innerWidth;
+  viewportWidth = innerWidth;
+  if (shift && visible && widthChanged) frameShift();
+  snap = true; readingChanged();
+}, { passive:true });
 function visibilityChanged() { lastTime = 0; if (visible && !document.hidden) readingChanged(); }
 document.addEventListener("visibilitychange", visibilityChanged);
 new ResizeObserver(() => { snap = true; readingChanged(); }).observe($("atlasViewport"));
@@ -297,7 +306,7 @@ window.addEventListener("popstate", () => { view = null; readingChanged(); });
 async function boot() {
   if (!("WebGL2RenderingContext" in window)) return;
   try {
-    const { createAtlas } = await import("./scene.js");
+    const { createAtlas } = await import("./scene.js?v=rush-1");
     const context = canvas.getContext("webgl2", { alpha:true, antialias:true, powerPreference:"low-power" });
     if (!context) return;
     if (document.fonts) await document.fonts.ready;

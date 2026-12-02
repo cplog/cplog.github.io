@@ -11,7 +11,8 @@ const captureDir = process.env.SITE_EVIDENCE_DIR;
 if (captureDir) await mkdir(captureDir, { recursive: true });
 const launch = {
   headless: true,
-  args: ["--use-gl=angle","--use-angle=swiftshader","--enable-unsafe-swiftshader","--disable-background-timer-throttling"],
+  args: process.platform === "win32" ? ["--disable-background-timer-throttling"]
+    : ["--use-gl=angle","--use-angle=swiftshader","--enable-unsafe-swiftshader","--disable-background-timer-throttling"],
 };
 if (process.env.SITE_CHROME_CHANNEL) launch.channel = process.env.SITE_CHROME_CHANNEL;
 const browser = await chromium.launch(launch);
@@ -266,9 +267,15 @@ try {
   assert.match(await fallback.locator("#sceneDetail").innerText(),/use Check/);
   await gateReady(fallback,1);await fallback.locator("#shipRecord").click();
   await gateReady(fallback,2);await fallback.locator("#checkRecord").click();await checked(fallback);await fallback.locator("#holdRecord").click();
-  await wait(fallback,()=>document.querySelector("#shiftProgress").textContent==="2/12");
+  for(let i=3;i<=12;i++){
+    await gateReady(fallback,i);await fallback.locator("#checkRecord").click();await checked(fallback);
+    const front=await fallback.locator("#atlasStage").getAttribute("data-front");
+    await fallback.locator(front==="Conflict"?"#holdRecord":"#shipRecord").click();
+  }
+  await state(fallback,"won");
+  assert.match(await fallback.locator("#demoStatus").innerText(),/Best on this device: 3,050/);
   assert(await fallback.locator("#atlasStill").isVisible());
-  pass("No WebGL and blocked storage: queue and controls still play the same game");await fallback.close();
+  pass("No WebGL and blocked storage: full winning shift and end screen remain usable");await fallback.close();
 
   const noJs=await browser.newContext({javaScriptEnabled:false,viewport:{width:1280,height:800}});
   const plain=await noJs.newPage();await navigate(plain);
