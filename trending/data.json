@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:13:38.289Z",
+  "generatedAt": "2026-12-18T05:34:31.637Z",
   "since": {
     "daily": [
       {
@@ -11,10 +11,10 @@
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 11163,
-        "totalForks": 1332,
-        "starsInPeriod": 1238,
-        "streakDays": 3,
+        "totalStars": 11489,
+        "totalForks": 1352,
+        "starsInPeriod": 1248,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -26,10 +26,10 @@
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "totalStars": 350770,
-        "totalForks": 29737,
-        "starsInPeriod": 1341,
-        "streakDays": 3,
+        "totalStars": 351121,
+        "totalForks": 29769,
+        "starsInPeriod": 1347,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -41,10 +41,10 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "totalStars": 72418,
-        "totalForks": 7096,
-        "starsInPeriod": 1270,
-        "streakDays": 2,
+        "totalStars": 72763,
+        "totalForks": 7112,
+        "starsInPeriod": 1265,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -56,11 +56,11 @@
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 5903,
-        "totalForks": 639,
-        "starsInPeriod": 242,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 6142,
+        "totalForks": 651,
+        "starsInPeriod": 265,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "danieldaeschle/rusty-teams",
@@ -71,10 +71,10 @@
         "description": "A fast, native Microsoft Teams chat client.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "totalStars": 3033,
-        "totalForks": 324,
-        "starsInPeriod": 669,
-        "streakDays": 3,
+        "totalStars": 3110,
+        "totalForks": 331,
+        "starsInPeriod": 670,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -86,10 +86,10 @@
         "description": "⚡️ Express inspired web framework written in Go",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "totalStars": 40945,
-        "totalForks": 2249,
-        "starsInPeriod": 388,
-        "streakDays": 2,
+        "totalStars": 41026,
+        "totalForks": 2251,
+        "starsInPeriod": 385,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -101,11 +101,11 @@
         "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 65259,
-        "totalForks": 11573,
-        "starsInPeriod": 264,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 65480,
+        "totalForks": 11588,
+        "starsInPeriod": 218,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "aquasecurity/trivy",
@@ -116,10 +116,10 @@
         "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "totalStars": 40786,
-        "totalForks": 1079,
-        "starsInPeriod": 366,
-        "streakDays": 2,
+        "totalStars": 40884,
+        "totalForks": 1083,
+        "starsInPeriod": 369,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -131,10 +131,10 @@
         "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
         "language": "C#",
         "languageColor": "#7355dd",
-        "totalStars": 2143,
-        "totalForks": 151,
-        "starsInPeriod": 388,
-        "streakDays": 2,
+        "totalStars": 2205,
+        "totalForks": 155,
+        "starsInPeriod": 386,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -146,10 +146,10 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 19078,
-        "totalForks": 3239,
-        "starsInPeriod": 1432,
-        "streakDays": 13,
+        "totalStars": 19383,
+        "totalForks": 3264,
+        "starsInPeriod": 1419,
+        "streakDays": 14,
         "isNew": false
       },
       {
@@ -161,10 +161,10 @@
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "totalStars": 339747,
-        "totalForks": 30254,
-        "starsInPeriod": 576,
-        "streakDays": 24,
+        "totalStars": 339925,
+        "totalForks": 30265,
+        "starsInPeriod": 571,
+        "streakDays": 25,
         "isNew": false
       }
     ],
@@ -178,10 +178,10 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 19078,
-        "totalForks": 3239,
-        "starsInPeriod": 7756,
-        "streakDays": 13,
+        "totalStars": 19381,
+        "totalForks": 3264,
+        "starsInPeriod": 8324,
+        "streakDays": 14,
         "isNew": false
       },
       {
@@ -193,10 +193,10 @@
         "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 19217,
-        "totalForks": 1968,
-        "starsInPeriod": 12710,
-        "streakDays": 5,
+        "totalStars": 19439,
+        "totalForks": 1989,
+        "starsInPeriod": 13305,
+        "streakDays": 6,
         "isNew": false
       },
       {
@@ -208,10 +208,10 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 42111,
-        "totalForks": 2775,
-        "starsInPeriod": 6499,
-        "streakDays": 9,
+        "totalStars": 42212,
+        "totalForks": 2782,
+        "starsInPeriod": 6461,
+        "streakDays": 10,
         "isNew": false
       },
       {
@@ -223,10 +223,10 @@
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 25573,
-        "totalForks": 2368,
-        "starsInPeriod": 5035,
-        "streakDays": 9,
+        "totalStars": 25643,
+        "totalForks": 2383,
+        "starsInPeriod": 4378,
+        "streakDays": 10,
         "isNew": false
       },
       {
@@ -238,10 +238,10 @@
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "totalStars": 21726,
-        "totalForks": 1788,
-        "starsInPeriod": 6972,
-        "streakDays": 10,
+        "totalStars": 21873,
+        "totalForks": 1800,
+        "starsInPeriod": 5835,
+        "streakDays": 11,
         "isNew": false
       },
       {
@@ -253,10 +253,10 @@
         "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 95401,
-        "totalForks": 14614,
-        "starsInPeriod": 3507,
-        "streakDays": 8,
+        "totalStars": 95466,
+        "totalForks": 14624,
+        "starsInPeriod": 3418,
+        "streakDays": 9,
         "isNew": false
       },
       {
@@ -268,10 +268,10 @@
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 11163,
-        "totalForks": 1332,
-        "starsInPeriod": 907,
-        "streakDays": 3,
+        "totalStars": 11488,
+        "totalForks": 1351,
+        "starsInPeriod": 2209,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -283,10 +283,10 @@
         "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 3759,
-        "totalForks": 441,
-        "starsInPeriod": 1071,
-        "streakDays": 2,
+        "totalStars": 3785,
+        "totalForks": 442,
+        "starsInPeriod": 940,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -298,10 +298,10 @@
         "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 24096,
-        "totalForks": 2503,
-        "starsInPeriod": 1082,
-        "streakDays": 2,
+        "totalStars": 24153,
+        "totalForks": 2505,
+        "starsInPeriod": 952,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -313,10 +313,10 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "totalStars": 72418,
-        "totalForks": 7096,
-        "starsInPeriod": 1319,
-        "streakDays": 2,
+        "totalStars": 72761,
+        "totalForks": 7111,
+        "starsInPeriod": 2256,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -328,10 +328,10 @@
         "description": "The agent that grows with you",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 273917,
-        "totalForks": 62537,
-        "starsInPeriod": 4237,
-        "streakDays": 5,
+        "totalStars": 274000,
+        "totalForks": 62567,
+        "starsInPeriod": 4257,
+        "streakDays": 6,
         "isNew": false
       },
       {
@@ -343,10 +343,10 @@
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "totalStars": 8000,
-        "totalForks": 1279,
-        "starsInPeriod": 2714,
-        "streakDays": 11,
+        "totalStars": 8087,
+        "totalForks": 1297,
+        "starsInPeriod": 2461,
+        "streakDays": 12,
         "isNew": false
       },
       {
@@ -358,10 +358,10 @@
         "description": "Hindsight: Agent Memory That Learns",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 74512,
-        "totalForks": 9220,
-        "starsInPeriod": 7890,
-        "streakDays": 9,
+        "totalStars": 74599,
+        "totalForks": 9226,
+        "starsInPeriod": 6103,
+        "streakDays": 10,
         "isNew": false
       },
       {
@@ -373,10 +373,10 @@
         "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 1754,
-        "totalForks": 474,
-        "starsInPeriod": 483,
-        "streakDays": 4,
+        "totalStars": 1764,
+        "totalForks": 476,
+        "starsInPeriod": 506,
+        "streakDays": 5,
         "isNew": false
       },
       {
@@ -388,10 +388,10 @@
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 215366,
-        "totalForks": 12624,
-        "starsInPeriod": 7014,
-        "streakDays": 3,
+        "totalStars": 215555,
+        "totalForks": 12641,
+        "starsInPeriod": 7133,
+        "streakDays": 4,
         "isNew": false
       }
     ],
@@ -405,10 +405,10 @@
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "totalStars": 45032,
-        "totalForks": 16187,
-        "starsInPeriod": 39545,
-        "streakDays": 8,
+        "totalStars": 45328,
+        "totalForks": 16295,
+        "starsInPeriod": 39703,
+        "streakDays": 9,
         "isNew": false
       },
       {
@@ -420,10 +420,10 @@
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 39200,
-        "totalForks": 3625,
-        "starsInPeriod": 32234,
-        "streakDays": 24,
+        "totalStars": 39281,
+        "totalForks": 3629,
+        "starsInPeriod": 31430,
+        "streakDays": 25,
         "isNew": false
       },
       {
@@ -435,10 +435,10 @@
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 85357,
-        "totalForks": 7720,
-        "starsInPeriod": 17534,
-        "streakDays": 24,
+        "totalStars": 85441,
+        "totalForks": 7731,
+        "starsInPeriod": 17109,
+        "streakDays": 25,
         "isNew": false
       },
       {
@@ -450,10 +450,10 @@
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 74378,
-        "totalForks": 6826,
-        "starsInPeriod": 15566,
-        "streakDays": 24,
+        "totalStars": 74462,
+        "totalForks": 6831,
+        "starsInPeriod": 15649,
+        "streakDays": 25,
         "isNew": false
       },
       {
@@ -465,10 +465,10 @@
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 18343,
-        "totalForks": 1803,
-        "starsInPeriod": 8828,
-        "streakDays": 24,
+        "totalStars": 18365,
+        "totalForks": 1804,
+        "starsInPeriod": 8556,
+        "streakDays": 25,
         "isNew": false
       },
       {
@@ -480,10 +480,10 @@
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 103922,
-        "totalForks": 17431,
-        "starsInPeriod": 41063,
-        "streakDays": 24,
+        "totalStars": 104168,
+        "totalForks": 17469,
+        "starsInPeriod": 40810,
+        "streakDays": 25,
         "isNew": false
       },
       {
@@ -495,10 +495,10 @@
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 25947,
-        "totalForks": 2952,
-        "starsInPeriod": 9125,
-        "streakDays": 24,
+        "totalStars": 26031,
+        "totalForks": 2962,
+        "starsInPeriod": 9261,
+        "streakDays": 25,
         "isNew": false
       },
       {
@@ -510,10 +510,10 @@
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 47512,
-        "totalForks": 10061,
-        "starsInPeriod": 6845,
-        "streakDays": 14,
+        "totalStars": 47622,
+        "totalForks": 10112,
+        "starsInPeriod": 6440,
+        "streakDays": 15,
         "isNew": false
       },
       {
@@ -525,10 +525,10 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 191730,
-        "totalForks": 12373,
-        "starsInPeriod": 62548,
-        "streakDays": 14,
+        "totalStars": 192595,
+        "totalForks": 12443,
+        "starsInPeriod": 64558,
+        "streakDays": 15,
         "isNew": false
       },
       {
@@ -540,10 +540,10 @@
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 11163,
-        "totalForks": 1332,
-        "starsInPeriod": 1737,
-        "streakDays": 3,
+        "totalStars": 11488,
+        "totalForks": 1351,
+        "starsInPeriod": 2840,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -555,10 +555,10 @@
         "description": "Public repository for Agent Skills",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 209058,
-        "totalForks": 24473,
-        "starsInPeriod": 13539,
-        "streakDays": 24,
+        "totalStars": 209153,
+        "totalForks": 24480,
+        "starsInPeriod": 13113,
+        "streakDays": 25,
         "isNew": false
       },
       {
@@ -570,10 +570,10 @@
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 77332,
-        "totalForks": 10058,
-        "starsInPeriod": 12011,
-        "streakDays": 10,
+        "totalStars": 77365,
+        "totalForks": 10065,
+        "starsInPeriod": 11949,
+        "streakDays": 11,
         "isNew": false
       },
       {
@@ -585,10 +585,10 @@
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "totalStars": 339747,
-        "totalForks": 30254,
-        "starsInPeriod": 24808,
-        "streakDays": 24,
+        "totalStars": 339925,
+        "totalForks": 30264,
+        "starsInPeriod": 23443,
+        "streakDays": 25,
         "isNew": false
       },
       {
@@ -600,10 +600,10 @@
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "languageColor": null,
-        "totalStars": 141983,
-        "totalForks": 15341,
-        "starsInPeriod": 14076,
-        "streakDays": 3,
+        "totalStars": 142131,
+        "totalForks": 15356,
+        "starsInPeriod": 14427,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -615,10 +615,10 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 42111,
-        "totalForks": 2775,
-        "starsInPeriod": 7719,
-        "streakDays": 9,
+        "totalStars": 42212,
+        "totalForks": 2782,
+        "starsInPeriod": 8015,
+        "streakDays": 10,
         "isNew": false
       },
       {
@@ -630,10 +630,10 @@
         "description": "Truly independent web browser",
         "language": "Rust",
         "languageColor": "#dea584",
-        "totalStars": 72080,
-        "totalForks": 3485,
-        "starsInPeriod": 5135,
-        "streakDays": 14,
+        "totalStars": 72116,
+        "totalForks": 3489,
+        "starsInPeriod": 5219,
+        "streakDays": 15,
         "isNew": false
       },
       {
@@ -645,38 +645,38 @@
         "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 17449,
-        "totalForks": 1329,
-        "starsInPeriod": 11066,
-        "streakDays": 24,
+        "totalStars": 17531,
+        "totalForks": 1334,
+        "starsInPeriod": 9967,
+        "streakDays": 25,
         "isNew": false
       }
     ]
   },
   "hn": [
     {
-      "id": "hn:50925154",
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50925154",
-      "author": "todsacerdoti",
-      "points": 1704,
-      "numComments": 491,
-      "createdAt": "2026-12-16T19:58:25Z",
-      "streakDays": 2,
-      "isNew": false
-    },
-    {
       "id": "hn:50924121",
       "title": "Internet Friends",
       "url": "https://xkcd.com/3338/",
       "hnUrl": "https://news.ycombinator.com/item?id=50924121",
       "author": "bergie",
-      "points": 1298,
-      "numComments": 273,
+      "points": 2328,
+      "numComments": 460,
       "createdAt": "2026-12-16T18:53:47Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
+    },
+    {
+      "id": "hn:50925154",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50925154",
+      "author": "todsacerdoti",
+      "points": 1779,
+      "numComments": 510,
+      "createdAt": "2026-12-16T19:58:25Z",
+      "streakDays": 3,
+      "isNew": false
     },
     {
       "id": "hn:50936183",
@@ -684,35 +684,11 @@
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "hnUrl": "https://news.ycombinator.com/item?id=50936183",
       "author": "laurex",
-      "points": 1094,
-      "numComments": 295,
+      "points": 1388,
+      "numComments": 388,
       "createdAt": "2026-12-17T14:24:52Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50936753",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "hnUrl": "https://news.ycombinator.com/item?id=50936753",
-      "author": "wondersky",
-      "points": 720,
-      "numComments": 405,
-      "createdAt": "2026-12-17T15:01:06Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50933107",
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "hnUrl": "https://news.ycombinator.com/item?id=50933107",
-      "author": "busssard",
-      "points": 658,
-      "numComments": 309,
-      "createdAt": "2026-12-17T09:18:12Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50940325",
@@ -720,11 +696,23 @@
       "url": "https://mistral.ai/news/mistral-5/",
       "hnUrl": "https://news.ycombinator.com/item?id=50940325",
       "author": "terramex",
-      "points": 642,
-      "numComments": 189,
+      "points": 1143,
+      "numComments": 314,
       "createdAt": "2026-12-17T18:33:57Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
+    },
+    {
+      "id": "hn:50936753",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "hnUrl": "https://news.ycombinator.com/item?id=50936753",
+      "author": "wondersky",
+      "points": 873,
+      "numComments": 506,
+      "createdAt": "2026-12-17T15:01:06Z",
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50936177",
@@ -732,11 +720,11 @@
       "url": "https://news.ycombinator.com/item?id=50936177",
       "hnUrl": "https://news.ycombinator.com/item?id=50936177",
       "author": "natezwe",
-      "points": 563,
-      "numComments": 218,
+      "points": 666,
+      "numComments": 259,
       "createdAt": "2026-12-17T14:24:41Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50938868",
@@ -744,23 +732,11 @@
       "url": "https://www.anthropic.com/conjectures",
       "hnUrl": "https://news.ycombinator.com/item?id=50938868",
       "author": "acossta",
-      "points": 389,
-      "numComments": 227,
+      "points": 545,
+      "numComments": 317,
       "createdAt": "2026-12-17T17:05:34Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50931374",
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50931374",
-      "author": "standingpad",
-      "points": 338,
-      "numComments": 249,
-      "createdAt": "2026-12-17T05:55:27Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50930817",
@@ -768,11 +744,23 @@
       "url": "https://thijs.net/posts/epstein-files-unshredded",
       "hnUrl": "https://news.ycombinator.com/item?id=50930817",
       "author": "dvrp",
-      "points": 250,
-      "numComments": 66,
+      "points": 536,
+      "numComments": 206,
       "createdAt": "2026-12-17T04:44:07Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
+    },
+    {
+      "id": "hn:50931374",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50931374",
+      "author": "standingpad",
+      "points": 494,
+      "numComments": 344,
+      "createdAt": "2026-12-17T05:55:27Z",
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50928360",
@@ -780,23 +768,11 @@
       "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
       "hnUrl": "https://news.ycombinator.com/item?id=50928360",
       "author": "ihuman",
-      "points": 208,
-      "numComments": 129,
+      "points": 433,
+      "numComments": 239,
       "createdAt": "2026-12-17T00:17:40Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50936130",
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "hnUrl": "https://news.ycombinator.com/item?id=50936130",
-      "author": "petecooper",
-      "points": 205,
-      "numComments": 77,
-      "createdAt": "2026-12-17T14:22:02Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50939439",
@@ -804,45 +780,57 @@
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "hnUrl": "https://news.ycombinator.com/item?id=50939439",
       "author": "mkmk",
-      "points": 199,
-      "numComments": 104,
+      "points": 395,
+      "numComments": 190,
       "createdAt": "2026-12-17T17:43:42Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
-      "id": "hn:50890124",
-      "title": "Pixel art for an incompetent artist",
-      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50890124",
-      "author": "lawn",
-      "points": 177,
-      "numComments": 106,
-      "createdAt": "2026-12-14T14:03:28Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50937027",
-      "title": "USB Lidar",
-      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-      "hnUrl": "https://news.ycombinator.com/item?id=50937027",
-      "author": "kristianpaul",
-      "points": 159,
-      "numComments": 47,
-      "createdAt": "2026-12-17T15:17:25Z",
-      "streakDays": 1,
-      "isNew": true
+      "id": "hn:50942394",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "hnUrl": "https://news.ycombinator.com/item?id=50942394",
+      "author": "mahmoudimus",
+      "points": 320,
+      "numComments": 96,
+      "createdAt": "2026-12-17T20:44:55Z",
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50934614",
-      "title": "UK House of Lords to be replaced with elected Senate",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
       "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
       "hnUrl": "https://news.ycombinator.com/item?id=50934614",
       "author": "hcaz",
-      "points": 149,
-      "numComments": 144,
+      "points": 318,
+      "numComments": 337,
       "createdAt": "2026-12-17T12:12:01Z",
+      "streakDays": 2,
+      "isNew": false
+    },
+    {
+      "id": "hn:50936130",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "hnUrl": "https://news.ycombinator.com/item?id=50936130",
+      "author": "petecooper",
+      "points": 233,
+      "numComments": 98,
+      "createdAt": "2026-12-17T14:22:02Z",
+      "streakDays": 2,
+      "isNew": false
+    },
+    {
+      "id": "hn:50942178",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50942178",
+      "author": "toomuchtodo",
+      "points": 224,
+      "numComments": 33,
+      "createdAt": "2026-12-17T20:30:57Z",
       "streakDays": 1,
       "isNew": true
     },
@@ -852,11 +840,11 @@
       "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
       "hnUrl": "https://news.ycombinator.com/item?id=50926093",
       "author": "evakhoury",
-      "points": 136,
-      "numComments": 44,
+      "points": 208,
+      "numComments": 57,
       "createdAt": "2026-12-16T21:03:11Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50938897",
@@ -864,33 +852,45 @@
       "url": "https://go.dev/doc/go1.28",
       "hnUrl": "https://news.ycombinator.com/item?id=50938897",
       "author": "typical182",
-      "points": 134,
-      "numComments": 58,
+      "points": 187,
+      "numComments": 72,
       "createdAt": "2026-12-17T17:08:18Z",
+      "streakDays": 2,
+      "isNew": false
+    },
+    {
+      "id": "hn:50931799",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "hnUrl": "https://news.ycombinator.com/item?id=50931799",
+      "author": "nreece",
+      "points": 173,
+      "numComments": 81,
+      "createdAt": "2026-12-17T06:42:36Z",
       "streakDays": 1,
       "isNew": true
     },
     {
-      "id": "hn:50942394",
-      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "hnUrl": "https://news.ycombinator.com/item?id=50942394",
-      "author": "mahmoudimus",
-      "points": 123,
-      "numComments": 24,
-      "createdAt": "2026-12-17T20:44:55Z",
+      "id": "hn:50935913",
+      "title": "BX3D Engine for NES",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50935913",
+      "author": "npongratz",
+      "points": 156,
+      "numComments": 23,
+      "createdAt": "2026-12-17T14:05:39Z",
       "streakDays": 1,
       "isNew": true
     },
     {
-      "id": "hn:50933214",
-      "title": "Sergey Brin's remaking of Google",
-      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
-      "hnUrl": "https://news.ycombinator.com/item?id=50933214",
-      "author": "boramalper",
-      "points": 106,
-      "numComments": 57,
-      "createdAt": "2026-12-17T09:30:01Z",
+      "id": "hn:50940786",
+      "title": "Mojo v1.3.0",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50940786",
+      "author": "melodyogonna",
+      "points": 125,
+      "numComments": 44,
+      "createdAt": "2026-12-17T19:02:31Z",
       "streakDays": 1,
       "isNew": true
     }
