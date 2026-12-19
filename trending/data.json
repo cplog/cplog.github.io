@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:08:36.640Z",
+  "generatedAt": "2026-12-19T05:25:28.713Z",
   "since": {
     "daily": [
       {
@@ -11,10 +11,10 @@
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "totalStars": 351972,
-        "totalForks": 29846,
-        "starsInPeriod": 1242,
-        "streakDays": 4,
+        "totalStars": 352227,
+        "totalForks": 29866,
+        "starsInPeriod": 1243,
+        "streakDays": 5,
         "isNew": false
       },
       {
@@ -26,11 +26,11 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 3908,
-        "totalForks": 266,
-        "starsInPeriod": 768,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 4235,
+        "totalForks": 286,
+        "starsInPeriod": 677,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "openai/plugins",
@@ -41,10 +41,10 @@
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 11961,
-        "totalForks": 1400,
-        "starsInPeriod": 1117,
-        "streakDays": 4,
+        "totalStars": 12078,
+        "totalForks": 1415,
+        "starsInPeriod": 1136,
+        "streakDays": 5,
         "isNew": false
       },
       {
@@ -56,11 +56,11 @@
         "description": "The PHP Interpreter",
         "language": "C",
         "languageColor": "#555555",
-        "totalStars": 41975,
-        "totalForks": 8563,
-        "starsInPeriod": 41,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 42004,
+        "totalForks": 8566,
+        "starsInPeriod": 24,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "google-gemini/gemini-skills",
@@ -71,10 +71,10 @@
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 6539,
-        "totalForks": 676,
-        "starsInPeriod": 711,
-        "streakDays": 2,
+        "totalStars": 6656,
+        "totalForks": 682,
+        "starsInPeriod": 718,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -86,10 +86,10 @@
         "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 65806,
-        "totalForks": 11612,
-        "starsInPeriod": 715,
-        "streakDays": 2,
+        "totalStars": 65894,
+        "totalForks": 11623,
+        "starsInPeriod": 719,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -101,10 +101,10 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "totalStars": 73470,
-        "totalForks": 7139,
-        "starsInPeriod": 1179,
-        "streakDays": 3,
+        "totalStars": 73719,
+        "totalForks": 7153,
+        "starsInPeriod": 1184,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -116,10 +116,10 @@
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "totalStars": 340402,
-        "totalForks": 30300,
-        "starsInPeriod": 715,
-        "streakDays": 25,
+        "totalStars": 340522,
+        "totalForks": 30309,
+        "starsInPeriod": 712,
+        "streakDays": 26,
         "isNew": false
       },
       {
@@ -131,11 +131,11 @@
         "description": "Open, Multi-modal Catalog for Data & AI",
         "language": "Java",
         "languageColor": "#b07219",
-        "totalStars": 3964,
-        "totalForks": 752,
-        "starsInPeriod": 112,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 4090,
+        "totalForks": 761,
+        "starsInPeriod": 68,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "fastrepl/anarlog",
@@ -146,11 +146,11 @@
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "totalStars": 10511,
-        "totalForks": 882,
-        "starsInPeriod": 16,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 10665,
+        "totalForks": 889,
+        "starsInPeriod": 24,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "aquasecurity/trivy",
@@ -161,10 +161,10 @@
         "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "totalStars": 41073,
-        "totalForks": 1089,
-        "starsInPeriod": 320,
-        "streakDays": 3,
+        "totalStars": 41146,
+        "totalForks": 1092,
+        "starsInPeriod": 323,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -176,10 +176,10 @@
         "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 3503,
+        "totalStars": 3527,
         "totalForks": 3081,
-        "starsInPeriod": 30,
-        "streakDays": 3,
+        "starsInPeriod": 22,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -191,11 +191,11 @@
         "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 3792,
-        "totalForks": 892,
-        "starsInPeriod": 37,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 3868,
+        "totalForks": 894,
+        "starsInPeriod": 38,
+        "streakDays": 2,
+        "isNew": false
       }
     ],
     "weekly": [
@@ -208,10 +208,10 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 19940,
-        "totalForks": 3344,
-        "starsInPeriod": 8324,
-        "streakDays": 14,
+        "totalStars": 20093,
+        "totalForks": 3377,
+        "starsInPeriod": 8898,
+        "streakDays": 15,
         "isNew": false
       },
       {
@@ -223,10 +223,10 @@
         "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 19859,
-        "totalForks": 2017,
-        "starsInPeriod": 13305,
-        "streakDays": 6,
+        "totalStars": 19987,
+        "totalForks": 2032,
+        "starsInPeriod": 12361,
+        "streakDays": 7,
         "isNew": false
       },
       {
@@ -238,10 +238,10 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 42485,
-        "totalForks": 2795,
-        "starsInPeriod": 6461,
-        "streakDays": 10,
+        "totalStars": 42588,
+        "totalForks": 2803,
+        "starsInPeriod": 6346,
+        "streakDays": 11,
         "isNew": false
       },
       {
@@ -253,10 +253,10 @@
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 11961,
-        "totalForks": 1400,
-        "starsInPeriod": 2209,
-        "streakDays": 4,
+        "totalStars": 12078,
+        "totalForks": 1415,
+        "starsInPeriod": 3250,
+        "streakDays": 5,
         "isNew": false
       },
       {
@@ -268,10 +268,10 @@
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 25816,
-        "totalForks": 2398,
-        "starsInPeriod": 4378,
-        "streakDays": 10,
+        "totalStars": 25880,
+        "totalForks": 2409,
+        "starsInPeriod": 3197,
+        "streakDays": 11,
         "isNew": false
       },
       {
@@ -283,11 +283,11 @@
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "totalStars": 26033,
-        "totalForks": 885,
-        "starsInPeriod": 11560,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 26415,
+        "totalForks": 900,
+        "starsInPeriod": 11510,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "zed-industries/gpui",
@@ -298,10 +298,10 @@
         "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
         "language": "Rust",
         "languageColor": "#dea584",
-        "totalStars": 7752,
-        "totalForks": 349,
-        "starsInPeriod": 3244,
-        "streakDays": 1,
+        "totalStars": 7808,
+        "totalForks": 354,
+        "starsInPeriod": 2593,
+        "streakDays": 2,
         "isNew": false
       },
       {
@@ -313,10 +313,10 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "totalStars": 73470,
-        "totalForks": 7139,
-        "starsInPeriod": 2256,
-        "streakDays": 3,
+        "totalStars": 73719,
+        "totalForks": 7153,
+        "starsInPeriod": 3360,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -328,10 +328,10 @@
         "description": "",
         "language": "Lua",
         "languageColor": "#000080",
-        "totalStars": 2335,
-        "totalForks": 649,
-        "starsInPeriod": 307,
-        "streakDays": 1,
+        "totalStars": 2344,
+        "totalForks": 650,
+        "starsInPeriod": 293,
+        "streakDays": 2,
         "isNew": false
       },
       {
@@ -343,10 +343,10 @@
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "totalStars": 22279,
-        "totalForks": 1842,
-        "starsInPeriod": 5835,
-        "streakDays": 11,
+        "totalStars": 22444,
+        "totalForks": 1861,
+        "starsInPeriod": 4978,
+        "streakDays": 12,
         "isNew": false
       },
       {
@@ -358,10 +358,10 @@
         "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 95580,
-        "totalForks": 14634,
-        "starsInPeriod": 3418,
-        "streakDays": 9,
+        "totalStars": 95627,
+        "totalForks": 14638,
+        "starsInPeriod": 2963,
+        "streakDays": 10,
         "isNew": false
       },
       {
@@ -373,10 +373,10 @@
         "description": "The agent that grows with you",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 274237,
-        "totalForks": 62658,
-        "starsInPeriod": 4257,
-        "streakDays": 6,
+        "totalStars": 274331,
+        "totalForks": 62682,
+        "starsInPeriod": 3924,
+        "streakDays": 7,
         "isNew": false
       },
       {
@@ -388,11 +388,11 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 3907,
-        "totalForks": 266,
-        "starsInPeriod": 1093,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 4235,
+        "totalForks": 286,
+        "starsInPeriod": 1599,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "shiyu-coder/Kronos",
@@ -403,10 +403,10 @@
         "description": "Kronos: A Foundation Model for the Language of Financial Markets",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 50140,
-        "totalForks": 8237,
-        "starsInPeriod": 1358,
-        "streakDays": 1,
+        "totalStars": 50177,
+        "totalForks": 8243,
+        "starsInPeriod": 1406,
+        "streakDays": 2,
         "isNew": false
       },
       {
@@ -418,10 +418,10 @@
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "totalStars": 8295,
-        "totalForks": 1335,
-        "starsInPeriod": 2461,
-        "streakDays": 12,
+        "totalStars": 8352,
+        "totalForks": 1357,
+        "starsInPeriod": 2300,
+        "streakDays": 13,
         "isNew": false
       },
       {
@@ -433,10 +433,10 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 194347,
-        "totalForks": 12563,
-        "starsInPeriod": 19640,
-        "streakDays": 15,
+        "totalStars": 194886,
+        "totalForks": 12604,
+        "starsInPeriod": 19242,
+        "streakDays": 16,
         "isNew": false
       }
     ],
@@ -450,10 +450,10 @@
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "totalStars": 46102,
-        "totalForks": 16580,
-        "starsInPeriod": 39703,
-        "streakDays": 9,
+        "totalStars": 46284,
+        "totalForks": 16656,
+        "starsInPeriod": 38149,
+        "streakDays": 10,
         "isNew": false
       },
       {
@@ -465,10 +465,10 @@
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 39461,
-        "totalForks": 3642,
-        "starsInPeriod": 31430,
-        "streakDays": 25,
+        "totalStars": 39530,
+        "totalForks": 3644,
+        "starsInPeriod": 29282,
+        "streakDays": 26,
         "isNew": false
       },
       {
@@ -480,10 +480,10 @@
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 11961,
-        "totalForks": 1400,
-        "starsInPeriod": 2840,
-        "streakDays": 4,
+        "totalStars": 12078,
+        "totalForks": 1415,
+        "starsInPeriod": 3939,
+        "streakDays": 5,
         "isNew": false
       },
       {
@@ -495,10 +495,10 @@
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 85638,
-        "totalForks": 7750,
-        "starsInPeriod": 17109,
-        "streakDays": 25,
+        "totalStars": 85719,
+        "totalForks": 7756,
+        "starsInPeriod": 16343,
+        "streakDays": 26,
         "isNew": false
       },
       {
@@ -510,10 +510,10 @@
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 74593,
-        "totalForks": 6845,
-        "starsInPeriod": 15649,
-        "streakDays": 25,
+        "totalStars": 74649,
+        "totalForks": 6853,
+        "starsInPeriod": 15466,
+        "streakDays": 26,
         "isNew": false
       },
       {
@@ -525,10 +525,10 @@
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 18425,
-        "totalForks": 1806,
-        "starsInPeriod": 8556,
-        "streakDays": 25,
+        "totalStars": 18445,
+        "totalForks": 1807,
+        "starsInPeriod": 8274,
+        "streakDays": 26,
         "isNew": false
       },
       {
@@ -540,10 +540,10 @@
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 104854,
-        "totalForks": 17577,
-        "starsInPeriod": 40810,
-        "streakDays": 25,
+        "totalStars": 105060,
+        "totalForks": 17610,
+        "starsInPeriod": 40618,
+        "streakDays": 26,
         "isNew": false
       },
       {
@@ -555,10 +555,10 @@
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 47784,
-        "totalForks": 10231,
-        "starsInPeriod": 6440,
-        "streakDays": 15,
+        "totalStars": 47856,
+        "totalForks": 10276,
+        "starsInPeriod": 6113,
+        "streakDays": 16,
         "isNew": false
       },
       {
@@ -570,10 +570,10 @@
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 26195,
-        "totalForks": 2988,
-        "starsInPeriod": 9261,
-        "streakDays": 25,
+        "totalStars": 26253,
+        "totalForks": 2999,
+        "starsInPeriod": 9226,
+        "streakDays": 26,
         "isNew": false
       },
       {
@@ -585,10 +585,10 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 194350,
-        "totalForks": 12563,
-        "starsInPeriod": 64558,
-        "streakDays": 15,
+        "totalStars": 194894,
+        "totalForks": 12605,
+        "starsInPeriod": 66334,
+        "streakDays": 16,
         "isNew": false
       },
       {
@@ -600,10 +600,10 @@
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "languageColor": null,
-        "totalStars": 142448,
-        "totalForks": 15375,
-        "starsInPeriod": 14427,
-        "streakDays": 4,
+        "totalStars": 142564,
+        "totalForks": 15386,
+        "starsInPeriod": 14779,
+        "streakDays": 5,
         "isNew": false
       },
       {
@@ -615,10 +615,10 @@
         "description": "Public repository for Agent Skills",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 209456,
-        "totalForks": 24519,
-        "starsInPeriod": 13113,
-        "streakDays": 25,
+        "totalStars": 209594,
+        "totalForks": 24531,
+        "starsInPeriod": 12830,
+        "streakDays": 26,
         "isNew": false
       },
       {
@@ -630,10 +630,10 @@
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "totalStars": 340403,
-        "totalForks": 30300,
-        "starsInPeriod": 23443,
-        "streakDays": 25,
+        "totalStars": 340524,
+        "totalForks": 30309,
+        "starsInPeriod": 23336,
+        "streakDays": 26,
         "isNew": false
       },
       {
@@ -645,10 +645,10 @@
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 77431,
-        "totalForks": 10069,
-        "starsInPeriod": 11949,
-        "streakDays": 11,
+        "totalStars": 77453,
+        "totalForks": 10070,
+        "starsInPeriod": 11298,
+        "streakDays": 12,
         "isNew": false
       },
       {
@@ -660,10 +660,10 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 42487,
-        "totalForks": 2795,
-        "starsInPeriod": 8015,
-        "streakDays": 10,
+        "totalStars": 42589,
+        "totalForks": 2803,
+        "starsInPeriod": 8378,
+        "streakDays": 11,
         "isNew": false
       },
       {
@@ -675,10 +675,10 @@
         "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "totalStars": 10882,
-        "totalForks": 1217,
-        "starsInPeriod": 3161,
-        "streakDays": 3,
+        "totalStars": 10914,
+        "totalForks": 1221,
+        "starsInPeriod": 3180,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -690,10 +690,10 @@
         "description": "Truly independent web browser",
         "language": "Rust",
         "languageColor": "#dea584",
-        "totalStars": 72216,
-        "totalForks": 3493,
-        "starsInPeriod": 5219,
-        "streakDays": 15,
+        "totalStars": 72243,
+        "totalForks": 3494,
+        "starsInPeriod": 5331,
+        "streakDays": 16,
         "isNew": false
       },
       {
@@ -705,50 +705,26 @@
         "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 17682,
-        "totalForks": 1346,
-        "starsInPeriod": 9967,
-        "streakDays": 25,
+        "totalStars": 17743,
+        "totalForks": 1350,
+        "starsInPeriod": 9776,
+        "streakDays": 26,
         "isNew": false
       }
     ]
   },
   "hn": [
     {
-      "id": "hn:50951237",
-      "title": "Long Live Anna's Archive",
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50951237",
-      "author": "illo",
-      "points": 1061,
-      "numComments": 286,
-      "createdAt": "2026-12-18T13:33:32Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
       "id": "hn:50955002",
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor/",
       "hnUrl": "https://news.ycombinator.com/item?id=50955002",
       "author": "rendx",
-      "points": 659,
-      "numComments": 208,
+      "points": 983,
+      "numComments": 291,
       "createdAt": "2026-12-18T18:06:01Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50947421",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "hnUrl": "https://news.ycombinator.com/item?id=50947421",
-      "author": "goodburb",
-      "points": 641,
-      "numComments": 168,
-      "createdAt": "2026-12-18T05:40:48Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50953587",
@@ -756,11 +732,11 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "hnUrl": "https://news.ycombinator.com/item?id=50953587",
       "author": "_hmj",
-      "points": 505,
-      "numComments": 428,
+      "points": 644,
+      "numComments": 537,
       "createdAt": "2026-12-18T16:33:12Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50953345",
@@ -768,35 +744,11 @@
       "url": "https://github.com/anthropics/rattle",
       "hnUrl": "https://news.ycombinator.com/item?id=50953345",
       "author": "guybedo",
-      "points": 466,
-      "numComments": 323,
+      "points": 614,
+      "numComments": 371,
       "createdAt": "2026-12-18T16:15:01Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50950000",
-      "title": "IP address retention by ISPs approved in Germany",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "hnUrl": "https://news.ycombinator.com/item?id=50950000",
-      "author": "ratio53",
-      "points": 438,
-      "numComments": 341,
-      "createdAt": "2026-12-18T11:30:32Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50948647",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50948647",
-      "author": "matt_d",
-      "points": 432,
-      "numComments": 165,
-      "createdAt": "2026-12-18T08:44:07Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50953208",
@@ -804,33 +756,21 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "hnUrl": "https://news.ycombinator.com/item?id=50953208",
       "author": "ilkkao",
-      "points": 346,
-      "numComments": 157,
+      "points": 424,
+      "numComments": 191,
       "createdAt": "2026-12-18T16:04:39Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
-      "id": "hn:50951711",
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "url": "https://chalmovsky.com/posts/contabo",
-      "hnUrl": "https://news.ycombinator.com/item?id=50951711",
-      "author": "chalmovsky",
-      "points": 296,
-      "numComments": 74,
-      "createdAt": "2026-12-18T14:10:45Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50950472",
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "url": "https://news.ycombinator.com/item?id=50950472",
-      "hnUrl": "https://news.ycombinator.com/item?id=50950472",
-      "author": "sirobg",
-      "points": 295,
-      "numComments": 130,
-      "createdAt": "2026-12-18T12:25:18Z",
+      "id": "hn:50957517",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957517",
+      "author": "giancarlostoro",
+      "points": 422,
+      "numComments": 131,
+      "createdAt": "2026-12-18T21:24:54Z",
       "streakDays": 1,
       "isNew": true
     },
@@ -840,9 +780,45 @@
       "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
       "hnUrl": "https://news.ycombinator.com/item?id=50955223",
       "author": "dp-hackernews",
-      "points": 254,
-      "numComments": 55,
+      "points": 414,
+      "numComments": 78,
       "createdAt": "2026-12-18T18:20:59Z",
+      "streakDays": 2,
+      "isNew": false
+    },
+    {
+      "id": "hn:50958822",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50958822",
+      "author": "modulovalue",
+      "points": 387,
+      "numComments": 91,
+      "createdAt": "2026-12-18T23:17:24Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:50957790",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957790",
+      "author": "notfried",
+      "points": 309,
+      "numComments": 286,
+      "createdAt": "2026-12-18T21:47:17Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:50957123",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957123",
+      "author": "aghuang",
+      "points": 281,
+      "numComments": 183,
+      "createdAt": "2026-12-18T20:50:26Z",
       "streakDays": 1,
       "isNew": true
     },
@@ -852,11 +828,23 @@
       "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
       "hnUrl": "https://news.ycombinator.com/item?id=50951802",
       "author": "Y-bar",
-      "points": 212,
-      "numComments": 101,
+      "points": 272,
+      "numComments": 117,
       "createdAt": "2026-12-18T14:18:32Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
+    },
+    {
+      "id": "hn:50956530",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "hnUrl": "https://news.ycombinator.com/item?id=50956530",
+      "author": "V3sr",
+      "points": 256,
+      "numComments": 82,
+      "createdAt": "2026-12-18T19:57:18Z",
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:50954980",
@@ -864,9 +852,57 @@
       "url": "https://github.com/emberian/swarmholler",
       "hnUrl": "https://news.ycombinator.com/item?id=50954980",
       "author": "rendx",
-      "points": 138,
-      "numComments": 7,
+      "points": 253,
+      "numComments": 18,
       "createdAt": "2026-12-18T18:04:36Z",
+      "streakDays": 2,
+      "isNew": false
+    },
+    {
+      "id": "hn:50960304",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "hnUrl": "https://news.ycombinator.com/item?id=50960304",
+      "author": "surprisetalk",
+      "points": 239,
+      "numComments": 186,
+      "createdAt": "2026-12-19T01:45:19Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:50957839",
+      "title": "Immich v4.0",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957839",
+      "author": "crtasm",
+      "points": 226,
+      "numComments": 90,
+      "createdAt": "2026-12-18T21:51:46Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:50957204",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957204",
+      "author": "MadrasThorn",
+      "points": 222,
+      "numComments": 85,
+      "createdAt": "2026-12-18T20:56:56Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:50956647",
+      "title": "Bongo Cat",
+      "url": "https://bongo.cat/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50956647",
+      "author": "colejohnson66",
+      "points": 216,
+      "numComments": 33,
+      "createdAt": "2026-12-18T20:06:49Z",
       "streakDays": 1,
       "isNew": true
     },
@@ -876,81 +912,45 @@
       "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
       "hnUrl": "https://news.ycombinator.com/item?id=50952346",
       "author": "xnx",
-      "points": 136,
-      "numComments": 34,
+      "points": 191,
+      "numComments": 40,
       "createdAt": "2026-12-18T14:57:47Z",
+      "streakDays": 2,
+      "isNew": false
+    },
+    {
+      "id": "hn:50953837",
+      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50953837",
+      "author": "jruohonen",
+      "points": 124,
+      "numComments": 89,
+      "createdAt": "2026-12-18T16:48:29Z",
       "streakDays": 1,
       "isNew": true
     },
     {
-      "id": "hn:50955630",
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "hnUrl": "https://news.ycombinator.com/item?id=50955630",
-      "author": "mikhael",
-      "points": 130,
-      "numComments": 23,
-      "createdAt": "2026-12-18T18:48:12Z",
+      "id": "hn:50960211",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50960211",
+      "author": "cwaffles",
+      "points": 120,
+      "numComments": 74,
+      "createdAt": "2026-12-19T01:31:44Z",
       "streakDays": 1,
       "isNew": true
     },
     {
-      "id": "hn:50956530",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "hnUrl": "https://news.ycombinator.com/item?id=50956530",
-      "author": "V3sr",
-      "points": 108,
-      "numComments": 38,
-      "createdAt": "2026-12-18T19:57:18Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50954030",
-      "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "hnUrl": "https://news.ycombinator.com/item?id=50954030",
-      "author": "p-o",
-      "points": 100,
-      "numComments": 154,
-      "createdAt": "2026-12-18T16:59:32Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50955160",
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "hnUrl": "https://news.ycombinator.com/item?id=50955160",
-      "author": "us-merul",
-      "points": 87,
-      "numComments": 50,
-      "createdAt": "2026-12-18T18:16:57Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50951473",
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "hnUrl": "https://news.ycombinator.com/item?id=50951473",
-      "author": "antononcube",
-      "points": 78,
-      "numComments": 22,
-      "createdAt": "2026-12-18T13:52:56Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:50942995",
-      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
-      "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50942995",
-      "author": "NaOH",
-      "points": 77,
-      "numComments": 14,
-      "createdAt": "2026-12-17T21:25:56Z",
+      "id": "hn:50960937",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "hnUrl": "https://news.ycombinator.com/item?id=50960937",
+      "author": "qwertyforce",
+      "points": 105,
+      "numComments": 31,
+      "createdAt": "2026-12-19T03:07:18Z",
       "streakDays": 1,
       "isNew": true
     }
