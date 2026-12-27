@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:00:02.377Z",
+  "generatedAt": "2026-12-27T05:57:49.692Z",
   "since": {
     "daily": [
       {
@@ -11,10 +11,10 @@
         "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 19485,
-        "totalForks": 2696,
-        "starsInPeriod": 1295,
-        "streakDays": 3,
+        "totalStars": 19909,
+        "totalForks": 2741,
+        "starsInPeriod": 1276,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -26,10 +26,10 @@
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 7976,
-        "totalForks": 762,
-        "starsInPeriod": 519,
-        "streakDays": 2,
+        "totalStars": 8215,
+        "totalForks": 775,
+        "starsInPeriod": 512,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -41,10 +41,10 @@
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 172890,
-        "totalForks": 17944,
-        "starsInPeriod": 1280,
-        "streakDays": 5,
+        "totalStars": 173259,
+        "totalForks": 17973,
+        "starsInPeriod": 1299,
+        "streakDays": 6,
         "isNew": false
       },
       {
@@ -56,11 +56,11 @@
         "description": "Google's Operations Research tools:",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "totalStars": 15238,
-        "totalForks": 2671,
-        "starsInPeriod": 247,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 15456,
+        "totalForks": 2693,
+        "starsInPeriod": 207,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "kalil0321/reverse-api-engineer",
@@ -71,10 +71,10 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 12766,
-        "totalForks": 1174,
-        "starsInPeriod": 1377,
-        "streakDays": 5,
+        "totalStars": 13215,
+        "totalForks": 1208,
+        "starsInPeriod": 1380,
+        "streakDays": 6,
         "isNew": false
       },
       {
@@ -86,11 +86,11 @@
         "description": "",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 10988,
-        "totalForks": 2419,
-        "starsInPeriod": 251,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 11074,
+        "totalForks": 2422,
+        "starsInPeriod": 253,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "thesysdev/openui",
@@ -101,10 +101,10 @@
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 26721,
-        "totalForks": 1744,
-        "starsInPeriod": 910,
-        "streakDays": 3,
+        "totalStars": 26964,
+        "totalForks": 1754,
+        "starsInPeriod": 938,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -116,10 +116,10 @@
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "totalStars": 61848,
-        "totalForks": 4793,
-        "starsInPeriod": 437,
-        "streakDays": 5,
+        "totalStars": 61987,
+        "totalForks": 4803,
+        "starsInPeriod": 433,
+        "streakDays": 6,
         "isNew": false
       },
       {
@@ -131,10 +131,10 @@
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 10731,
-        "totalForks": 664,
-        "starsInPeriod": 736,
-        "streakDays": 3,
+        "totalStars": 10888,
+        "totalForks": 669,
+        "starsInPeriod": 740,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -146,11 +146,11 @@
         "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 6430,
-        "totalForks": 798,
-        "starsInPeriod": 698,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 6605,
+        "totalForks": 804,
+        "starsInPeriod": 906,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "sergebulaev/linkedin-skills",
@@ -161,11 +161,11 @@
         "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 7211,
-        "totalForks": 1115,
-        "starsInPeriod": 214,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 7398,
+        "totalForks": 1125,
+        "starsInPeriod": 71,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "meta/astryx",
@@ -176,10 +176,10 @@
         "description": "An open source design system that's fully customizable and agent ready",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 37801,
-        "totalForks": 2867,
-        "starsInPeriod": 230,
-        "streakDays": 1,
+        "totalStars": 37909,
+        "totalForks": 2879,
+        "starsInPeriod": 183,
+        "streakDays": 2,
         "isNew": false
       },
       {
@@ -191,11 +191,11 @@
         "description": "收录某些奇怪的视频。",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 6286,
-        "totalForks": 388,
-        "starsInPeriod": 851,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 6430,
+        "totalForks": 395,
+        "starsInPeriod": 930,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "opendatalab/MinerU",
@@ -206,11 +206,11 @@
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 86224,
-        "totalForks": 7061,
-        "starsInPeriod": 51,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 86519,
+        "totalForks": 7071,
+        "starsInPeriod": 71,
+        "streakDays": 2,
+        "isNew": false
       },
       {
         "id": "agegr/pi-web",
@@ -221,11 +221,11 @@
         "description": "Web UI for the pi coding agent",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 9288,
-        "totalForks": 1417,
-        "starsInPeriod": 126,
-        "streakDays": 1,
-        "isNew": true
+        "totalStars": 9369,
+        "totalForks": 1423,
+        "starsInPeriod": 157,
+        "streakDays": 2,
+        "isNew": false
       }
     ],
     "weekly": [
@@ -238,10 +238,10 @@
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 10158,
-        "totalForks": 935,
-        "starsInPeriod": 7767,
-        "streakDays": 1,
+        "totalStars": 10261,
+        "totalForks": 949,
+        "starsInPeriod": 7764,
+        "streakDays": 2,
         "isNew": false
       },
       {
@@ -253,10 +253,10 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 13660,
-        "totalForks": 855,
-        "starsInPeriod": 9306,
-        "streakDays": 9,
+        "totalStars": 13854,
+        "totalForks": 872,
+        "starsInPeriod": 8807,
+        "streakDays": 10,
         "isNew": false
       },
       {
@@ -268,10 +268,10 @@
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 12766,
-        "totalForks": 1174,
-        "starsInPeriod": 4978,
-        "streakDays": 5,
+        "totalStars": 13215,
+        "totalForks": 1208,
+        "starsInPeriod": 6164,
+        "streakDays": 6,
         "isNew": false
       },
       {
@@ -283,10 +283,10 @@
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "totalStars": 12885,
-        "totalForks": 1348,
-        "starsInPeriod": 2137,
-        "streakDays": 6,
+        "totalStars": 12903,
+        "totalForks": 1351,
+        "starsInPeriod": 2021,
+        "streakDays": 7,
         "isNew": false
       },
       {
@@ -298,10 +298,10 @@
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "totalStars": 14653,
-        "totalForks": 1076,
-        "starsInPeriod": 4169,
-        "streakDays": 9,
+        "totalStars": 14715,
+        "totalForks": 1079,
+        "starsInPeriod": 3827,
+        "streakDays": 10,
         "isNew": false
       },
       {
@@ -313,10 +313,10 @@
         "description": "the LLM vulnerability scanner",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 13350,
-        "totalForks": 1957,
-        "starsInPeriod": 2675,
-        "streakDays": 6,
+        "totalStars": 13390,
+        "totalForks": 1961,
+        "starsInPeriod": 2811,
+        "streakDays": 7,
         "isNew": false
       },
       {
@@ -328,10 +328,10 @@
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 43931,
-        "totalForks": 6900,
-        "starsInPeriod": 3482,
-        "streakDays": 8,
+        "totalStars": 44030,
+        "totalForks": 6913,
+        "starsInPeriod": 3586,
+        "streakDays": 9,
         "isNew": false
       },
       {
@@ -343,10 +343,10 @@
         "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 55206,
-        "totalForks": 7906,
-        "starsInPeriod": 3351,
-        "streakDays": 8,
+        "totalStars": 55255,
+        "totalForks": 7916,
+        "starsInPeriod": 3392,
+        "streakDays": 9,
         "isNew": false
       },
       {
@@ -358,10 +358,10 @@
         "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 19485,
-        "totalForks": 2696,
-        "starsInPeriod": 2685,
-        "streakDays": 3,
+        "totalStars": 19909,
+        "totalForks": 2741,
+        "starsInPeriod": 2691,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -373,10 +373,10 @@
         "description": "High performance self-hosted photo and video management solution.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 124278,
+        "totalStars": 124338,
         "totalForks": 8111,
-        "starsInPeriod": 2295,
-        "streakDays": 3,
+        "starsInPeriod": 2331,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -388,10 +388,10 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "totalStars": 76136,
-        "totalForks": 7350,
-        "starsInPeriod": 2788,
-        "streakDays": 11,
+        "totalStars": 76215,
+        "totalForks": 7357,
+        "starsInPeriod": 2180,
+        "streakDays": 12,
         "isNew": false
       },
       {
@@ -403,10 +403,10 @@
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "totalStars": 38600,
-        "totalForks": 1255,
-        "starsInPeriod": 11506,
-        "streakDays": 9,
+        "totalStars": 38960,
+        "totalForks": 1264,
+        "starsInPeriod": 11333,
+        "streakDays": 10,
         "isNew": false
       },
       {
@@ -418,10 +418,10 @@
         "description": "real time face swap and one-click video deepfake with only a single image",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 102431,
-        "totalForks": 14886,
-        "starsInPeriod": 2749,
-        "streakDays": 5,
+        "totalStars": 102501,
+        "totalForks": 14890,
+        "starsInPeriod": 2782,
+        "streakDays": 6,
         "isNew": false
       },
       {
@@ -433,10 +433,10 @@
         "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 30523,
-        "totalForks": 6861,
-        "starsInPeriod": 934,
-        "streakDays": 3,
+        "totalStars": 30556,
+        "totalForks": 6863,
+        "starsInPeriod": 1207,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -448,10 +448,10 @@
         "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "totalStars": 8161,
-        "totalForks": 379,
-        "starsInPeriod": 1047,
-        "streakDays": 2,
+        "totalStars": 8218,
+        "totalForks": 383,
+        "starsInPeriod": 1165,
+        "streakDays": 3,
         "isNew": false
       }
     ],
@@ -465,10 +465,10 @@
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "totalStars": 53755,
-        "totalForks": 19312,
-        "starsInPeriod": 32473,
-        "streakDays": 17,
+        "totalStars": 54123,
+        "totalForks": 19406,
+        "starsInPeriod": 32184,
+        "streakDays": 18,
         "isNew": false
       },
       {
@@ -480,10 +480,10 @@
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "totalStars": 10227,
-        "totalForks": 1772,
-        "starsInPeriod": 7891,
-        "streakDays": 2,
+        "totalStars": 10294,
+        "totalForks": 1781,
+        "starsInPeriod": 8035,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -495,10 +495,10 @@
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 50000,
-        "totalForks": 11418,
-        "starsInPeriod": 6998,
-        "streakDays": 23,
+        "totalStars": 50034,
+        "totalForks": 11423,
+        "starsInPeriod": 6959,
+        "streakDays": 24,
         "isNew": false
       },
       {
@@ -510,10 +510,10 @@
         "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 27279,
-        "totalForks": 2571,
-        "starsInPeriod": 7999,
-        "streakDays": 3,
+        "totalStars": 27327,
+        "totalForks": 2578,
+        "starsInPeriod": 8146,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -525,10 +525,10 @@
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 13258,
-        "totalForks": 1538,
-        "starsInPeriod": 4910,
-        "streakDays": 12,
+        "totalStars": 13289,
+        "totalForks": 1542,
+        "starsInPeriod": 4980,
+        "streakDays": 13,
         "isNew": false
       },
       {
@@ -540,10 +540,10 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 215161,
-        "totalForks": 14019,
-        "starsInPeriod": 76589,
-        "streakDays": 23,
+        "totalStars": 215642,
+        "totalForks": 14071,
+        "starsInPeriod": 76151,
+        "streakDays": 24,
         "isNew": false
       },
       {
@@ -555,10 +555,10 @@
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "",
         "languageColor": null,
-        "totalStars": 146747,
-        "totalForks": 15645,
-        "starsInPeriod": 17655,
-        "streakDays": 12,
+        "totalStars": 146903,
+        "totalForks": 15652,
+        "starsInPeriod": 17967,
+        "streakDays": 13,
         "isNew": false
       },
       {
@@ -570,10 +570,10 @@
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 8305,
-        "totalForks": 817,
-        "starsInPeriod": 3447,
-        "streakDays": 10,
+        "totalStars": 8341,
+        "totalForks": 819,
+        "starsInPeriod": 3548,
+        "streakDays": 11,
         "isNew": false
       },
       {
@@ -585,10 +585,10 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "totalStars": 44665,
-        "totalForks": 2943,
-        "starsInPeriod": 10252,
-        "streakDays": 18,
+        "totalStars": 44719,
+        "totalForks": 2946,
+        "starsInPeriod": 10371,
+        "streakDays": 19,
         "isNew": false
       },
       {
@@ -600,10 +600,10 @@
         "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "totalStars": 14178,
-        "totalForks": 1470,
-        "starsInPeriod": 5758,
-        "streakDays": 11,
+        "totalStars": 14236,
+        "totalForks": 1471,
+        "starsInPeriod": 5835,
+        "streakDays": 12,
         "isNew": false
       },
       {
@@ -615,10 +615,10 @@
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 87833,
-        "totalForks": 7806,
-        "starsInPeriod": 13118,
-        "streakDays": 33,
+        "totalStars": 87903,
+        "totalForks": 7810,
+        "starsInPeriod": 12685,
+        "streakDays": 34,
         "isNew": false
       },
       {
@@ -630,10 +630,10 @@
         "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "language": "Dart",
         "languageColor": "#00B4AB",
-        "totalStars": 79858,
-        "totalForks": 3331,
-        "starsInPeriod": 47045,
-        "streakDays": 2,
+        "totalStars": 80457,
+        "totalForks": 3359,
+        "starsInPeriod": 48794,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -645,10 +645,10 @@
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 27941,
-        "totalForks": 3055,
-        "starsInPeriod": 8439,
-        "streakDays": 33,
+        "totalStars": 27986,
+        "totalForks": 3061,
+        "starsInPeriod": 8366,
+        "streakDays": 34,
         "isNew": false
       },
       {
@@ -660,10 +660,10 @@
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "totalStars": 26721,
-        "totalForks": 1744,
-        "starsInPeriod": 10163,
-        "streakDays": 3,
+        "totalStars": 26964,
+        "totalForks": 1754,
+        "starsInPeriod": 10996,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -675,10 +675,10 @@
         "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "totalStars": 4113,
-        "totalForks": 403,
-        "starsInPeriod": 1155,
-        "streakDays": 3,
+        "totalStars": 4167,
+        "totalForks": 406,
+        "starsInPeriod": 1270,
+        "streakDays": 4,
         "isNew": false
       },
       {
@@ -690,10 +690,10 @@
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 41062,
-        "totalForks": 3543,
-        "starsInPeriod": 18972,
-        "streakDays": 33,
+        "totalStars": 41108,
+        "totalForks": 3547,
+        "starsInPeriod": 17677,
+        "streakDays": 34,
         "isNew": false
       },
       {
@@ -705,10 +705,10 @@
         "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 85335,
-        "totalForks": 8013,
-        "starsInPeriod": 5206,
-        "streakDays": 2,
+        "totalStars": 85378,
+        "totalForks": 8019,
+        "starsInPeriod": 5253,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -720,10 +720,10 @@
         "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 25239,
-        "totalForks": 3100,
-        "starsInPeriod": 8714,
-        "streakDays": 1,
+        "totalStars": 25324,
+        "totalForks": 3109,
+        "starsInPeriod": 8704,
+        "streakDays": 2,
         "isNew": false
       },
       {
@@ -735,10 +735,10 @@
         "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
         "language": "Python",
         "languageColor": "#3572A5",
-        "totalStars": 26356,
-        "totalForks": 2543,
-        "starsInPeriod": 2440,
-        "streakDays": 2,
+        "totalStars": 26379,
+        "totalForks": 2546,
+        "starsInPeriod": 2463,
+        "streakDays": 3,
         "isNew": false
       },
       {
@@ -750,10 +750,10 @@
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "totalStars": 76136,
-        "totalForks": 7350,
-        "starsInPeriod": 6725,
-        "streakDays": 11,
+        "totalStars": 76215,
+        "totalForks": 7357,
+        "starsInPeriod": 6823,
+        "streakDays": 12,
         "isNew": false
       }
     ]
@@ -765,11 +765,11 @@
       "url": "https://news.ycombinator.com/item?id=51061881",
       "hnUrl": "https://news.ycombinator.com/item?id=51061881",
       "author": "thelamer",
-      "points": 1017,
-      "numComments": 745,
+      "points": 1535,
+      "numComments": 1085,
       "createdAt": "2026-12-26T15:10:46Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:51062875",
@@ -777,71 +777,11 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "hnUrl": "https://news.ycombinator.com/item?id=51062875",
       "author": "ksec",
-      "points": 589,
-      "numComments": 241,
+      "points": 915,
+      "numComments": 371,
       "createdAt": "2026-12-26T16:19:19Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:51062162",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "hnUrl": "https://news.ycombinator.com/item?id=51062162",
-      "author": "Betelbuddy",
-      "points": 439,
-      "numComments": 209,
-      "createdAt": "2026-12-26T15:33:02Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:51060641",
-      "title": "Simpler, Faster, Alternative to Nix",
-      "url": "https://namios.dev/#",
-      "hnUrl": "https://news.ycombinator.com/item?id=51060641",
-      "author": "kunnbb",
-      "points": 285,
-      "numComments": 140,
-      "createdAt": "2026-12-26T13:08:10Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:51063238",
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "url": "https://news.ycombinator.com/item?id=51063238",
-      "hnUrl": "https://news.ycombinator.com/item?id=51063238",
-      "author": "pacarvalho",
-      "points": 219,
-      "numComments": 208,
-      "createdAt": "2026-12-26T16:42:17Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:51059526",
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "hnUrl": "https://news.ycombinator.com/item?id=51059526",
-      "author": "tuct",
-      "points": 212,
-      "numComments": 62,
-      "createdAt": "2026-12-26T10:26:18Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:51055663",
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "hnUrl": "https://news.ycombinator.com/item?id=51055663",
-      "author": "geox",
-      "points": 185,
-      "numComments": 35,
-      "createdAt": "2026-12-26T00:31:37Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:51061657",
@@ -849,23 +789,23 @@
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "hnUrl": "https://news.ycombinator.com/item?id=51061657",
       "author": "JohnHammersley",
-      "points": 182,
-      "numComments": 230,
+      "points": 337,
+      "numComments": 357,
       "createdAt": "2026-12-26T14:51:39Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
-      "id": "hn:51058031",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "hnUrl": "https://news.ycombinator.com/item?id=51058031",
-      "author": "surprisetalk",
-      "points": 155,
-      "numComments": 176,
-      "createdAt": "2026-12-26T06:21:09Z",
-      "streakDays": 1,
-      "isNew": true
+      "id": "hn:51055663",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "hnUrl": "https://news.ycombinator.com/item?id=51055663",
+      "author": "geox",
+      "points": 291,
+      "numComments": 72,
+      "createdAt": "2026-12-26T00:31:37Z",
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:51053815",
@@ -873,23 +813,11 @@
       "url": "https://roughlyhere.com/",
       "hnUrl": "https://news.ycombinator.com/item?id=51053815",
       "author": "theanonymousone",
-      "points": 142,
-      "numComments": 68,
+      "points": 263,
+      "numComments": 111,
       "createdAt": "2026-12-25T20:55:43Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:51063812",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "hnUrl": "https://news.ycombinator.com/item?id=51063812",
-      "author": "shakermaker83",
-      "points": 139,
-      "numComments": 158,
-      "createdAt": "2026-12-26T17:23:59Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:51057952",
@@ -897,11 +825,11 @@
       "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
       "hnUrl": "https://news.ycombinator.com/item?id=51057952",
       "author": "geox",
-      "points": 114,
-      "numComments": 17,
+      "points": 206,
+      "numComments": 51,
       "createdAt": "2026-12-26T06:07:48Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:51063954",
@@ -909,47 +837,11 @@
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "hnUrl": "https://news.ycombinator.com/item?id=51063954",
       "author": "acossta",
-      "points": 106,
-      "numComments": 32,
+      "points": 171,
+      "numComments": 80,
       "createdAt": "2026-12-26T17:35:31Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:51062716",
-      "title": "Global Blackboard service outage due to security incident",
-      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "hnUrl": "https://news.ycombinator.com/item?id=51062716",
-      "author": "dwm",
-      "points": 103,
-      "numComments": 41,
-      "createdAt": "2026-12-26T16:09:16Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:51061402",
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "url": "https://status.gem.com",
-      "hnUrl": "https://news.ycombinator.com/item?id=51061402",
-      "author": "jequals5",
-      "points": 102,
-      "numComments": 64,
-      "createdAt": "2026-12-26T14:28:07Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:51059804",
-      "title": "London's facial recognition cameras blur the lines between security and privacy",
-      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-      "hnUrl": "https://news.ycombinator.com/item?id=51059804",
-      "author": "cisc",
-      "points": 99,
-      "numComments": 124,
-      "createdAt": "2026-12-26T11:10:31Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
       "id": "hn:51052680",
@@ -957,33 +849,21 @@
       "url": "https://github.com/bazelbuild/bazel/issues/32824",
       "hnUrl": "https://news.ycombinator.com/item?id=51052680",
       "author": "ejboy",
-      "points": 78,
-      "numComments": 15,
+      "points": 168,
+      "numComments": 31,
       "createdAt": "2026-12-25T19:02:26Z",
-      "streakDays": 1,
-      "isNew": true
+      "streakDays": 2,
+      "isNew": false
     },
     {
-      "id": "hn:51052870",
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/",
-      "hnUrl": "https://news.ycombinator.com/item?id=51052870",
-      "author": "layer8",
-      "points": 72,
-      "numComments": 20,
-      "createdAt": "2026-12-25T19:23:56Z",
-      "streakDays": 1,
-      "isNew": true
-    },
-    {
-      "id": "hn:51059688",
-      "title": "Logic Theorist",
-      "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
-      "hnUrl": "https://news.ycombinator.com/item?id=51059688",
-      "author": "nill0",
-      "points": 65,
-      "numComments": 3,
-      "createdAt": "2026-12-26T10:52:03Z",
+      "id": "hn:51066416",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51066416",
+      "author": "rdmuser",
+      "points": 164,
+      "numComments": 43,
+      "createdAt": "2026-12-26T20:44:20Z",
       "streakDays": 1,
       "isNew": true
     },
@@ -993,9 +873,129 @@
       "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
       "hnUrl": "https://news.ycombinator.com/item?id=51032454",
       "author": "johnnyballgame",
-      "points": 64,
-      "numComments": 18,
+      "points": 155,
+      "numComments": 49,
       "createdAt": "2026-12-24T02:53:05Z",
+      "streakDays": 2,
+      "isNew": false
+    },
+    {
+      "id": "hn:51066798",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "hnUrl": "https://news.ycombinator.com/item?id=51066798",
+      "author": "dguard",
+      "points": 144,
+      "numComments": 35,
+      "createdAt": "2026-12-26T21:18:28Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:51065904",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51065904",
+      "author": "ndr",
+      "points": 143,
+      "numComments": 7,
+      "createdAt": "2026-12-26T20:01:22Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:51047491",
+      "title": "Rethinking the Linux desktop as a terminal multiplexer",
+      "url": "https://ratspace.io/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51047491",
+      "author": "orhunp",
+      "points": 60,
+      "numComments": 25,
+      "createdAt": "2026-12-25T08:42:21Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:51025944",
+      "title": "Why milk comes in bags in parts of Canada (2020)",
+      "url": "https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420",
+      "hnUrl": "https://news.ycombinator.com/item?id=51025944",
+      "author": "mooreds",
+      "points": 57,
+      "numComments": 106,
+      "createdAt": "2026-12-23T17:18:05Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:51069669",
+      "title": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "hnUrl": "https://news.ycombinator.com/item?id=51069669",
+      "author": "alexgyurov",
+      "points": 52,
+      "numComments": 52,
+      "createdAt": "2026-12-27T02:48:26Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:51068052",
+      "title": "The Art of the Holzhausen",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=51068052",
+      "author": "flannery",
+      "points": 50,
+      "numComments": 10,
+      "createdAt": "2026-12-26T23:19:56Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:51069516",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "hnUrl": "https://news.ycombinator.com/item?id=51069516",
+      "author": "fivebuckshop",
+      "points": 44,
+      "numComments": 9,
+      "createdAt": "2026-12-27T02:28:47Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:51069573",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "hnUrl": "https://news.ycombinator.com/item?id=51069573",
+      "author": "subtlemuffins",
+      "points": 39,
+      "numComments": 12,
+      "createdAt": "2026-12-27T02:35:48Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:51062572",
+      "title": "How BART Works",
+      "url": "https://gaissmai.github.io/bart/",
+      "hnUrl": "https://news.ycombinator.com/item?id=51062572",
+      "author": "todsacerdoti",
+      "points": 31,
+      "numComments": 19,
+      "createdAt": "2026-12-26T16:00:24Z",
+      "streakDays": 1,
+      "isNew": true
+    },
+    {
+      "id": "hn:51070318",
+      "title": "New Model Decay",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "hnUrl": "https://news.ycombinator.com/item?id=51070318",
+      "author": "jjeremycai",
+      "points": 25,
+      "numComments": 18,
+      "createdAt": "2026-12-27T04:25:33Z",
       "streakDays": 1,
       "isNew": true
     }
